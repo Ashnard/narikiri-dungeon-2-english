@@ -1,0 +1,303 @@
+id	en
+# Request replies, mornings, field remarks and rumors, 359000-368D00.
+359f64	Hmm, you're not half bad! This is only the beginning, so do your best~♪
+35a298	I'm glad to see that you're not hurt...@PI'm praying for your safety.
+35a2d8	The heavens are with you. Have courage and do your best.
+35a608	It seems you've taken on somebody else's request. I had one for you, too... Well, I'll ask around elsewhere.
+35a674	Oh, dear.@PI had a favor to ask you two, but you've taken on somebody else's! How awful~ You don't care about me at all!@PHeehee... Just kidding.@KSomebody needed you much more than I do.@KDon't worry about me. Go and help them.
+35a758	I had a favor to ask you two... But it looks like you have something else to do. Oh, well. I'll ask you again when you're free.
+35a7e4	What the... I had a job for ya, but ya went and took somebody else's! Well, it ain't like I've got nobody else to ask. I'll try them.
+# The Elder.
+35dee4	Oh, I almost forgot! I'll give you something nice!@PPut it to good use.
+35df2c	This is your reward.@PAre you hurt? Have a good rest.
+35df98	Oh, you found it!@PYes, there's no mistake. My, what a great help...
+35e0ac	I see. I'm sorry. Do be careful.
+35e0cc	I see...@PPerhaps it was a little too much for you...@PIt's quite all right. I'll ask you again some other time...
+35e120	Are you saying that you can't go on?
+# Jean.
+35f558	Oh, and this, too! Heheh, I picked it up just now!
+35f580	I'll give you guys this!@PHeheh, it's not much, but it's to say thanks!
+35f5cc	Whoa! Look at all the @I!@PI wonder if I can eat it all♪@PThanks, you guys!
+35f620	You delivered it already? I knew you guys could do it!
+35f650	You found it already? I knew you could do it!
+35f678	Phew! You're safe! Thank you, I feel so much better!
+35f6b4	Awesome! Hey, how did you beat it?@PTell me the story some time!
+35f6f8	Yeah! You guys really are strong!
+35f724	Yeah, that's right! You guys would never lie to me!
+35f75c	Liars! I hate you guys!
+35f784	You're not saying no to my favor, are you...?
+35f7b4	Be careful...@PIf you think you're in danger, you have to run away.
+35f7f0	Good luck! Come back safe!
+35f814	Good luck! I'll be waiting!
+35f83c	Oh, no... That's mean!
+35f854	I'm a growing boy, so I want @N of them!
+35f87c	Take this @I to @T for me!@PHeheh, I'm always being looked after, you see...
+35f8c0	It's @I!@PDon't get it wrong, okay?
+35f8e4	It's @T! Go and find them, you guys!
+35f90c	They say it's in @D.@PSome @E is nothing to you, right?
+35f938	It's @E! Go and beat it with a big bang!
+35f964	Thank you! You guys are the best!
+35f990	Just once, I want to eat all the @I I can!@PHey, you guys~!@PGet me lots and lots of @I!
+35f9ec	There's something I want to give to somebody who always looks after me.@PBut Sister Mil says it's too dangerous and won't let me go!
+35fa64	I want @I!@PHey, hey, do it for your cute little brother~!
+35faa8	Somebody who always used to play with me hasn't come back...@PI'm getting worried...
+35faf4	They say there's a whole bunch of @E!@PI heard the grown-ups talking about it!@PHey, you guys are strong, right? Can't you do something?
+35fb6c	I saw @E in @D!@PWhat? What was I doing there?@PTh-That's...@PAnyway, do something about it, you guys!
+35fbe8	Heheh, I knew you guys could do it! I believed in you!
+35fc20	I finally found you guys!@PSomething terrible's happened! I looked all over for you!
+35fc64	Oh, there you are!@PI was looking for you guys!
+35fc98	Heheh... Hey, you guys.@PCould you do me a little favor...?
+# Leonis.
+362df0	Hm, that is right. I shall give you this, too.
+362e10	Now, this is your reward. Take it.
+362f28	You did well!@POr so I would like to say, but do not be satisfied with a foe like that!
+362f74	What?! I was a fool to have asked the likes of you!
+362fa0	Surely you do not mean to refuse my request at this point!
+3630a4	Then I am counting on you.
+36356c	You look as idle as ever.@PHmm, perfect. I shall give you a mission that suits you.
+# System lines.
+3635c8	You received: %s.
+3635d8	Give @I to @C?
+3635f0	You handed over @I.
+363600	You didn't hand over @I.
+363618	Huh? What?!@PYou beat @E?!@POh, no...@PKnowing its weak point is no use if there's no @E!@PBut to be honest, I'm glad.@PEven if I'd known the weak point, I don't know if I could've beaten @E.
+3636c8	As your reward, I shall teach you a special dish passed down in my family.%k
+363700	To thank you, I'll teach you an easy recipe that even you two can make.%k
+36373c	To thank you, I'll teach you how to make my best dish.%k
+36376c	Oh! Please wait a moment!%k
+36378c	%lIf I put in the Core Crystal you found for me...%k
+3637d0	%lThere, it's done!%k
+3637e4	%lMy goal was to build this!%k
+36380c	%lI'll give it to you.%k
+363834	%lNow it's up to you to put it to good use!%k
+36385c	Here, this is a sample of our new product! If ya like it, buy some!%k
+363898	You received %d Gald.
+3638ac	%lYou learned a recipe: %s.
+3638c4	%lYou received: %s.
+# Sister Mil in the morning.
+363904	Also, @T set out alone early this morning.@PThe message was, "I'm sorry for putting you in danger." Did something happen?
+363968	Oh, yes, @C came while you two were asleep and said, "I can't wait any longer!" Say, did something happen?
+3639cc	Oh, yes, @C came while you two were asleep and said to forget about the request. It was something like, "I can't wait any longer!" It sounded quite angry, too...
+363a70	Good morning, sleepyheads.@PGood grief, how long are you going to sleep? It's already noon!
+363ab4	By the way, @C came while you two were asleep.@PThe message was to forget about the favor and get well soon!
+363b1c	Oh, yes, @C came while you two were asleep. Somebody else will take care of the request, so you should have a good rest.
+363b84	Oh, yes, @C came while you two were asleep. I think it was to thank you. I was asked to give you this. It seems to be a thank-you present. How sweet!
+363c18	And @C left alone early this morning.
+363c40	Oh, yes, @C came while you two were asleep.@PIt seemed to be to thank you.@PI was asked to give you this.@PIt's "a token of thanks," I was told. You must have done something kind. But don't push yourselves too hard.
+363d20	Thank goodness... You're awake... Where are you, you ask?@PA kind person found you collapsed outside town and brought you here.@PHelping people is fine, but you mustn't be so reckless!
+363dc4	Welcome home. Will you rest for a while?
+363de8	\nThen sleep well...%k
+363e0c	Good morning. Do your best today, too!%k
+363e30	Are you all right? You're awake. I'm so glad...@PThe same person as before brought you home again.@PSay thank you this time!
+363e98	Are you all right? It's dangerous if you're not careful!@PThank goodness a kind person brought you home...@PWhen you meet again, say thank you!
+# Caro.
+36404c	We lost the delivery, didn't we?@PLet's go and apologize to @C.
+364084	It looks like @E is still around.
+36409c	There's still plenty of @E.@PLet's do our best!
+3640c4	Hey, let's hurry back to @C!
+3640e8	We have to gather lots of @I!
+364100	To make @I, we have to gather the ingredients first.
+364128	We just need to find out the weak point of @E, right?
+36414c	We just need to beat the guardian at the entrance of the Dwarven Ruins, right?
+364188	We just need to fix the pump, right?
+3641b0	We deliver this @I to @T, right?
+3641c8	@I should be here!
+3641e0	Let's hurry and find @T! Come on, let's go!
+364208	There's a lot of @E, so let's be careful!
+364230	Come on, let's beat @E!
+364250	We're going to @D, right? No stopping off on the way!
+364284	I don't know where we're supposed to go. Shall we ask around town a little more?
+3642bc	Hey, what are you going to do in a place like this when we've got no business here?
+3642f4	We did what @C asked us to!@PShall we zip back to town?
+364328	Yay! That's enough of them!
+36434c	Yay! We made @I!
+364368	Yay!@PWe found out the weak point of @E!
+364388	Yay! We beat the guardian!
+3643ac	Okay! We fixed the pump!
+3643cc	Okay! Delivery complete!
+3643e4	Here it is! This looks like @I!
+364400	I'm so glad. Safe and sound!
+364418	Okay! We've beaten enough of them!
+36443c	Yay! We beat @E!
+364458	You're right. We have to keep our promises.
+364474	It's almost too late for the request from @C. Is that okay?
+3644ac	Wait a second! Shouldn't we report to @C first?
+3644d8	That sounds like a lot of trouble... Why don't we help?
+364508	Somebody seems to be in trouble... Shall we help?
+364530	It sounds like something even we could do... Shall we try it?
+# Julio.
+364560	We lost the thing we were supposed to deliver.@PLet's go and apologize to @C.
+364594	Looks like @E is still around.
+3645ac	There's still plenty of @E.@PLet's do it!
+3645d0	Hey, let's hurry back to @C!
+3645f4	We've gotta gather lots of @I!
+364610	To make @I, we've gotta gather the ingredients first.
+364638	We've just gotta find out the weak point of @E, right?
+364660	We've just gotta beat the guardian at the entrance of the Dwarven Ruins, right?
+36469c	We've just gotta fix the pump, right?
+3646c8	We deliver this @I to @T, right?
+3646e4	Um, we're looking for @I, right?
+364704	Let's hurry and find @T! Come on, let's go!
+36472c	Hey, @E! We'll take you all on at once!
+364754	Hey, @E!@PI'm gonna knock you flying!
+364774	Hey, aren't we going to @D? This isn't it.
+364798	Where are we going, anyway? Didn't we forget to ask?
+3647d0	Hey, if we're coming all this way, let's go and ask if somebody needs something!
+364804	That's what @C asked us to do, all done.@PShould we zip back to town?
+36483c	Special 8
+364844	Special 7
+36484c	Special 6
+364854	All right! That's enough of them!
+364878	All right! @I is done!
+36488c	Yes!@PWe found out the weak point of @E!
+3648ac	Yes! We beat the guardian!
+3648d0	Yes! We fixed the pump!
+3648f4	Yes! Delivery complete!
+364914	We did it! Got @I!
+36492c	Heheh, looks like everything's fine!
+36494c	All right! We've beaten enough of them!
+364970	Yes! We beat @E!
+36498c	You're right. Let's hang in there a little longer.
+3649ac	It's almost too late for the request from @C. Is that okay?
+3649e4	Let's go see @C before we eat!
+364a04	That sounds like a lot of trouble... Should we help?
+364a2c	Somebody seems to be in trouble... Should we help?
+364a54	It sounds like something even we could do... Should we help?
+3667f0	Now we just need to report to @C, and we're done!
+366810	So when we go to @C, we're done!
+366830	Let's hurry and tell @C that @T is safe!
+366854	Let's hurry and take @T back to town!
+366878	Then let's explore a little more!@PWhen we've done what a quest asks,@Kwe can choose Quest from the menu at any time to zip back to town!@KDon't forget!
+366918	Then let's explore a little more!@PWhen we've done what a quest asks,@Kwe can choose Quest from the menu at any time to zip back to town!@KDon't you forget it!
+# The pitch-dark room.
+3669c4	.........It's pitch-dark! Let's turn back.
+3669ec	@PWe went through all that trouble to get here, and you want to go home empty-handed?!@PIn that case, I'll feel my way around... I wonder if there's something here...
+366a58	@PHey?! Where are you touching me?!!
+366a7c	@POw! Don't push me all of a sudden!@KHm, what's this? Some kind of switch...
+366ac0	@PWait! It might be a trap!
+366ae0	@PYou should've said that...@Kbefore I pushed it!
+366b04	@POh! The lights came on!@PThat switch just now...@KA transport gate? Looks like it's connected to the surface.
+366b5c	@PThey said it's where the spirits live, so I thought it'd be more run-down...@KIt's not what I imagined.
+366bb0	@PHeheh, looks like something fun is about to happen!
+# Before a battle.
+366bd8	Oh no!@P@T is being attacked by @E!
+366bf8	Hey, @T is being attacked by @E!
+366c14	We just need to find out the weak point of that @E, right?@PTo find out a weak point,@Kwe need Inspect Eye or a Magic Lens!
+366c7c	We've just gotta find out the weak point of that @E, right?@PTo find out a weak point,@Kwe need Inspect Eye or a Magic Lens!
+366ce4	What's that behind @E...? Is that @I?!
+366d0c	Urk! @E!@KDon't tell me that thing behind it is @I...
+366d40	Oh no! @T has been caught by @E!
+366d60	Yikes! @T has been caught by @E!
+366d80	That looks like @E!
+366d94	There it is! That's @E!
+366dac	Arche, let us put an end to this pointless battle...
+366dd8	Arche? I would rather avoid a pointless battle.
+366e04	Arche, won't you please step back?
+366e30	Arche! Listen, you... Knock it off already!
+366e5c	Hey, hey! Arche! We're friends, aren't we?!
+366e84	Hey! Rutee! We're friends, right? Let's make it love and peace!
+366ec0	Good grief... Is there anything in your head but money?
+366eec	Rutee! You should act your age a little more...
+366f1c	Rutee...
+366f28	Rutee... Won't you please step back?
+366f58	Hmph, are you stupid? Try thinking a little more!
+366f8c	Rutee, that's just like you... But treasure, even at a time like this...
+366fc8	Um, won't you step back this time?
+366fe8	We found it first!
+# Rutee and Mary want the treasure.
+36700c	%lAre you two after it, too?%k\n
+367034	Too bad! I had my eye on it first♪%k\n
+367068	It's all mine!%k
+367080	Why are you two here?!%k\n
+3670a8	That treasure is all mine!%k\n
+3670c8	Get in my way and I'll show no mercy!%k
+3670f4	%lOh, shut up!%k\n
+36710c	It's mine, so just stay out of my way!%k
+367140	%lOh, come on!%k\n
+367150	I saw this treasure first! You can't have it!%k\n
+36718c	Let's go, Mary!%k
+3671a4	%lGood grief, I guess I have no choice... There you have it. Sorry about this.%k
+3671d8	Honestly! We should check the enemy properly before we run!@PTo check an enemy, use Inspect Eye or a Magic Lens!
+36723c	Running away is fine, but...@Plet's check the enemy properly first!@PTo check an enemy, use Inspect Eye or a Magic Lens!
+3672ac	Hey, why did you beat it before we found out its weak point?!@POh, well. Let's go and apologize to @C.
+367300	Hey, we beat it before we found out its weak point!@POh, well. Should we go and apologize to @C?
+# Rumors around town.
+367344	They say Swindell's Shop has a new item called a Dark Bottle.
+367388	They say Swindell's Shop has a new item called a Holy Bottle.
+3673cc	They say a stone statue was found in the Floating Dead City.@PBut a statue wearing glasses? That's weird...
+367424	There was a big man with a gun in front of the Phantom Castle.@PBut he won't say a word when you talk to him, and he looks really scary...@PMaybe you have to dress like somebody he'd get along with...
+3674c4	There's a weird big man at the Tower of Trials!@PHe was yelling, "Isn't Stahn here yet?!"
+367518	I saw a couple lost in Hunter's Woods.@PThey seemed to be fighting. Was that what they call a lovers' quarrel?
+36758c	I saw a man who looked like a scholar at the entrance of the Pitch-Black Mines.@PHe was muttering something. I just don't get intellectuals.
+3675fc	I saw a Kunoichi! She got away, though...@PMaybe you have to be a Kunoichi, too... Ninja are very careful, after all...
+36767c	It's them! They're the ones who pocketed the delivery!
+3676ac	They say that black mist cleared up! But nobody wants to go near the place...@PWell, you don't know what might happen! If the dragon came back to life...
+367730	They say a strange castle has appeared southwest of town!
+36775c	They say the transporter to the Floating Dead City started working before anyone knew it.@PWho in the world fixed it...?
+3677ac	Sister Mil used to be quite a tomboy... Heehee♪ You see~...@PYou never really know about people, do you...?
+367810	The Elder is so soft on his granddaughter, Elaine! Well, old folks can't say no to their grandchildren.
+367850	Jean seems to have a crush on Lucia! You know what they say.@PBoys like to tease the girl they like!
+3678b4	Nothing will ever cure Polpol of his gambling!@PWell, they say many skilled craftsmen are oddballs...
+367918	Maybe it wouldn't be so bad to be a Gambler...@PYou only live once! It's all or nothing!
+367974	Collecting jewels seems to be Rose's hobby!@PWell, I like rumors better...
+3679c0	A Model's sexy poses are simply irresistible...@PEverybody should see them once in their life...
+367a10	They say there are some real finds out there!@PMaybe I'll go and look for them, too!
+367a60	Do you know about the Katz? They're so cute~@PCute animals really soothe the heart~
+367ab4	Did you hear? Under that armor, Sir Mendel is really a beautiful girl! Just kidding! Of course it's a lie!
+367b08	A Jester can come back from anywhere~@PMaybe it's from always wandering around? They might be more amazing than you'd think!
+367b78	You take less damage from your own attribute! But you deal less damage, too.
+367bc0	If you're going to fight monsters, watch the attributes! If you get the matchup wrong, you'll be sorry!
+367c08	If you want stones, go to the Pitch-Black Mines. There are mines there, so you'll never run short of stones.
+367cec	They say monsters have appeared in the Great Tree Shrine, too.@PThey may be weak, but sooner or later, even this town...
+367d3c	When you run, enemies can take you by surprise, so be careful.
+367d74	They say a Thief can open any lock.
+367dac	There's a statue of Eryante, the god of the hunt, in Hunter's Woods.@PIt stands out, so it's the perfect place to meet up!
+367e10	They say there are more and more monsters in the Pitch-Black Mines lately...
+367e48	They say the bandits have their hideout in the Ancient Water Castle.
+367e78	The Tower of Trials is dangerous. If you don't trust your own skill, stay away from it.
+367eb8	They say a Fighter can break rocks bare-handed.
+367ee4	If you're going to the Pitch-Black Mines, don't forget a Pickaxe!
+367f18	Hey, is Sir Glyde really a knight?@PI mean, he only ever seems to do housework...
+367f70	They say Sir Mendel is a skilled knight. Well, with a personality like that, though...
+367fb0	Under Swindell's bandanna is... Oh, I can't say any more than that!
+367ff0	Tiger Puffer is hard to prepare...@PI'd say only a Wonder Chef can do it.
+3680b8	If your level is low, fight the monsters in the Great Tree Shrine.@PEven a beginner shouldn't have any trouble there.
+368120	Moneymaking is so nice! You earn money just by walking...@PI should've been born a Merchant...
+368180	There are people looking for a girl with green bobbed hair...@PDo they mean Lucia?
+3681d8	A lot of people have been getting lost in Hunter's Woods lately, and it's a real problem.@PAnd we told them so many times not to go near the deep part of the woods...
+36823c	They say the elevator in the Pitch-Black Mines has been fixed.
+368268	They say the ghosts of miners appear in the Closed Section of the Pitch-Black Mines.
+36829c	They say a Thief can avoid traps.
+3682d0	Deep in the Eternal Ice Cave, it's a frozen world. If you're not careful, you'll freeze to death!@PIf you go, don't forget clothes with Cold Resistance.
+36833c	They say the Ancient Water Castle is full of traps set by bandits.
+368374	They say Swindell's wife left when Nick was little...@PI don't know why... But I feel sorry for poor Nick...
+3683e0	If only I could run like the wind...@POh, I want Swift Feet...
+368424	They say some monsters can't be beaten with a sword.
+36845c	They say there are dwarven ruins deep in the Pitch-Black Mines.@PAnd deep inside them... I wonder what's there.
+3684bc	She sells seashells by the sea... What am I doing, you ask?@PPracticing for Fast Casting! It comes in handy when you chant spells!
+36851c	There are hunting traps in Hunter's Woods, so watch out!
+368554	Tiger Puffer is hard to prepare...@PI'd say only a Wonder Chef can do it.
+3685a8	They say it's so hot in the Tower of Trials that you could get burned!@PIf you go, you'd better wear something with Heat Resistance.
+368610	They say a Doctor can heal everyone's wounds just by walking.
+368648	If you had Retreat, you could get right out even when you're lost...
+368688	Dancers are great, aren't they?!@PThey can restore their friends' TP just by dancing!
+3686cc	They say a Musician has the power to bring out hidden talent, called Fast Growth.
+368720	If magic doesn't work, fight with your weapon! If that doesn't work, either... you might want to run...
+36876c	There's an informant in the Ancient Water Castle. If you're in trouble, try asking.@PIt isn't free, though...
+3687cc	They say the Floating Dead City had become a home for spirits...@PThose must be the Aetherians...
+36881c	They say the explorers who went to the Floating Dead City came back hurt...
+36885c	Maybe it wouldn't be so bad to be a Gambler...@PYou only live once! It's all or nothing!
+3688c0	When there's nothing else you can do, you should Gamble!@PWell, it's fine if you win, but if you lose...
+36891c	Did you hear? About the castle that appeared southwest of town?@PIt came out of nowhere, so everyone's calling it the Phantom Castle...
+368980	They say the black mist east of town was gone before anyone knew it.
+3689bc	@T seems to have gone to @D.
+3689d8	Somebody saw @T in @D.
+3689f8	Come to think of it, I saw @T in @D.
+368a18	They say something called @E shows up in @D.
+368a38	They say @D is a nest of @E now.
+368a60	I hear there's @I in @D.
+368a78	@T should be in @D.
+368a90	@C seems to have a favor to ask you two.
+368abc	They say there's a real find called @I in @D.
+368ae8	Have you heard of @I?@PThey say it's somewhere in @D.
+368b18	Town Rumors

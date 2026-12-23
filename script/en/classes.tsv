@@ -1,0 +1,271 @@
+id	en
+# Outfits and classes: menu name, then the same name for dialogue. The dialogue names in the ROM are partly early drafts;
+# ours always match the menu name.
+2b8a54	Bishop
+2b8a64	Mystic
+2b8a6c	Mystic
+2b8a7c	Druid
+2b8a84	Druid
+2b8a94	Priestess
+2b8a9c	Priestess
+2b8aac	Priest
+2b8ab4	Priest
+2b8ac4	Gourmet Samurai
+2b8ad0	Gourmet Samurai
+2b8adc	Juggler
+2b8ae4	Juggler
+2b8af0	Conjurer
+2b8afc	Conjurer
+2b8b04	Illusionist
+2b8b10	Illusionist
+2b8b24	Trickster
+2b8b2c	Trickster
+2b8b3c	Physicist
+2b8b4c	Physicist
+2b8b58	Astronomer
+2b8b68	Astronomer
+2b8b74	Theologian
+2b8b80	Theologian
+2b8b88	Inventor
+2b8b94	Inventor
+2b8b9c	Geologist
+2b8bac	Geologist
+2b8bb8	Oceanographer
+2b8bc8	Oceanographer
+2b8bd4	Meteorologist
+2b8be4	Meteorologist
+2b8bf0	Volcanologist
+2b8c00	Volcanologist
+2b8c0c	Dancing Princess
+2b8c18	Dancing Princess
+2b8c2c	Shadow Dancer
+2b8c38	Shadow Dancer
+2b8c4c	Idol
+2b8c54	Idol
+2b8c60	Shrine Maiden
+2b8c68	Shrine Maiden
+2b8c7c	Tap Dancer
+2b8c88	Tap Dancer
+2b8c98	Water Juggler
+2b8ca8	Water Juggler
+2b8cb0	Street Performer
+2b8cc0	Street Performer
+2b8cc8	Fire Dancer
+2b8cd4	Fire Dancer
+2b8ce8	Treasure Hunter
+2b8cf4	Treasure Hunter
+2b8d08	Assassin
+2b8d10	Assassin
+2b8d1c	Phantom Thief
+2b8d28	Phantom Thief
+2b8d30	Brigand
+2b8d3c	Brigand
+2b8d44	Pirate
+2b8d50	Pirate
+2b8d58	Spy
+2b8d60	Spy
+2b8d68	Witch Lord
+2b8d74	Witch Lord
+2b8d80	Wizard Lord
+2b8d8c	Wizard Lord
+2b8d98	Necromancer
+2b8da0	Necromancer
+2b8db0	Enchantress
+2b8dbc	Enchantress
+2b8dd0	Enchanter
+2b8dd8	Enchanter
+2b8de8	Thunder Mage
+2b8df4	Thunder Mage
+2b8e04	Earth Mage
+2b8e0c	Earth Mage
+2b8e1c	Aqua Mage
+2b8e24	Aqua Mage
+2b8e34	Wind Mage
+2b8e40	Wind Mage
+2b8e50	Flare Mage
+2b8e58	Flare Mage
+2b8e68	Ninja Master
+2b8e78	Ninja Master
+2b8e88	Secret Agent
+2b8e94	Secret Agent
+2b8e9c	Demon Sealer
+2b8ea8	Demon Sealer
+2b8eb0	Kunoichi
+2b8ebc	Kunoichi
+2b8ed0	Jiraiya
+2b8edc	Jiraiya
+2b8ef0	Tsunade
+2b8ef8	Tsuchigumo
+2b8f04	Tsuchigumo
+2b8f10	Tsunade
+2b8f1c	Tsunade
+2b8f28	Kirigakure
+2b8f34	Kirigakure
+2b8f40	Kamaitachi
+2b8f48	Kamaitachi
+2b8f54	Arashi
+2b8f58	Arashi
+2b8f64	Flame Ninja
+2b8f74	Flame Ninja
+2b8f80	Fallen Monk
+2b8f8c	Fallen Monk
+2b8f94	Prophet
+2b8fa0	Prophet
+2b8fa8	Pilgrim
+2b8fb8	Pilgrim
+2b8fc0	Shaman
+2b8fcc	Shaman
+2b8fd8	Heavy Archer
+2b8fe8	Heavy Archer
+2b8ff0	Sniper
+2b8ff8	Sniper
+2b9004	Artemis
+2b900c	Artemis
+2b9018	Little Li Guang
+2b9024	Little Li Guang
+2b902c	Thunder Archer
+2b903c	Thunder Archer
+2b9050	Huntress
+2b9058	Huntress
+2b9064	Hunter
+2b906c	Hunter
+2b9078	Ice Archer
+2b9088	Ice Archer
+2b9094	Shooter
+2b909c	Shooter
+2b90a8	Iron Fist
+2b90b4	Iron Fist
+2b90bc	Overlord
+2b90c4	Overlord
+2b90cc	Monk
+2b90d0	Monk
+2b90d8	Thunder Fighter
+2b90e4	Thunder Fighter
+2b90ec	Stone Fighter
+2b90fc	Stone Fighter
+2b9108	Ice Fighter
+2b9118	Ice Fighter
+2b9120	Gale Fighter
+2b9130	Gale Fighter
+2b913c	Blazing Fighter
+2b9148	Blazing Fighter
+2b9154	Sword Master
+2b9160	Sword Master
+2b9168	Magic Swordsman
+2b9174	Magic Swordsman
+2b917c	Holy Swordsman
+2b9188	Holy Swordsman
+2b9194	Thunder Swordsman
+2b91a0	Thunder Swordsman
+2b91a8	Amazon
+2b91b0	Amazon
+2b91bc	Berserker
+2b91c4	Berserker
+2b91d0	Sleet Swordsman
+2b91dc	Sleet Swordsman
+2b91e4	Gale Swordsman
+2b91f4	Gale Swordsman
+2b9200	Flame Swordsman
+2b920c	Flame Swordsman
+2b9214	Thief
+2b9220	Thief
+2b9228	Driller
+2b9230	Driller
+2b923c	Valkyrie
+2b9244	Valkyrie
+2b9254	Model
+2b925c	Model
+2b9264	Magician
+2b9270	Magician
+2b9278	Katz
+2b9284	Katz
+2b9290	Scholar
+2b929c	Scholar
+2b92a4	Musician
+2b92b0	Musician
+2b92b8	Nurse
+2b92bc	Nurse
+2b92c4	Doctor
+2b92cc	Doctor
+2b92d4	Jester
+2b92e0	Jester
+2b92e8	Wonder Chef
+2b92f4	Wonder Chef
+2b9304	Dancer
+2b9310	Dancer
+2b9318	Gambler
+2b9324	Gambler
+2b9334	Merchant
+2b9340	Merchant
+2b9348	Witch
+2b9350	Witch
+2b935c	Wizard
+2b9364	Wizard
+2b9370	Ninja
+2b9378	Ninja
+2b9380	Cleric
+2b9388	Cleric
+2b9394	Archer
+2b939c	Archer
+2b93a8	Fighter
+2b93b4	Fighter
+2b93bc	Swordsman
+2b93c4	Swordsman
+2b93cc	Narikiri Master
+2b93d8	Narikiri Master
+2b93e4	Dymlos
+2b93ec	Dymlos
+2b93f8	Ami
+2b93fc	Ami
+2b9404	Mirald
+2b940c	Mirald
+2b9418	Celsius
+2b9420	Celsius
+2b942c	Lilith
+2b9430	Lilith
+2b9438	Dhaos
+2b9440	Dhaos
+2b9448	Ras
+2b944c	Ras
+2b9454	Chat
+2b945c	Chat
+2b9468	Fog
+2b9470	Fog
+2b947c	Meredy
+2b9484	Meredy
+2b9490	Keele
+2b9494	Keele
+2b949c	Farah
+2b94a0	Farah
+2b94a8	Reid
+2b94b0	Reid
+2b94b8	Johnny
+2b94c0	Johnny
+2b94cc	Kongman
+2b94d4	Kongman
+2b94e0	Mary
+2b94e4	Mary
+2b94ec	Chelsea
+2b94f4	Chelsea
+2b9500	Woodrow
+2b9508	Woodrow
+2b9514	Philia
+2b951c	Philia
+2b9528	Leon
+2b952c	Leon
+2b9534	Rutee
+2b953c	Rutee
+2b9548	Stahn
+2b954c	Stahn
+2b9554	Suzu
+2b955c	Suzu
+2b9564	Arche
+2b956c	Arche
+2b9578	Claus
+2b9580	Claus
+2b958c	Mint
+2b9590	Mint
+2b9598	Chester
+2b95a0	Chester
+2b95ac	Cress
+2b95b0	Cress

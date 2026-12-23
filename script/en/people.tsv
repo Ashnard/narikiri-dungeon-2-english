@@ -1,0 +1,130 @@
+id	en
+# People and places. The first list is used in dialogue (@T, @C, 74 pixels at most), the second in the menus.
+2befe8	Explorer Al
+2beff4	Explorer Saul
+2bf004	Explorer Lloyd
+2bf014	Explorer Karl
+2bf024	Explorer Mark
+2bf034	Miner Leck
+2bf044	Miner Clay
+2bf054	Miner Jeff
+2bf064	Miner Sam
+2bf070	Miner Colin
+2bf080	Hunter Harry
+2bf090	Hunter Ross
+2bf09c	Hunter Ralph
+2bf0ac	Hunter Sims
+2bf0bc	Hunter Danny
+2bf0cc	Thanatos
+2bf0d8	Ciel
+2bf0e0	Stella
+2bf0e8	Ada
+2bf0f0	Quickie
+2bf0fc	Stevia
+2bf108	Sister Mil
+2bf118	Elder Lyell
+2bf128	Polpol
+2bf134	Chef Beck
+2bf144	Rose
+2bf14c	Edda
+2bf154	Lutz
+2bf15c	Lucia
+2bf164	Nick
+2bf174	Swindell
+2bf180	Elaine
+2bf18c	Jean
+2bf194	Sir Glyde
+2bf1a4	Sir Mendel
+2bf1b4	Sir Leonis
+2bf1c4	Ras
+2bf1cc	Chat
+2bf1d8	Fog
+2bf1e4	Meredy
+2bf1f0	Keele
+2bf1f8	Farah
+2bf200	Reid
+2bf208	Johnny
+2bf214	Kongman
+2bf220	Mary
+2bf228	Chelsea
+2bf234	Woodrow
+2bf240	Philia
+2bf24c	Leon
+2bf254	Rutee
+2bf260	Stahn
+2bf268	Suzu
+2bf270	Arche
+2bf27c	Claus
+2bf288	Mint
+2bf290	Chester
+2bf29c	Cress
+2bf2a4	Al
+2bf2a8	Saul
+2bf2ac	Lloyd
+2bf2b4	Karl
+2bf2b8	Mark
+2bf2bc	Leck
+2bf2c0	Clay
+2bf2c4	Jeff
+2bf2cc	Sam
+2bf2d0	Colin
+2bf2d4	Harry
+2bf2d8	Ross
+2bf2dc	Ralph
+2bf2e0	Sims
+2bf2e4	Danny
+2bf2ec	Thanatos
+2bf2f4	Ciel
+2bf2f8	Stella
+2bf2fc	Ada
+2bf304	Quickie
+2bf30c	Stevia
+2bf314	Sister Mil
+2bf31c	Lyell
+2bf324	Polpol
+2bf32c	Chef Beck
+2bf334	Rose
+2bf33c	Edda
+2bf344	Lutz
+2bf348	Lucia
+2bf34c	Nick
+2bf354	Swindell
+2bf35c	Elaine
+2bf364	Jean
+2bf36c	Glyde
+2bf374	Mendel
+2bf37c	Leonis
+2bf384	Ras
+2bf388	Chat
+2bf390	Fog
+2bf398	Meredy
+2bf3a0	Keele
+2bf3a4	Farah
+2bf3a8	Reid
+2bf3b0	Johnny
+2bf3b8	Kongman
+2bf3c0	Mary
+2bf3c4	Chelsea
+2bf3cc	Woodrow
+2bf3d4	Philia
+2bf3dc	Leon
+2bf3e0	Rutee
+2bf3e8	Stahn
+2bf3ec	Suzu
+2bf3f4	Arche
+2bf3fc	Claus
+2bf404	Mint
+2bf408	Chester
+2bf410	Cress
+# Dungeon names inside dialogue (@D, @d): "the" belongs to the name. The world map has a table of its own.
+2bf414	the Dragon Maze
+2bf420	the Great Tree Shrine
+2bf42c	the Phantom Castle
+2bf434	Hunter's Woods
+2bf440	the Floating Dead City
+2bf44c	the Ancient Water Castle
+2bf458	the Tower of Trials
+2bf464	the Eternal Ice Cave
+2bf470	the Pitch-Black Mines
+2bf4a4	Julio
+2bf4b0	Caro

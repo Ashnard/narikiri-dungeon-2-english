@@ -1,0 +1,98 @@
+id	en
+2bf47c	???
+2c1cd0	Talk to %s\nor to %s?
+2c3820	%0tLeft/Right: change the character you control
+2c3850	Left/Right: choose a character\n
+2c3868	Up/Down: switch control
+2c3a0c	????
+# The game prints the dish, clothing or accessory name next to these.
+2c3a64	: cook this dish?
+2c3a74	 is ready!%k
+2c4808	 outfit made!
+2c3ad4	%0t%lSet the text display speed.
+2c3dd4	%0t: equip this accessory.
+2c3df0	\n  Wearing \s
+2c4034	Use Inspect Eye or a Magic Lens to find out its weak point, right?
+2c4158	The Elder told us to go check on the townspeople, remember?
+2c4324	%0tQuests Accepted: %4d\nQuests Completed: %4d%k
+2c44e0	Play Time     %3d:0%1d
+2c44f8	Play Time     %3d:%2d
+# Behind an arte's description: TP cost, then its elements.
+2c4588	  TP: %2d
+2c4598	\s
+2c45a4	 Elemental
+2c45a8	 Dark
+2c45ac	 Light
+2c45b0	 Thunder
+2c45b4	 Earth
+2c45b8	 Water
+2c45bc	 Wind
+2c45c0	 Fire
+# Columns: a word before two or more spaces takes one cell a letter.
+2c45ec	Attack   %4d\n
+2c4600	Defense  %4d\n
+2c4614	Wisdom   %4d\n
+2c4624	Agility  %4d\n
+2c4638	Accuracy %4d\n
+2c4648	Evasion  %4d\n
+2c4664	Next  -------
+2c4674	Next  %7d
+2c4cb8	Attack     %4d\n
+2c4ccc	Defense    %4d\n
+2c4ce0	Wisdom     %4d\n
+2c4cf4	Agility    %4d
+2c6054	Attack    %5d\n
+2c6068	Defense   %5d\n
+2c607c	Wisdom    %5d\n
+2c6090	Agility   %5d\n
+2c4ba0	%0t%lPress L or R to see clothing information.
+2c4d08	????
+2c5938	            (Tales of Eternia)
+2c5ce4	            (Tales of Destiny)
+2c5f78	            (Tales of Phantasia)
+2c63c0	Far from home and not at full strength, yet still formidable.
+# Name entry. %h keeps one cell a letter so that the letters line up with the cursor.
+2c7854	%hABCDE FGHIJ KLMNO%h\n
+2c7840	%hPQRST UVWXY Z%h\n
+2c782c	%habcde fghij klmno%h\n
+2c7810	%hpqrst uvwxy z%h\n
+2c77e4	%h12345 67890        Back%h\n
+2c77bc	%h!?#&: +-*/= ~`'.   OK%h
+2c7904	%hABCDE FGHIJ KLMNO%h\n
+2c78ec	%hPQRST UVWXY Z%h\n
+2c78d4	%habcde fghij klmno%h\n
+2c78b8	%hpqrst uvwxy z%h\n
+2c788c	%h12345 67890        Back%h\n
+2c7868	%h!?#&: +-*/= ~`'.   OK%h
+2c7954	%hpqrst uvwxy z%h\n
+2c7938	%h12345 67890        Back%h\n
+2c791c	%h!?#&: +-*/= ~`'.   OK%h
+2c912c	Attack:
+2c9138	Resist:
+2c9140	Weak:
+307858	You avoided the trap!%k
+31303c	Keep holding the L Button to guard.%k\n
+31207c	←Mine No. 1, Mine No. 2%k
+3120a0	→Closed Section: Keep Out%k
+3120cc	←Mine No. 3%k
+3120e0	→Closed Section: Keep Out%k
+312c30	↑Gathering Grounds\n←Forest Entrance
+312c4c	↑Eryante's Spring\n→Forest Exit
+312c70	↑Hunting Grounds II
+312c84	↑Hunting Grounds I\n←Hunting Grounds II
+312ea8	↑Hidden Spring
+312eb8	→Birds' Forest\n←Hunting Grounds I
+312edc	↑Monsters' Forest\n→Hunting Grounds I
+340c34	I want to see what kind of world these children will build.
+34d084	Cooking
+34d0c0	Group Hunt
+34d0cc	Hunt
+36acb8	???
+3734e8	Score    %6d\nMax Combo%6d%k
+373504	%lRank %s%k
+373558	%lWaiting for the other player.\nPress B to cancel.
+3735b0	%lTransferring data.\nPress B to cancel.
+3736fc	%lTrade clothing: connect the Game Link Cable, then press the A Button.
+3740a0	%0t%lSaving failed.%k
+307a80	Do not turn off the power.
+307acc	You may turn off the power.\n\n

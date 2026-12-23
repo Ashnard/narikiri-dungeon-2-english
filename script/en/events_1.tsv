@@ -1,0 +1,458 @@
+id	en
+# Battle messages, rocks, chests and doors.
+3033c8	Got away safely.
+3034ec	Got away safely.
+303804	Aqua Cure
+3038a4	Nothing happened.
+3038ac	TP restored
+3038b8	Accuracy up!
+3038c8	Enemy stunned
+3038d0	HP restored
+303c0c	It's a huge rock.\nUse an arte to break it?
+303c30	It's a huge rock.\nUse a Pickaxe to break it?
+303c58	You need a Pickaxe or an arte to break this huge rock.%k
+303d04	Break this rock?
+303d20	Use a Pickaxe to break this rock?
+303d4c	You need a Pickaxe or an arte to break this rock.%k
+303d80	It was empty.%k
+303d94	You got: %s.%k
+303db0	You found: %s!\nBut you can't carry any more.%k
+303de0	Hold it right there!%k
+303df8	Wait just a minute!!%k
+303e14	The treasure chest was really: %s!!%k
+303e78	Dimension
+303e80	Bandits
+303e88	Outdoors
+303e90	Indoors
+303e98	Flame
+303e9c	Ice
+303ea0	Undead
+303ea8	Ruins
+303eac	Cave
+304da0	Hey! @T is surrounded by enemies!
+304dc8	Oh no! @T is surrounded by enemies!
+# The Valkyrie.
+304df4	That, too, may be called a wise decision... Let the weak depart!
+304e24	Then show me that you can drive me back! My lord Odin is the god of war...@PHe acknowledges only the strong! Let me see it, then... Your power!
+304e90	Challenge me as many times as you like! I shall strike you down each time!@PThat is my duty as a maiden of war! Well? What will you do?
+304ef0	I am the guardian of the Key of Time, and an apostle of Odin, god of war...@PYou have done well to come this far. Now, fight me and claim your victory!@PDo so, and the Key of Time shall be yours! Now, what is your answer?!
+# Dhaos.
+304fa0	Never show yourselves before me again... It is for your own good...
+304fd4	How absurd... It is impossible for the likes of you to defeat me...@PI stand in a realm that no one may ever violate... Yes, we are different!@PThe very worlds that you and I carry on our backs!
+305064	Why? What are you fighting for?@PDo you mean to stand in my way?
+3050a4	Who are you?@PI know nothing of you. Leave this place...@PI have no reason to fight you. Or is it that you intend to defeat me?
+# Celsius.
+30511c	I see. Then don't come here again. I don't want anyone to touch me...@PThat's right, neither my body nor my heart...
+305170	I see. Then shall we sleep together? I'll prepare a coffin of ice for you...@PDon't worry, I won't let it hurt. The cold will wipe everything away...@PYes, both hatred and sorrow!
+3051f8	You again... Don't get in my way!@PPlease...
+305234	Are you the ones disturbing my sleep? What do you want in this world of ice?@PI don't want anyone to bother me... All I want is to sleep in peace...
+3052b4	What do we do? Do we fight her?
+3052c8	What do we do? Do we fight her?
+3052e0	Baiba! That is Celsius, the Greater Craymel of Ice!
+305308	Impossible! This isn't supposed to be Eternia...@PWait a minute...@PThis is a world where the power of memories from other worlds gathers...@PWhich means... This is an illusion created by the power of memory?!
+305390	No way! Why are you here?@PThis is another world, right? What's going on?
+3053e0	Wh-What?! What's Celsius doing here?!
+30541c	Dhaos...
+305428	No way! What's he doing here?!@PThis is bad! Really bad!
+30546c	I-Impossible!@PThis abnormal distortion in the energy field...@PHm, could this be an illusion created by the power of the memories that gather in this world?@PIf so, it's an illusion with a physical body... And of all people, it had to be him... This is downright malicious!
+305528	Wh-Why is Dhaos here...? Oh, Mother...
+305550	Damn it! Why...@PWhy is this bastard here?!
+30558c	Dhaos!! What are you doing here?!
+3055ac	Valkyrie
+3055b4	Dhaos
+3055bc	Celsius
+3055c4	What do you want? I have no reason to fight you...@PI do not wish to waste my time. The one you seek is elsewhere. Leave this place...
+305644	It's locked.\nUse an arte to open it?
+305670	It's locked.\nUse a Lockpick Set?
+3056a0	You need a Lockpick Set or an arte to open this door.%k
+3056d8	Your Pickaxe broke!%k
+3056fc	Your Lockpick Set broke!%k
+# Rescues.
+305724	Children of hope, you must not give up!@PIt is far too soon for you to fall. Now, rise to your feet!
+305780	Yeah? If you sleep in a place like this, you'll get all whatsit. If you're gonna sleep, do it at home!@PGeez, what a pair of kiddos! I'll carry you home myself!
+3057f4	Hang in there, you two! Stay with me!@PYour wounds aren't deep! I'm taking you back to town right now!
+305850	Hey, you two, hang in there! Don't you give up yet!@PCome on, hold on to me. I'll have you home in no time!
+3058bc	You're still breathing. Thank goodness...@PPlease hold on! I'll take you back to town right away.
+305914	Aw, this is bad... Hey! Hang in there!@PDon't you go kicking the bucket on me! I'm taking you home right now.
+305978	What happened, you two?! Are you all right?!@PHang in there! I'll get you back to town in no time!
+3059d8	Nobody ever found out what became of them...%k
+305a0c	Tower Guard
+305a18	Weaklings! Begone!%k
+305e30	I see, so that's how it is...%k\n
+305e54	There he is! It's Cress!%k
+305e70	%lWait! Something's strange...%k
+305e90	Damn it! What the heck is that guy?!%k
+# Ras as a peddler.
+307358	You don't seem to have enough money.
+307374	You don't seem able to carry any more.
+307390	I see. It looks like you don't need anything. Well, knowing when to back off is important in business.@PUntil the next time, then!
+3073e8	Here you are, then...@PI look forward to your next visit. Take care on your way.@PI'll be cheering for you from the shadows!
+30744c	That will be %d Gald.
+307460	I'm supposed to be a peddler, you see. Is there anything you need?
+# Nick as a peddler.
+307490	Ya haven't got enough money, friend.
+3074b0	Ya can't carry any more than that.
+3074c8	What's this? You're a real tightwad! Business bad or somethin'?@PThat'll never do! Well, hang in there!
+307528	Thanks a bunch~!@PIf ya ever need anythin', come see the Nick branch of Swindell's Shop!@PGood luck, @B, my friend! An' you too, @G!
+30758c	That'll be %d Gald~!
+3075a4	Welcome to the Nick branch of Swindell's Shop!@PWon't ya buy somethin'?
+# Presents from bandits, in disguise.
+3075e8	Good work out there! Here! This is for you!@PIt's @I!@PA boss has to treat the underlings once in a while, right?@PGood luck, then!
+307660	You two have it rough, too. Oh, I know! Take this with you...@PIt's @I. Eat it later...@PDon't be shy, take it. I had some to spare. Take care out there.
+3076e4	You've come a long way, you two...@PTake this @I with you.@PIt should come in handy somehow. Do take care on your way.
+307750	There's no keyhole in this door. There must be some kind of device that opens it.
+30778c	Hey! This door doesn't have a keyhole.@PIs there some kind of trick to it?
+3077c0	So this is a Memory Circle.@PIf I remember right, we can save and change clothes on top of these, right?
+30780c	So this is a Memory Circle.@PWe can save and change clothes on top of these, right?
+307870	Nothing's happening. It looks broken.@P...I don't think it'll be easy to repair.@PDon't we have any clothes that could help us fix it?
+3078cc	Nothing's happening. Is it busted?@P...Looks hard to repair.@PDon't we have any clothes that could help us fix it?
+3079b0	It's too dangerous for us to go any farther. We aren't strong enough.
+3079d8	Hey! There are some tough-looking monsters prowling around.@PLet's turn back.
+307a10	Peddler
+307a1c	Back to Game
+307a28	Suspend
+307a34	Save your current state\nand quit the game?
+307a60	Saving suspend data.\n
+307a98	%lSaving failed.%k
+307ab0	Suspend data saved.\n
+307ae0	-Caution-\n
+307aec	 Suspend data is erased\n
+307b04	 once you load it.
+307b24	.........%k
+# Friends who hold the line before the last battle: "go on", "refused", "accepted", "take me with you".
+307b30	Leave this to me and go on ahead! I can see it: your victory!@PFor Seyfert is guiding you!
+307ba4	I see. Then it can't be helped... I will be here. Call for me when things get hard!
+307bec	I see a light within you. I came here in search of it!@PThat is why now is the time to fight!@PYes, with Seyfert to guide us!
+307c5c	Shall I go with you? I swear on the name of Ras... No, of Rassius, that I will protect you!
+307cac	Please go on ahead! I can be useful, too!@PDon't worry! After all, I'm a descendant of the great pirate Aifread!
+307d1c	I see... But tell me if things get rough, okay? I can fight, too!
+307d68	Aye aye, sir! You have the helm!@PAfter all, you two are the captains of this battle!
+307dbc	You don't have to say it, I already know! You need my strength, right?@PSo... Please take me with you!
+307e1c	Yeah! Good luck, kiddos! I'll take care of the whatsit here!@PNow it's getting fun! Bring it on, monsters!
+307e90	Yeah... I see. Well, y'know, when things get tough, just say so, okay?@PI'm ready whenever you are.
+307edc	Yeah! Leave it to me! To the immortal Fog!@PNo matter how whatsit they are, I'll smash 'em to bits!
+307f40	Yeah! This is it, huh? This one's gonna be a real whatchamacallit!@PTake me with you!
+307f84	Meredy will help, too! You two go on ahead!@PIt is okay, Quickie is here, too! Meredy is not scared!
+307fe0	Oh. Good luck, then...@PTell Meredy if it gets too hard. Meredy will come to help!
+30801c	Meredy will do her best!@P@B and @G, do your best, too!
+30804c	Hweel! If we all fight together, it will be okay!@PWe are friends! Right? So take Meredy with you, okay?
+3080a8	I'll prove that I can do it, too!@PYou've both seen my Craymel artes, haven't you?@PNow, leave this to me and go on ahead!
+30811c	Don't be stupid! This isn't a game!@PNo... You're right. You already know that much...@PAll right, I won't stop you. But tell me if things get hard...@PIf I'm good enough for you, I'll lend you my strength...
+3081c8	Let's go! There's no limit to how strong a person can become!@PSimply because there's somebody they want to protect...@PThat's why we can do it. Both you and me!
+308240	The odds of winning aren't high. It might be a reckless battle...@PBut even so, there are times when we have to do it.@PThat's what I learned from you. So take me with you, too!
+3082d8	I'll hold them off here, so you two go on ahead!@PDon't worry, I just know we can do it! So go on!
+30832c	I see... No, I won't stop you...@PBut tell me if things get hard, okay? I'll be right there!
+308384	Let's go! I don't want to lose this battle!@PNot to the enemy, and not to myself!
+3083c0	I've been waiting for you! You're going, right? Then take me with you!@PI want to do what I can right now... And I don't want to have any regrets!
+30843c	Go on, leave this place to me!@PI'll be fine! I can handle this much, one way or another!
+30848c	All right... But don't be stubborn about it!@PTell me if it gets rough. I'm always ready to give you a hand!
+3084e8	There's no way we can lose! Not when there are people we've gotta protect!@PRight, you two?! Let's go! This is where the real battle starts!
+308554	I just couldn't get you two out of my head...@PNext thing I knew, I was here. I mean, we're friends!@PLet's go! You're taking me along, right?
+3085dc	What I can do now is sing for you!@POnward, heroes! A song of triumph awaits you~♪
+30863c	All right... But don't do anything crazy! I'm always ready to lend you my strength!
+308690	A song of triumph for you two! It's my present to you!@PThe performance of a lifetime! Leave it all to the great Johnny~♪
+3086f8	Songs change with the times, they say... Let's make this a world fit for cheerful songs!@PTake me along, boys and girls! That's how the story always goes~♪
+30876c	C'mon! Get going already! What are you standing around for?!@PI'll clean up the small fry here for you!
+3087d0	Always acting tough... You two are crazy! If you change your minds, come back.@PI'll lend you a hand anytime!
+30882c	That's more like it! Leave it to me!@PFive seconds! I'll clean 'em all up in five seconds!
+308874	Hah! I told you brats to stay out of this!@P...Like you'd ever listen to that. Well, that's why I came!@PTake me with you! I promise you won't regret it!
+308908	Go on... Leave this place to me.@PNow then, monsters, bring it on! I'll put you out of your misery!!
+30895c	I see... But promise me something...@PThat you'll call me when things get hard! I don't want any more regrets...
+3089b4	Shall we go? This is the moment of truth!@PFor me, and for you...
+3089ec	Won't you take me with you? To be honest, I'm afraid...@PI'm as afraid of losing you two as I am of losing my memory...
+308a50	Even I can be of help, right?@PSo please don't lose! I'll do my best, too!
+308a9c	You're right... I guess I'd only slow you down...@PBut please tell me when you need me, okay? I want to help you, even just a little...
+308b08	Thank you... I'll do my best!@PWe can't afford to lose! Not in love, and not in this battle!
+308b58	I've been waiting for you! Please take me with you!@PI mean... We're friends, aren't we?
+308ba4	I'll take care of things here. Go!@PYou two will never lose! Believe in your own strength.
+308c00	I understand. I won't press you any further...@PBut tell me if it becomes too hard. I'll be waiting here for you...
+308c60	Shall we go? For the people I must protect, and for the two of you, I'll fight with all my might!
+308ca8	I simply couldn't stop thinking about you two...@PWon't you take me along? I'll help you, too...
+308cfc	Are you all right? I'm sure that the heavens will help you. So please do your best!
+308d48	I understand. Please take care...@PIf things become difficult, please call on me. I will help you, if I'm good enough...
+308da4	I'll be in your care, then.@PDon't worry. The heavens are on your side!
+308de8	Two are better than one... The more help, the better, wouldn't you say?@PThough I don't know whether I'll be of any use to you...
+308e38	Go... I won't let a single monster get past here!@PNo, not as long as Chal and I are here!
+308e8c	I see. Then I'll wait here...@PCall me if it gets hard. I'll lend you my strength...
+308ed8	Let's go. I'll show you my power!@PWith Chaltier's secret arts, I'll bring that thing down, no matter what!
+308f34	Hmph. I can't rely on just the two of you...@PAnd I still owe you for that other time. Now's the time to pay it back, right?
+308f84	Hurry up and go! Children should do what their elders tell them! No looking back!@PJust keep your eyes ahead and go!
+308fe8	I see. I'm worried, but I guess it can't be helped...@PIf it gets hard, you come right back! I'll lend you my strength!
+309040	Okay, shall we go? Once I've decided to do something, I don't back down!@PI swear it on the name of the Lens Hunters!
+3090a4	I must be losing my touch, sticking my neck into something this dangerous...@PDon't get me wrong! I'm only doing this because it's you two!@PAfter all, we're friends, right?
+309128	Go! I'll handle things here somehow!@PDon't worry. Dymlos and I are invincible!
+309174	Guess it's not my turn yet, huh? But if it gets tough, just say so!@PI'll come flying! After all, we're friends, right?
+3091dc	Let's go, everybody! Dymlos, lend me your strength!
+30920c	Hey! I was waiting for you!@PYou took so long that I almost fell asleep!@PCome on, let's go! It's okay if I come along, right?
+309278	I will take on the monsters here. Please be careful...@PSuzu... Suzu believes in you two!
+3092d4	Understood. Please take care on your way...@PCall on me if things become difficult. I shall come at once!
+30932c	Then let us go! I shall protect you to the best of my ability!
+309364	I have been waiting for you. It is dangerous beyond this point...@PI... Please take me with you, too!
+3093b4	This is where I come in! Don't worry about me, go on ahead!@PI'll be fine! I'll blow them all up with my magic!
+309418	I see... Well, that's just like you two...@PBut if it gets hard, tell me! I'll give you a hand!
+309474	Okay, let's do this! I'm going all out!@PJust leave it to the great Arche!
+3094d4	Heheh... I came. You could've at least told me you were going!@PI mean, we're friends, right?! Take me with you, too!
+309538	Good luck, you two! I'll do something about the monsters here. Now, go on ahead!
+309580	All right... But don't push yourselves too hard!@PI don't want to see young lives cut short...
+3095c8	Shall we go? The Spirits are on your side, too!@PThere's nothing to fear!
+309608	There you are. I was sure you'd pass through here.@PI'll help you, too. Naturally! You're my friends, after all!
+309664	I'll do what little I can to help you. Um... Please do your best!
+3096a0	I understand. If things become hard, please call me.@PI'll be praying here... I'm sure the heavens will guide you.
+30970c	Let's do our best! Please believe in yourselves.@PYou can do it! I know you two can!
+309758	It's finally time, isn't it?@PPlease let me go with you! I want to help you, as a friend!
+3097b0	Leave this place to me! Come on, monsters!@PYou'll never escape my bow!
+3097f8	I see... I won't stop you. But...@PDon't do anything reckless! I'm always ready to help you!
+30984c	My mind's made up. Let's give it everything we've got!@PRight, @B? @G?
+309890	Aren't you forgetting somebody? Don't leave me out of it!@PTake me with you. We're friends, right?
+3098d8	I'll hold them off here. You two go on ahead!@PBelieve in yourselves! You can do it, I know you can!
+309930	I see... This is your battle, after all...@PTell me if things get hard, okay? I'll come running!
+309988	Let's go! The road is rough...@PBut we can't lose! No matter what!
+3099c4	So it's finally time for the last battle...@PCompared to when we first met, you've become so strong...@PLet's go! I'll lend you my strength, too!
+# People in the dungeons.
+309a24	Wow... What a strange place this is...
+309ab8	You can control the water in the canals with the pump! Go on, give it a try!
+310134	Did you find the stone you were after?@PIf you didn't, come back and try again tomorrow or so.
+310180	This is Mine No. 3.@PWe've lost most of our workers since the monsters multiplied.
+3101d0	Did you kids come here to dig for stones?@PDifferent stones are buried in each mine.@PIf there's one you want, look for the mine where you find a lot of them.
+310258	This is Mine No. 2.@PWe've already dug up almost everything worth having, though.
+3102a4	What do you kids want?@PThis is Mine No. 1.@PIf there's something you want, dig it up yourselves.@PBut don't blame me if you break that precious Pickaxe of yours.
+310328	Mine No. 1 and Mine No. 2 are farther in.
+310488	It's cold inside the ice cave.@PWithout clothes that have Cold Resistance, you'll have a rough time.
+310534	The path here changes every time I come, so I always get lost.
+310560	There's a mine farther in.@PBut it's been closed down.@PWhy was it closed down, you ask?@PBecause it was so cold that nobody could stand it!
+3105e4	This is the Spring Water Area.@PLook, there's water welling up all over the place.
+31079c	The monsters here can stand heat, but not cold.@PI guess that's why they live in a place like this.
+3107ec	This is the bandits' hideout, so we have to be careful not to be found.
+31081c	So the bandits were breaking the pump on purpose.
+310848	The Bandits' Hideout is up ahead.@PThere are traps set all over the place, so be careful.
+310898	Watch out for the traps.@PYou always walk into them just when you've forgotten about them.
+3108d0	The Monsters' Nest is up ahead.@PI won't tell you not to go, but make sure you're well prepared first.
+310920	You can control the water in the canals with the pump! Go on, give it a try!@POh! But I think it was broken...
+3109dc	I've wandered into some strange place.@PMaybe it's the center?
+310a08	This place is just swirling with the grudges of the dead.
+310a28	The Depths of the Floating Dead City are a long way past this door. To the south, there's a room that looks just like a prison.
+310ae4	If you look into a mirror, it'll send you off somewhere.@PSo be careful.
+310bc8	The Monsters' Forest is up ahead.@PThere are monsters in there that nobody's ever seen before.@PBe careful.
+310c18	Go north for the Hidden Spring, or east for the Birds' Forest.@PThey may be birds, but they're all vicious, so don't let your guard down.
+310c7c	This is Hunting Grounds I.@PIf you can hunt here, you're a full-fledged hunter.
+310cbc	This is Hunting Grounds II.@PThe game here is tamer than in Hunting Grounds I.@PThere might be a few traps left behind by the hunters, so be careful.
+310d48	Lots of the monsters here hit hard.@PInstead of forcing your way in close, you'd better use something with range.
+310da8	This is Hunter's Woods.@PGo north for the Hunting Grounds, or east for the Gathering Grounds.@PIf you want to pray to Eryante, go west to reach Eryante's Spring.
+310e7c	Damn it! Why is there so much @E here?!@PSomebody do something about it!
+310ec8	You repaired the pump?@PThen you can move the platforms if you drain the water.
+310f08	Hunter
+310f10	Explorer
+310f18	Miner
+310f20	Temporary message
+310f30	They say there's @I in the Dwarven Ruins.
+310f5c	@T? I heard something about going to the Dwarven Ruins.
+310f90	They say @E is in the Dwarven Ruins.
+310fbc	@T was headed for the Bandits' Hideout.
+310fe4	They say there's @I somewhere in the Bandits' Hideout.
+311014	Somebody saw @T in the Bandits' Hideout.
+311048	They say @E is in the Bandits' Hideout.
+311070	@T was headed for the Monsters' Nest.
+311094	They say there's @I somewhere in the Monsters' Nest.
+3110c0	Somebody saw @T in the Monsters' Nest.
+3110f0	They say @E is in the Monsters' Nest.
+311114	@I? Well, I don't really know. Ask somebody else.
+311148	@T? Well, I don't really know. Ask somebody else.
+31117c	@E? Well, I don't really know. Ask somebody else.
+3111b0	@T said something about going to @F.
+3111d0	You're looking for @I?@PThen try looking in @F.@KYou might at least find a clue.
+31121c	You're looking for @T?@PI think I saw somebody like that in @F.
+311258	@E should be in @F.
+311270	@T is on a floor below this one.
+311294	They say there's @I on a floor below this one.
+3112bc	They say @T is on a floor below this one.
+3112e4	@E is on a floor below this one.
+311308	I think there's @I on a floor above this one.
+311338	I think @T is on a floor above this one.
+311368	I think @E is on a floor above this one.
+311398	I saw @T on this floor.
+3113b4	They say there's @I somewhere on this floor.
+3113dc	I think @T is somewhere on this floor.
+311408	They say @E is somewhere on this floor.
+311430	@T? No, can't say I've seen anybody like that. At least, nobody came through here.
+311474	I've heard about @I. Um, where was it again...? Sorry, I just can't remember. I'm pretty sure it wasn't up ahead, though.
+3114e8	@T? Not among the people who came through here.
+311510	You're looking for @E?@PI don't think it's any farther in.
+31153c	@T came through here.@PI don't know exactly where to, but you can't go wrong if you search farther in.
+31159c	@I? Never heard of it.@PBut if it's anywhere, it's farther in.
+3115d0	@T? Hmm, probably farther in, I think.
+3115fc	They say @E is much farther in than this.
+311624	@T isn't around here.@PWhy not try somewhere else?
+311660	@I, huh?@PAt the very least, I don't think there's any around here.
+311698	Do I know where @T is? ...Can't say I've seen anybody like that around here.
+3116cc	@E? Who knows? I don't think it's around here.
+3116f8	I saw @T just a while ago.@PProbably still around here somewhere.
+311734	I've heard that there's @I somewhere here in @F.
+311768	Somebody saw @T somewhere here in @F. Why not look around here first?
+3117b8	@E should be somewhere here in @F.
+3117e0	Cress? That swordsman?@PHe went into the Closed Section.
+311820	A girl with green bobbed hair?\nShe ran off deeper into the woods.
+311858	Hmm, treasure, you say?@PI'd guess that almost everything worth finding has been found already.@PIf there's any left, it might be in the Depths of the Floating Dead City.
+3118d8	The Dwarven Ruins?@PI think they say there's an entrance somewhere in the Closed Section on B1F.
+# Elevators and the mine.
+311d7c	This elevator seems to be out of order.%k
+311da0	This elevator goes straight to B2F.\nGet on?
+311dc8	This elevator goes straight to 1F.\nGet on?
+311df8	Miner
+311e00	If you're going to Mine No. 3, take this elevator.%k
+311e34	%lYou can reach Mine No. 1 and Mine No. 2 by those stairs.%k
+311e74	The elevator's all repaired.%k\n
+311e94	Go on, see how it runs.%k
+311eac	If you want to go to Mine No. 1 or Mine No. 2, take those stairs down.%k\n
+311ef4	For Mine No. 3, use this elevator...%k
+311f20	%lOr so I'd like to say,\nbut the elevator is being repaired.%k
+311f48	%lIf you really have to go to Mine No. 3, there are stairs in the Closed Section...%k\n
+311f94	But the Closed Section is a den of the undead. If you value your lives, you'd better stay away.%k
+311fdc	They say @E is somewhere on B2F.@PTake this elevator.
+312018	They say @T is somewhere on B2F.@PTake this elevator.
+312054	@T took the elevator down to B2F.
+312124	The way shall not open to those who do not hold down every keystone.%k
+31214c	Guardian
+312158	I AM THE PROTECTOR OF THIS LAND.\nDO YOU WISH TO GO FARTHER?
+3121e4	A thick wall of ice blocks the way.%k
+31221c	%0tThere is a lever.\nPull it?
+31224c	Tower Guard
+312258	I am the guard of this tower.%k\n
+31226c	%lI cannot let weaklings enter this tower.%k
+312298	%lIf you are strong, fight me and prove it!\n%k
+3122c4	%lIt looks like we have to beat this guy to get into the Tower of Trials.%k
+312308	%lHe looks really strong...\nShall we fight him?
+312330	%lHuh? The tower guard is gone.%k
+312350	%lWait, don't tell me...\nDid Mendel beat him?!%k
+31237c	%lThe front door is open.\nMaybe Sir Mendel is in there.%k
+3123b0	%lAll right!\nLet's go after him!%k
+3123dc	%0tThere is a lever.\nPull it?
+312408	%0tThere is a lever.\nPull it?
+# The pump.
+3125f4	Of course! There's no way I couldn't repair a machine as simple as this!
+312628	Oh my, is it out of order?
+31263c	Is the power unit out of order? Even I could fix this.
+312664	A pump that won't run, huh...?
+31267c	I think I could repair this. So this is one of the powers of these clothes, too.
+3126a8	Oh, this pump is broken.
+3126c8	Huh?! I feel like even I could repair this. Is it the power of these clothes?
+3126fc	Is this pump broken?
+31272c	You repaired the pump.%k
+312744	There is a switch.\nPress it?
+312760	%l...%k
+# The informant.
+3127a8	%lThat information will cost you %d Gald.\nCan you pay?
+3127d4	%lYou don't have enough money.%k
+3127ec	%lWho do you want to find?
+31280c	%lSorry, I don't have that information.%k
+31282c	%l%s? Let me see...%k
+312840	%lProbably in Regnia Town, I think.%k
+31286c	@PProbably in @F, in @D.
+31288c	%lI don't have any information for you right now.%k
+3128bc	@PThere's probably some in @F, in @D.
+3128dc	@PIf you're going to look, you'd better hurry.@PSomebody else might be after it, too.
+312924	@PSee you.
+312930	@PLooking for an item?
+312944	@PLooking for a person?
+312958	Informant
+312964	Hm? Oh, you're one of us. Go on through.
+312988	Hey, you two! Where do you think you're going?@PThis is our turf up ahead. We don't want your kind here!@POr do you want to try and force your way through?
+312a08	Bandit Lookout
+# Hunter's Woods.
+312c0c	It's a statue of Eryante, god of hunting.%k
+312ca8	Hunter
+312cb0	From here on, the hunting grounds are for veteran hunters only.%k\n
+312ce0	It's dangerous for beginners, so I can't let you two through.%k\n
+312d20	Down that side path, there's a hunting ground for beginners. Go and hone your skills there.%k
+312d68	Hunting Grounds I is up ahead.%k\n
+312d88	I don't really know what's going on, but good luck.%k
+312dac	From here on, only veteran hunters...
+312dd0	%lReid
+312dd8	%lNever mind that! Have you seen a girl with green hair?!%k\n
+312e0c	%lHunter
+312e18	%lHuh? Oh, now that you mention it...%k
+312e38	\nSomebody did say they saw a strange girl in the woods up ahead...%k\n
+312e78	%lSo Farah's up ahead! Get out of my way!%k
+312efc	Caution! Monster Traps Ahead
+# A fighting lesson.
+312f58	Oh, I know! If you like, shall I teach you how to fight?
+312f88	First is the menu!%k\n
+312fa4	If you press the SELECT Button,\n
+312fc4	you can open the menu.%k\n
+312fe4	In the menu, you can use items and change your formation and strategy!%k%l
+313024	Next is guarding!%k\n
+313064	Strong attacks from monsters are dangerous unless you guard!%k\n
+313094	If you guard successfully, you take less damage.%k%l
+3130d0	Last is running away!%k\n
+3130e8	There's no shame in running away.%k\n
+313110	You can't win if you're not alive!%k\n
+313134	To run away, keep walking outward\nat the edge of the screen.%k\n
+313168	You're safe when the timer reaches 0!%k\n
+313190	But sometimes you can't run away, so be careful.%k%l
+3131c4	I guess that's about it.%k%l
+3131dc	Shall I explain it again?
+3131f4	Now try the rest on your own.%k\n
+313214	Okay, I'll see you back to town!%k\n
+313234	You never know where a monster might be!%k
+31325c	Sorry. Was I being a busybody?%k\n
+31337c	You hear something heavy move in the distance.%k
+3133a0	%0tPull the vine?
+3133b8	%0tPull the vine?
+3133d0	%0tThere is a lever.\nPull it?
+313568	Dine and Dasher
+313574	Lens Hunter A
+313580	Lens Hunter B
+31358c	Boy
+313594	Girl
+31359c	Red-Haired Man
+3135a8	Peddler
+# Meeting Chester. Scenes from here on are stored from the last line to the first.
+313700	I have a feeling we'll meet again before long. See you then!
+313730	Chester...
+313744	No, it's okay. Don't worry about it.
+313760	I'm sorry... I...
+313774	My sister is...
+31377c	There's no way that Ami could be here...
+31379c	Sorry about that. I must have startled you.
+3137bc	Yeah. My name's Chester.
+3137dc	Do you know Cress?
+313800	Yes.
+313808	@LHm? You two are Narikiri Masters... Have you met Cress already?
+313844	Sorry, I took you for somebody else.
+313864	You're not her...?
+313870	Huh?
+313878	Ami!
+# Meeting Stahn and Rutee.
+313b8c	@LNice to meet you, @B, @G!
+313ba4	We haven't introduced ourselves yet, have we? I'm Stahn!
+313bcc	So that's what happened... That's just like her.
+313bf0	Yeah! Boy, did that feel good!
+313c10	She told us, "Leave this to me!"
+313c3c	"Take good care of him." That's what Rutee said.
+313c60	That's right! I'm @B! And this is @G!
+313c8c	And you two are...? Wait, are you with the Goddesses?
+313cb0	Yeah, even Leonis didn't know what to say.
+313cdc	Heheh, not bad, Rutee!
+313cf8	............
+313d04	Hey, Rutee, wait up!
+313d1c	@LSee you♪ Stahn!
+313d34	If you don't want me to say it, then get your act together!
+313d60	Honestly, it's because you know nothing about the world!
+313d8c	Hey, Rutee, quit calling me a hick!
+313dbc	Dummy!
+313dc8	W-Well then, do keep up the good work! Farewell! Hahaha!
+313df8	I-I was merely greeting this admirable swordsman!
+313e28	N-Nonsense! For a knight, that much is only natural!
+313e54	@LOh? Don't tell me you didn't even know that much~?
+313e8c	It's a friend you trust with your life, so it's normal to talk to it, right?
+313ec0	Hmm, but if you're a knight...
+313ee0	@LIf that is not suspicious, then what is?!
+313f04	This fellow was talking to his sword, all by himself!
+313f34	Hick...?
+313f40	And what did this hick ever do to you?
+313f68	Who do you think you are?!
+313f78	Hold it right there!
+313f8c	Insolent wretch! You grow more suspicious by the minute!
+313fb0	But, I mean...
+313fc0	"Don't bother with a man like that," you say?
+313fdc	@LWhat was that, Dymlos?
+313ff4	I didn't do anything...

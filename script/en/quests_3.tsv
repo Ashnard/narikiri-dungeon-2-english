@@ -1,0 +1,441 @@
+id	en
+# Quest dialogue by giver, continued. @T can be anyone, so no "he" or "she".
+# Sir Glyde
+3620a0	Oh, that's right! Take this, too! It's good stuff!
+3620d0	Here, this is to say thanks.@PWell, it's only a little something!
+3620fc	You delivered it for me? Sorry for the trouble!@PYes! Thank you!
+36213c	Oh, this is it! This is it! Boy, that's a big help!
+362164	Oh, you brought them back! I was worried for a while there!
+3621a0	Oh, if you beat that many, things should be fine for a while!@PGood work!
+3621e4	Well done! I bet that was hard work!
+362210	So you'll keep at it... I believe in you!
+36223c	I see. That's too bad...@PWell, it can't be helped! I'm sure you have things of your own to do...
+362288	Hm? What's wrong? Has something come up?
+3622b4	It might be difficult, but I'm sure it'll work out somehow!@PKeep a positive attitude!
+3622fc	Yes! Well then, please take care of it! I'm counting on you!
+36232c	Well, take it easy! You two shouldn't have any trouble!
+362364	So it's a no? Don't be like that!
+36238c	Then give this @I to @T.@PI'm just no good at this sort of thing!
+3623cc	Then go and find @I for me.@PIt really is good stuff...
+362404	It's about @T... What in the world should I do?
+362428	There are a lot of those @E in @D.@PWith numbers like that...
+362468	It's @E in @D!@PGood grief... What a nuisance!
+362494	Oh! You'll do it? Thanks! I owe you one!
+3624c8	I need to deliver @I to @T,@Pbut I have something else to do.@PSorry, but could you deliver it to @T in @D?
+362520	I'm looking for @I!@PThis sort of thing just doesn't suit me...
+362560	I'm looking for @T, but...@PI haven't the faintest idea where to look...
+3625a4	I hear a pack of @E has appeared.@PWe can't let this chance slip by!
+3625d8	It seems that @E has appeared in @D...@PI would go, but unfortunately I have something else to do.
+362624	Oh, you'll listen to me? Thanks!
+36264c	Ahh, there you are! Something terrible has happened!@PLend me a hand!
+36268c	Oh, I've been looking for you! I'm in a bit of trouble.
+3626b4	You came at just the right time! Would you run a little errand for me?
+# Sir Mendel
+3626fc	Oh, I'll give you this, too. You worked hard, after all!
+362728	Here, this is to say thanks. Please take it, don't be shy.
+362758	Thank goodness. Now I feel like I can manage somehow.
+362784	It looks like you made the delivery.
+3627a4	You were gone so long that I got worried.@PBut you did find them for me...@PI'm really sorry for causing you so much trouble...
+36280c	Thank goodness! You're safe! I'm so glad I asked you two!
+362850	Are you all right? You're not hurt? You two really are strong.
+36288c	It must have been hard. I'm sorry you had to go through that for someone like me...
+3628bc	I thought you were going to say no... Well then, please.
+3628ec	Oh, no... But there's no one else I can ask...
+362914	Could it be... you don't want to help me?
+362938	I know it'll be hard...@PBut you two are the only ones I can ask...
+362974	Sorry for pushing my troubles onto you... Be careful out there...
+3629a8	I think it'll be easy for you two, but... please be careful...
+3629e4	Oh, no... Are you going to abandon me?
+362a08	@E should be in @D.
+362a20	Then please deliver this @I to @T.
+362a40	Then please go and find @I.@PSorry for asking so much...
+362a70	Then please take care of @T for me.
+362a88	You'll find @E in @D.
+362aa0	It's @E in @D...@PI'm so scared...
+362ac4	Huh?! Are you really sure?@PI'm sorry... If only I were a little more dependable...
+362b04	I'm thinking of getting rid of that @E, but...@PCan someone like me really win...? I'm so worried I can't stand it.@PPlease, won't you find out its weak point for me?
+362b88	T-To tell the truth...@PThere's something I'd like you to deliver to @T.@P
+362bb8	I'm looking for @I...@PBut I just can't find any...
+362bf0	I hear that @T hasn't come back...@PWhat could have happened...?
+362c28	I hear a pack of @E is on a rampage, but...@PThere are too many of them for me to handle.
+362c70	I want to do something about @E.@PI know that I'm the one who really ought to go...@PPlease, won't you go and get rid of it in my place?
+362ce4	Are you ready to listen to me now?
+362d10	I-It's terrible! I need your help!@PYou two are the only ones I can rely on!
+362d54	*Sigh*, this is bad... What should I do...?@PIf you don't mind, would you two do me a favor?
+362da8	U-Um... Could you listen to me for a moment...?@PI have a favor to ask...
+# Sir Leonis
+362e34	Hmm, good work. Leave the rest to me.
+362e58	It seems that you delivered it safely. Well, it is only to be expected.
+362e90	Yes, this is certainly @I.@PI have duly received it.
+362ebc	Oh, I have been waiting for you. I shall praise you this once. Well done.
+362ef0	It seems that you have overcome the ordeal I set for you.
+362fdc	It is a difficult ordeal, but I believe in you. Now, go!
+363010	Do not let your guard down! See to it that you do not fail!
+363040	Even you two should be enough for this, but keep your wits about you!
+363074	Hm, is this some kind of joke? You refuse to do as I ask?!
+3630b4	Then deliver this @I to @T.
+3630d4	Then go and find @I.
+3630ec	Then go and find @T.
+363104	Then go and beat the @E in @D.
+363128	Then go and beat @E in @D.
+363148	Yes, a fine attitude.
+36315c	You know that @D is now a den of bandits, I trust?@PSo I thought that I would teach those bandits a lesson myself.@PBut they destroyed the pump that controls the canals!@PAt this rate, I cannot get into the enemy stronghold!@PI therefore command you:@Pgo and repair the pump in @D!
+363268	To tell the truth, I have something I want delivered. Ahem, this is an important mission!@PI would ask you to keep it strictly secret...
+3632c8	Searching for things is not a knight's duty!@PThat sort of thing is a job for the likes of you. Is it not?
+36331c	I want you to look for someone.@P@T is nowhere to be seen.@PYou will of course go and search!
+363368	Go and get rid of the pack of @E that threatens the peace of our town!@PI am, ah, how to put it...@PI am busy protecting the peace of the world!@PAnyway! You will do it, of course!
+3633f4	I want you to get rid of @E in my place.@PWhat? Why do I not do it myself?@PTh-That is, ah, how to put it...@PIf I went...@K@E might be too terrified to show itself, you see?
+363494	You are late! How long do you intend to keep me waiting?
+3634b8	Imagine meeting you two in a place like this! The truth is, I have a favor to ask of you.@PSurely you do not mean to refuse!
+363518	You two! Where in the world have you been?!@PWell, never mind! There is something I want you to do!
+# Met in a dungeon: greeting, delivery, rescue.
+364c94	(Placeholder) Hello.
+364ca8	(Placeholder) Thank you for the delivery.
+364cc8	(Placeholder) Thank you for rescuing me.
+364ce8	Oh? Fancy meeting you in a place like this!@PTell Mil I said hello, okay? Well, see you!
+364d44	Thank you. You really helped me out by bringing this!@PPlease say hello to @C for me, too.
+364d90	Phew, I was really worried for a while there!@PThank you. I owe you my life!
+364de0	Are you all right, coming all the way out here?@PDon't do anything reckless!
+364e18	@I? For me?@POh, sorry for all the trouble!@PThank you!@PSay hello to @C for me, too.
+364e6c	Boy, you really saved me!@PIf it weren't for you two, I never would've made it back to town...
+364eb0	Shhh! I'm in trouble if anybody finds out I'm slackin' off!@PKeep it a secret from my dad, 'kay?
+364efc	Boy, that was fast! Yep, that's @I, all right!@PSpeed's the name of the game in business!@PYou two are gonna make fine merchants!
+364f5c	Ahh, ya saved me! I thought I was a goner!@PI'll pay ya back with a smile! Huh? Ya don't want it?
+364fac	What's this? It's dangerous for kids to be wanderin' around in a place like this!
+364fe0	Hm, for me? Well, ain't that kind of ya!
+365010	Oh, ya saved me!@PI'll pay ya back with a smile! Huh? Ya don't want it?
+36504c	Did you see any pretty flowers blooming around here?@PI heard there were some, so I came to see...
+365098	Oh? @I, for me?@POh, you don't have to say it! I'm sure it's from him!@PHonestly, he could've just given it to me in person...
+3650fc	Aww, why aren't you my prince?! You two should learn to take a hint!
+36513c	Yikes! Please, don't tell Sister Mil!@PIf she finds out I was playing in a place like this... Brrr...
+36519c	A delivery for me? Yay! It's @I!@PThanks, you guys!
+3651dc	Oh, it's you two! I was so scared!
+365208	What do you want?@PYou can look at me like that all you like, but I'm not sharing my lunch!
+365244	Oh! Good to see you! So, what do you want?@P@I, huh...@PDid I order something like this? Well, anyway, thanks!
+3652ac	Hm? What are you doing here?@PLooking for me? Oh, well, thank you!
+3652ec	The truth is, I was scared being alone... Let's talk for a while.
+365320	Thank you!@PI was waiting for this @I!@PWasn't it scary? You really helped me. Please help me again sometime!
+365378	Ahh, you saved me! I didn't know what was going to happen...@PThank you.
+3653b0	This is no place for mere townsfolk!@PGo home at once!
+3653ec	Hmm, thank you for delivering @I...@PConsider it an honor to have been of use to me...
+365430	Hmph, I don't recall asking for your help.@PGood grief, sticking your noses in...
+36547c	Do you have enough healing items? You can never be too prepared.@PMake sure that you're ready for anything...
+3654d0	Thank you... I've received @I safe and sound.@PGive my regards to @C, too.
+365510	You saved me. That was a close call...@PIt seems that I got a little too greedy. Hahaha, thank you!
+365564	Eek! Don't startle me like that!@PI thought you were a monster!
+3655ac	@I, for me?@PWell done!@PPlease give my regards to @C, too!
+365604	To think that you came to save me...@PIt really does pay to have underlings♪ Ahem, well done!
+365664	Yeah? You two here for whatsit, too?@PGahaha! I'm here for that myself! Well, let's all do our best!
+3656b8	Yeah? For me? @I, huh...@PThat was real whatsit of you, kiddos! Thanks!
+3656fc	Yeah! And here I was about to go and whatsit them!@PWell, that saved me the whatchamacallit! Thanks!
+365748	Hweel♪ Meredy is fine! You two do your best♪ See you later!
+365790	Baiba! A delivery for Meredy?@PHweel! It is @I!@PThank you, both of you!
+3657e0	Hweel!@PYou saved Meredy! Thank you, both of you!
+365814	The moss here has a different composition... It isn't in the Leonoa Encyclopedia...@POh, sorry. I was lost in thought... You two do your best, too! Well then!
+365890	Thank you!@PI was just in need of this @I.@PThis will make my work far more efficient... I'm grateful!
+3658ec	I-I'm saved! ...Ahem. Thank you...@PI-It's not as if I was in trouble because my Craymels ran out of power!
+365948	Yep, no problem, no problem! I'll beat those monsters, just you watch!
+365984	Wow, thank you!@PI needed @I!@PIt must've been hard to come all this way.@PSay hello to @C for me, too!
+3659f4	Thank you! Whew, that was close!@PI can't let my guard down! I'll be more careful from now on. Yep!
+365a50	The monsters here put up a good fight! It's perfect for hunting practice!
+365a8c	Hm? For me? @I, huh...@PI'll have to thank @C sometime.@PThanks, you really helped me out.
+365ad4	Phew, I was so hungry I could hardly move!@PYou saved me!
+365b10	Baby! Let's sing together!@PSongs give you courage... Or something like that!
+365b50	Hm? A present from my honey?@P@I, huh? Just what I wanted! Lalala~ Another happy day~♪
+365bac	Yeah♪ You saved me!@PBaby! I'm grateful!
+365bdc	Isn't there anybody stronger around here?!@PThe monsters here are no challenge at all!
+365c24	@I? Is it from a fan of mine?@PGahaha! It's tough being so popular! What? You want an autograph?@PHere you go! My autograph is worth a lot!
+365c98	Tch, sticking your noses in! You should be worrying about yourselves!
+365ce4	How are you doing? Everything comes with its hardships...@PDon't let them beat you. Once you give up, it's all over.
+365d40	@I, is it? I've got it, safe and sound. Thank you...
+365d68	For me? It must have been hard.@PI'm sorry for making you do something so reckless...
+365da0	Take care on your way. Carelessness is your greatest enemy.
+365dcc	@I, for me?@PCould it be, could it be... from Woodrow?@POh, I guess not... I'm so sad...
+365e38	Ahh, I didn't know what was going to become of me... Thank you so much!
+365e78	Oh, it's you two...@PThis is a dangerous place. Be careful.
+365ea4	@I, is it...?@PI'm much obliged. It must have been hard, coming all this way.@PI'll be fine now. Please go back and get some rest.
+365f0c	To think that I'd be rescued by you two... No, forgive me. Believe it or not, I'm grateful.
+365f50	The number of monsters is increasing... It seems that this place needs to be investigated, too.
+365f90	You brought me @I!@PMy, my... Thank you so very much...@PIt must have been hard. I'm truly grateful.
+366000	Thank you. You saved me...@PI'm just not very good at this sort of thing...
+366048	Hmph, what do you want? Oh, never mind. Just don't get in my way!
+366078	Good work...@PNow that I have @I, I have no more need of you.@PYou can go home now.
+3660bc	Hmph, what? Don't look at me like I owe you something!@PI didn't need any help...
+366104	What? Th-There's no treasure here! It's too dangerous for kids, so go home!
+366148	There you are!@PI've been waiting for that @I!@PWhat? You can go home now!
+36618c	Sorry about that... I messed up just a teensy bit...@PI'll pay you back for this somewhere! Thanks!
+3661e0	Hey! Are you all right?@PDon't let your guard down, even if the enemies are weak!
+366214	You brought me @I?@PIt must've been hard, coming all this way! Sorry for the trouble...@PThank you so much!
+366280	Sorry! I was about to run out of energy! You really saved me. I owe you one!
+3662bc	The number of monsters is increasing. Scouting the enemy is also a ninja's duty... Please keep up your training.
+366308	I have received @I.@PThank you very much.@PPlease give @C my regards.
+366354	I am sorry to have troubled you... I thank you for your assistance...
+366380	Huh? What are you two doing in a place like this?@POh, okay. Well, good luck!
+3663d4	You're late! What took you so long?! Just kidding!@PYep, I got @I, all right.@PThanks!
+366424	Wh-What?! I-It's not like I was lost or anything! (Phew, I'm saved...)
+36646c	You should go home before it gets dark...@PThough I suppose that most dungeons are dark anyway.
+3664b4	Ah, @I? I've been waiting for that.@PTell @C that I'm grateful.@PNow my research will move along...
+36650c	How careless of me...@PThank you. I was saved thanks to you two...
+366554	Please do your best.@PAs long as you don't give up, I'm sure that your wish will come true.
+366594	Thank you for bringing me @I... I'm sorry for the trouble.@PPlease give my regards to @C as well.
+366600	Thank you. I didn't know what was going to become of me...@PYou really saved me...
+366644	The enemies here are pretty tough...@PIt's dangerous, so be careful!
+366684	Oh, thanks! I've been waiting for @I!@PIt must've been hard, coming all the way here.@PSay hello to @C for me!
+3666e8	Uh, look... Sorry about that. I kinda messed up...@PI owe you one, little brother!
+366734	Good luck! I'll help you out as much as I can, too.
+366768	Huh? You came all this way? Thank you! @I! I'm so glad!@PThank @C for me!
+3667c0	Thank you, you saved me. I need to start my training over, too!
+367c74	There are eight attributes. The four that are easy to find are Earth, Water, Fire and Wind.@PIt'll come in handy to remember what each one does!
+368040	Some of the attributes are especially powerful: Light, Dark, Thunder and Elemental. Those have stronger artes than the other four!
+# Music and character list (test menu).
+36bc6c	*Black Crystal 1
+36bc78	*Last
+36bc80	*First
+36bc88	*Shizel
+36bc90	*Rasheans
+36bc98	*Dycroft
+36bca4	*Moreau
+36bcac	*Flame
+36bcb4	*Ice
+36bcbc	*Moria
+36bcc4	*Ras
+36bccc	*Chat
+36bcd4	*Fog
+36bcdc	*Meredy
+36bce4	*Keele
+36bcec	*Farah
+36bcf4	*Reid
+36bcfc	*Johnny
+36bd04	*Kongman
+36bd0c	*Mary
+36bd14	*Chelsea
+36bd1c	*Woodrow
+36bd24	*Philia
+36bd2c	*Leon
+36bd34	*Rutee
+36bd3c	*Stahn
+36bd44	*Suzu
+36bd4c	*Arche
+36bd54	*Claus
+36bd5c	*Mint
+36bd64	*Chester
+36bd6c	*Cress
+# What people in town say about your quests.
+# Chat
+36bda4	What is it? About how you failed the other day? If it bothers you, then show it in what you do next! Do your best! I'm counting on you!
+36be2c	Thank you for the other day! You were such a help!@PI'll be counting on you if anything else comes up! I'm rooting for you, too!
+36bea0	I hear that you beat @E!@PSplendid! I'm so proud!@PAfter all, it was the work of my underlings! In other words, it was my work! Keep it up!
+36bf3c	This is a problem...@PIsn't there some brilliant subordinate out there who could be my hands and feet?
+# Fog
+36bf98	Yeah! Heard you whatsitted @E!@PI wanted to smash it, too! Let's do it together next time!
+# Ras
+36bfec	Don't be so down...@PI don't think @C blames you, either.@PYou did it out of goodwill, didn't you? Then it's all right.@PI'm sure that it was understood...
+36c078	Thanks to you, I was able to save Farah...@PI could never have done it with my power alone.@PI don't know if I can be of use to you, but I'll do all I can to help!
+36c10c	You should find @I in @D...@PIn my line of work, I'm well informed about that sort of thing...
+# Meredy
+36c150	Baiba! You are amazing! @C is very happy, too!@PKeep doing your best♪ Meredy is cheering for you!
+36c1a8	@I? It is in @D!@PQuickie says he saw it there!
+# Keele
+36c1dc	Sorry for that unreasonable request the other day. No, I was at fault, too.@PI'm sure that you had your reasons...
+36c248	Thank you for the other day. What you did was beyond anything I expected!@PNo, it's not something that can be calculated at all.
+36c2a8	Thank you for taking care of @T the other day.@PWell, um... It's only natural to say thanks when you help one of us, isn't it?
+36c2fc	I hear that you failed @C's request. There's no use in regretting it...@PYou should think about what to do next instead of worrying.@PFrom now on, I recommend that you make a careful plan before you act...
+36c3ac	@I? I believe that it's most likely in @D...@PIt's only a prediction, based on the circumstances and on what's written in books...@PDon't worry. The margin of error should be within three percent.
+36c434	It's clear that things can't go on this way... But I can't very well act without a plan, either...@PNow, what should I do...?
+# Farah
+36c4a0	Oh, I'm sorry about the other day, asking for something so hard...@PNo, don't worry about it! I'm not mad!@PLet's keep doing our best!
+36c514	Thanks for the other day! You really helped me out!@PI'm counting on you from now on, too!
+36c55c	So you took on @C's request?@PGood luck! I'm rooting for you!
+36c59c	Thank you for the other day! No, I'm fine now!@PI'm feeling great! I can't go on crying forever!@PWe're going to save the world, after all! Right?
+36c62c	Hmm, what should I do...? It's bothering me...@PIsn't there something I can do?
+# Reid
+36c678	Sorry about everything the other day. I caused you a lot of trouble...@PHey, let's do our best! I'll help, too.@PLet's protect this world!
+36c6f4	You're going to @D, right?@PI'm a hunter, so it was on my mind...@PGood luck!
+36c738	Sounds like Farah gave you a lot of trouble.@PShe's always like that, you know? I wish she'd think about how I feel...@P...Wait, what am I saying? But I bet you two understand...@PI can't just leave her be... I worry too much.
+36c800	I hear you beat @E? That's amazing!@PI've got a whole new opinion of you! I'd better do my best, too!
+# Johnny
+36c850	Goodbye to sorrow~♪ It's time to meet a smile~♪@PToo bad about that business with @C...@PWell, there are days like that! Sing with me and cheer up!
+36c8c8	Save the @T~♪ I'll save you, honey~!@PA little rock and roll is good once in a while!@PYeah! Keep up that groove!
+36c934	A match for a thousand~♪ Send @E flying~♪@PHow was that? My present to you, in song!@PNo, don't say a thing! I know how you feel!@PIt's in those burning eyes you're turning on me!
+36c9d8	A song of triumph for the heroes who beat @E!@PLalala~♪ Seize the victory~♪@PMmm, no matter how often I hear them, my songs really are the best!
+# Kongman
+36ca4c	I hear you beat @E!@PNot as bad as I thought!@PBut you've still got a long way to go to be like me! Well, keep trying!
+36cabc	Hah! If you can't even beat @E, you've got a long way to go!@PWhat a pathetic pair! Go and train those bodies a little!
+36cb1c	Gahaha! Now you know how strong I am!@PWell, call this an ordeal from me! A lion throws its cubs into a ravine, and only accepts the ones who climb back up!@PThat's exactly what this is! If you don't like it, climb back up! I'll be waiting! Gahaha!
+36cbf0	Hmph, I lost on purpose the other day!@PI'd have felt sorry for you if I'd gone all out! Gahaha!
+# Chelsea
+36cc5c	Woodrow? He's in @D!@PUm, if you don't mind, could you tell him that I adore him...?@PN-No, never mind!
+36cce0	You took care of @C's request! That's wonderful!@PYou're amazing! And you're not that much older than me...@PI have to do my best, too...
+# Woodrow
+36cd48	That was a shame about @C... Oh, a rumor reached my ears.@PYou had no ill intent. There's no need for you to worry yourselves over it.@PNo, that's all... Do your best, you two!
+36cdd8	I hear that you fulfilled @C's request. I'm glad to hear it.@PDoing something for others is hard work.@PPlease do your best. I expect great things from you.
+36ce60	I see. So you took on @C's request...@PDo be careful out there. Don't do anything reckless...
+# Philia
+36ceb4	@I? Let me see...@PAccording to my analysis, I believe it's in @D...@POh, I'm honored to be of help. Well then, please do your best.
+36cf34	I heard all about @C.@PEveryone is so happy, thanks to your hard work.@PHow wonderful! Please keep doing your best.
+# Mary
+36cfb4	Hm? Rutee is in @D.@POh, and keep it a secret that I told you.@PIt'll only mean trouble later...
+36d01c	A request from @C? I see. Be careful...@PI'm wishing you luck...
+36d058	I hear that you took good care of Rutee... Let me thank you as well.@PThank you...@PShe may not look it, but I think that she's grateful, too.@PShe just isn't very honest with herself...
+36d0ec	Oh, have you two seen Rutee?@PShe's been acting strange ever since she heard about the Floating Dead City...@PShe won't tell me what's really going on... I hope she isn't brooding over it all alone...
+# Leon
+36d19c	You can't even beat something like @E... To be honest, I'm disappointed...@PIf it frustrates you, get stronger... I only look at results!
+36d208	Heheheh...@PGetting that excited over beating @E?@PHow easily pleased you are...
+36d250	I'm sorry about the other day...@PHowever it came about, something with my face caused you trouble...@PBut let me make this clear. I haven't acknowledged you two!@PIf you drag me down, I'll abandon you without mercy!
+# Rutee
+36d308	Who would've thought that monster had such a treasure...@PThis is why I can't quit this job! Why don't you two try wearing a Thief's outfit?@PYou might be surprised at the treasure you run into!
+36d3b0	Sigh... I took a huge loss the other day.@POh, it's not your fault.@PThis sort of thing happens all the time... If I let it bother me, there'd be no end to it!@PMore importantly, do you know any good ways to make money?
+36d460	Thank you for the other day♪ I made a nice little profit!@PWh-What? What's with that look? I gave you your share, didn't I?!@PWell, I'm counting on you if anything else comes up!
+36d4f4	Hey, hey!@PIs it true that you found @I?@PHonestly! If you'd told me, I would've gone!@P...Just kidding!@PAs if you two could find anything that great.@PWell, good luck♪
+36d598	You two really helped me out.@PWhat? Even I say thank you sometimes!@PYou, um, saved...@K me...@PThat's all! Well, let's keep doing our best!
+36d624	This is a problem... I could use any help I can get, but I don't want to spend money...@PIsn't there some cheap way to get this done...?
+# Stahn
+36d698	Hm? What's wrong? Is it about that request of mine the other day?@PI forgot all about it! I'm not that worried!@PJust do your best next time!
+36d720	Thanks for the other day! You really helped me out!@PLet's all do our best! I won't lose to you two, either!
+36d778	@E, huh...? Don't let your guard down!@PIf it looks like too much, run!@PHuh? Same goes for me? Whoops, you got me there...
+36d7e4	Oh, you two...@PActually, maybe I should think it over a little more...@PRutee will just tell me I'm being too hasty again...
+# Suzu
+36d854	@E is in @D...@PPlease be careful. I pray for your success...
+36d89c	I hear that you defeated @E.@PTales of your valor have reached my ears as well... Please keep up your training.@PFarewell!
+# Claus
+36d900	Are you looking for @I?@PThen why not try going to @D?@PNo, I just happened to know... Oh, there's no need to thank me.
+36d974	Thank you for the other day. You were a great help!@PI appreciate your cooperation. I'll be counting on you again.
+36d9cc	Hmm, what should I do...? The missing factor that would solve this problem is...
+# Arche
+36da14	What, what? You look like you're at a funeral! I know all about it! You couldn't do what @C asked you to, right? So what? Is this the end for you two? If it isn't, then cheer up! You only lose out by moping♪
+36dad8	Aren't you in a good mood?@PI heard all about it!@PYou helped out @C, right?@PLook, it's the saviors of the town! Just kidding!@PKeep up the good work! I'm rooting for you♪
+# Chester
+36db6c	Looks like @E was too much for you...@PDon't worry about it!@PIf I got that down every time, I'd be buried in the ground by now!@PEverybody fails sometimes! Don't let it beat you, little brother!
+36dc04	You beat @E?@PYou two? Seriously?@PThat's amazing! I can't let you show me up!
+# Mint
+36dc64	Um, are you worried about that request I made?@PIf so, it's all right. Failure is the mother of success...@PPlease keep doing your best!
+36dce8	Thank you for the other day. You were such a help to me...@PLet's keep doing our best. I believe in a peaceful future...
+36dd58	Thank you for rescuing @T the other day...@PNo, I just wanted to express my gratitude for helping one of us...
+36ddbc	So you took on @C's request.@PPlease be careful out there. May the heavens protect you...
+36de20	Oh, what should I do? I can't do anything all by myself...@PHeavens above, please save this lost lamb...
+# Cress
+36de6c	Sorry for the trouble the other day... I'll have to make up for it somehow!@PLet's do our best, as comrades fighting side by side... Let's protect this world!
+36dedc	I hear you're going to fight @E?@PDon't let your guard down! It's a tough one.
+36df24	I hear you beat @E!@PNot bad! Keep it up!
+# Lucia
+36df68	I made a friend♪ Benjamin!@PYep, he's super cute!
+36dfc0	@T? They went to @D!@PDon't tell anybody I told you! I'll get in trouble...
+# Edda
+36e068	If only @I had been there back then...@PIt would've saved @T a lot of trouble...@PI'm not saying it was your fault or anything!@PI just thought it was bad luck for @T...
+36e0f8	I hear you delivered @I to @T!@PI'm sure @T must've felt just like Selinuntius waiting for Melos!@PWhich makes you two Melos!@PHuh? I'm exaggerating?@PBut it isn't exciting unless I go that far, is it?
+36e1b8	Did you find @I?@PAha, judging by those faces, I guess it was no good♪@PThank you! I found myself an interesting story instead!
+36e22c	@I, hmm... It just doesn't have much impact!@PThe lost treasure:@I!@PNow that would make for a much better rumor!
+36e298	@T? It sounds like somebody else went to the rescue.@PBut I guess it can't be helped...@PAfter all, you two were the ones who needed rescuing...
+36e2f8	Here come the stars of the great @T rescue! Was it through raging flames? Or through swarms of monsters? Hey, which do you like better? You want it to be a cool rumor, right?
+36e374	I bet @E is raising a toast to victory right about now!@POh? What's wrong? You look like you're at a funeral...
+36e3cc	How did you win against that many @E?@PTell me! Rumors with a ring of truth have so much more impact!
+36e438	Heehee, I heard all about it!@PIt sounds like you couldn't beat @E.@P@C said, "What a letdown!"
+36e490	That's amazing! You beat @E!@PI'll tell everyone that you did it with just your little finger!
+36e4ec	I hear Chef Beck is thinking up a new dish! I can't wait!@PHuh? To see who gets the "grand prize," of course!
+36e564	I hear you took on @C's request!@PHeehee... I know everything!@PI'll be waiting for good news!
+36e5c8	Hey, did you hear about the disappearances at the Phantom Castle?@PA lot of people have gone there and never come back!@PI wonder what's going on in there?@PI just know there's an amazing story waiting there!
+36e66c	The hunters said that a lot of people have been getting lost in Hunter's Woods lately.@PIt looks like a pretty forest, but it's easy to get lost if you don't know your way around...
+36e6f0	@T was talking about going to @D.@PHey, did something happen? Tell me all about it later!
+36e73c	I hear you pocketed the @I that @C asked you to deliver.@PCrime never pays! Somebody's always watching...
+# Lutz
+36ea24	I hear a strange castle suddenly appeared southwest of town!@PIt popped up out of nowhere, so everybody's calling it the Phantom Castle.@PIsn't it amazing?! I'm gonna go see it later!
+36eab8	Hey, did you hear about the Floating Dead City?@PAdventurers are all fired up about the treasure there, but...@PThey say it's crawling with undead, and people keep getting hurt.@PAnd another thing... They say there's even the ghost of a swordsman guarding the treasure!@PHeheh, I get excited just hearing about it! I wanna go, too!
+36ebc4	They say there are more and more monsters in the Pitch-Black Mines lately.@PThat's an important place for getting materials.@PI bet the miners are in trouble.
+36ec3c	Edda told me! You pocketed the @I that @C asked you to deliver?@PI'm sure it's a misunderstanding, but...@PNothing changes as easily as what people think of you...
+36ed8c	There's an informant in the Ancient Water Castle.@PYou might get some pretty useful information. I buy news from him sometimes, too.@PThe only catch is that it isn't free...
+# Chef Beck
+36ee24	Sorry for asking so much of you the other day!@PIt must have been tough. Don't worry about it!@PSo, to apologize, here's some cake...@PYou don't want it? I see... What a shame...
+36eeb0	Thanks for the other day!@PYou were a big help! To thank you, how about some of my new cake sometime...@PYou'll pass? How cold...
+36ef10	There sure are a lot of customers today! Come to think of it, do I have any @I left?
+36ef54	This new dish is my masterpiece!@PWell, I used different ingredients than I'd planned on, but...@PIf it turns out well, there's no problem, right?
+36efc0	This new dish is my masterpiece!@PThe ingredients are in a class of their own!@PI can't wait to see people smile when they eat it!
+36f02c	@I? You'll find it in @D!@PYeah, that's where I always get mine.@P
+36f06c	Hmm, what should I do? This is bad...@PI never thought it would turn out like this... I wish somebody would do something about it...
+# Jean
+36f0d0	Sorry for being so selfish all the time...@PI guess even you guys can't do everything...
+36f128	Heheh, I knew I could count on you guys...@PHelp me out again if anything else happens!
+36f178	Lucia's been acting weird lately!@PIt's like she's sneaking around doing something...
+36f1c4	You guys are so strong!@PNext to you, @E is@Plike a little baby!
+36f21c	@I? I-I don't know!@PHow would I know that it's in @D?!
+# Nick
+36f2d0	Everybody's praisin' ya to the skies, @B, my friend!@PAin't that somethin'! As your friend, I'm real proud of ya!
+36f32c	Say, sorry for askin' so much of ya the other day...@PWell, if anythin' else comes up, I'm countin' on ya!
+36f390	Thank ya kindly!@PYa really helped me out, @B, my friend!@PYa really gotta treasure your friends!@PSo with that in mind, I'm countin' on ya next time, too!
+36f40c	My dad's in a fix. A customer's beggin' him for somethin' the shop ain't got.@PThey want @I, but what can ya do...?@PThen again, if he turns 'em down, folks won't trust the shop...@PBusiness sure is hard...
+36f4c0	Where did my dad go?@PI wish he'd hurry up an' come home! If he don't, I can't go an' play!
+36f520	Hmm, what should I do?@PWith @E around, I can't make my deliveries in peace!@PSheesh... It's killin' our business!
+36f584	Looks like my dad, Swindell, is lookin' for somethin'. I think he said it was @I...@PIf I go home now, he'll make me help.@PI'd better stay away for a while♪
+36f604	Looks like @C is in trouble...@PThat's one of our regulars, an' I can't just give 'em the brush-off, right?@PSo go an' help out for me! We're friends, ain't we? C'mon!@POh, an' don't forget to say I sent ya!
+36f6c0	@I? Might be in @D...@PThat's where I always get mine!@PIt's a trade secret! Don't go tellin' anybody!
+36f71c	Ohh, what should I do? This is bad...@PAin't there some easy way to solve this?
+36f774	Looks like a lot of folks from town are goin' to the Phantom Castle lately. Can't I make some money off that?@PI know! How about Phantom Castle Buns? Would they sell? I think they'd do pretty good!
+# Polpol
+36f824	What? Ya wanna know if I'm mad about the other day? I forgot all about that as soon as I'd slept on it! If ya got that, then get out there and do yer best!
+36f89c	Heheh, thanks for the other day! You two are more reliable than I thought! I'm counting on ya next time, too!
+36f8f0	Damn it! That @E! What a nuisance! Won't somebody get rid of it...?
+36f938	What's wrong? Yer looking down!@PYa still worried about that business with @C?@PWorrying about it's a waste of time!@PYa didn't mean any harm, so who cares?!
+36f9d8	Damn it! What am I gonna do...?@PIt seems like a bit too much trouble to ask you two...
+36fa34	Damn it! That @E!@PWhat a nuisance! Won't somebody get rid of it...?
+36fa7c	Oh, no!@PI got drunk and gambled away something I made for a customer!@PTch, what now...? Should I make another one?
+36faec	Tch, of all the times to run out of materials!@PWhat am I gonna do?@PWithout that stone, it just won't be strong enough...
+36fb58	I'm making a weapon for a customer right now.@PIf I do say so myself, it's a masterpiece!
+36fba4	Ya really beat @E?@PWell, I take my hat off to ya! Do yer best next time, too!
+36fcac	I made a good drinking buddy lately! What was his name again...?@PAll he ever says is "Yeah!" and "whatsit," but he's a good guy.@PHe's a giant of a man, but he won't stop talking about his pet, Dede! He must really love animals!@PIf ya dressed up as a cute animal, ya might hit it off!
+# Rose
+36fea4	What? You're sorry about the other day?@POh, come on! We're friends, aren't we?@PThere's no need to be so formal!
+36ff08	You worked so hard for me the other day. You were a great help!@PThank you so much...
+36ff54	I heard.@PYou couldn't finish that job for @C, right?@PBut it's not as if you meant any harm...@PSo come on, cheer up!
+36ffdc	A customer who came in the other day said that @E has been causing trouble...@PI wish somebody would do something about it...
+370038	It seems that Polpol is having some sort of trouble. He was grumbling over his drinks yesterday...@PIf there's anything you two can do, why not lend him a hand?
+3700bc	I haven't seen @T around lately...@PWhat could have happened? I'm worried...
+370100	@I? Maybe in @D...@PA kind customer always brings me some from there.@PWhy not go and see?
+370158	@T has gone to @D.@PYes, I heard about it here just the other day.
+3701a8	*Sigh*... Oh? Is there something on my face? I don't look well? I suppose not... Even I have a worry or two...@POh, no! I can't go on like this, can I?!
+# Elaine
+370350	The whole town is talking about you, @G! It feels nice to hear a friend being praised. Keep up the good work!
+3703b4	Don't worry about the other day. I'm not mad. More importantly, let's have tea together sometime!
+370410	Oh, thank you for the other day! There's nothing like having friends!@PI'm really grateful!
+37045c	Listen to this!@PLately @E has been in my favorite spot!@PI wish somebody would do something about it...
+3704b4	Ahh, I'm sure that he must be my prince!@PAhh, but how can I tell him how I feel...?
+37051c	@I? It blooms in @D.@PIf it's about flowers, leave it to me! My grandpa taught me!
+37056c	Oh, you two! Perfect timing! ...Or so I thought, but...@PMaybe it's too soon to ask you...
+3705c0	Did you hear about the Floating Dead City? I don't care about the treasure!@PThey say the ghost of a prince appears there!@PA prince who died without being able to protect his princess...@PEven now, that feeling won't let him rest, and his soul still carries out his duty...@PIsn't it romantic? I'd love to be loved like that...
+# The Elder
+3706b8	Are you worried about the other day?@PIt's all right, it's all right. Everybody fails once or twice...@PWhat matters is that you don't fail next time.
+370730	You were a great help the other day.@PI'll be counting on you if anything else comes up.
+37078c	Thank you for looking after my granddaughter Elaine the other day...@PShe may be a handful, but please be good friends to her.@PShe's my darling granddaughter, after all...
+370810	What are we to do...? @E, is it...?@PI only hope nothing happens... Won't somebody do something about it?
+370868	Oh? Running an errand? It's good to be of use to others!@PGood, good... Grow up to be fine children...
+37091c	Lately, my granddaughter Elaine has been head over heels for a traveling swordsman.@PGood grief, who did she get that fickle heart from?
+370988	They say that @E is in @F...@PIt's a bad omen... I only hope nothing happens to the townspeople...
+3709d0	@I? That would be @D.@PHo ho ho! I haven't lived this long for nothing! Ask me anything!
+370a1c	This is a problem... What in the world should I do...?@PNo, it's nothing. You two needn't worry...
+370a7c	It seems that the townspeople are quite curious about this Phantom Castle...@PIf only they would take as much interest in the Great Tree...@PWell, that's just an old man's rambling. How deplorable...
+# Sir Glyde
+370b2c	Sorry for making you do something so hard the other day... Well, I'm sure I'll ask you again sometime. Do it right when I do!
+370b94	You were a big help the other day. I'm a busy man, you know!@PHahaha!
+370bd8	Well, everybody has things they're bad at!@PDon't sweat the small stuff! Moping will only make you hungry!
+370c38	So you two will look for things, too? Maybe I'll ask you sometime.
+370c70	It looks like my brother @C is in trouble...@POh, if you two are free, help him out with his work.@PI'm busy getting dinner ready...
+370cf0	I hear @E is in @D...@PWell, I'm sure somebody will beat it. It has nothing to do with me!
+370d3c	Hmm, what should I do? At this rate, something terrible will happen...@PWell, I'll have a meal first, and then think about it!
+370da0	My brother Mendel said he was headed for the Tower of Trials...@PLeonis really was too hard on him...@PMendel... I hope he's all right...
+# Sir Mendel
+370e1c	Even you two can't do everything... Don't worry about it.@PIt was something I should have done myself, anyway...
+370e8c	Thank you so much for the other day! You two really are amazing...@PI'll be counting on you if anything else comes up!
+370ee8	@E is terrifying.@PI don't think you should push yourselves...
+370f1c	To think that you beat that @E... You two are so brave...@PCompared to you, I'm... I'm so pathetic...
+370f78	You two are amazing...@PIf only I had courage like yours...@PTo be honest, I envy you...
+370fd4	It looks like my brother @C is in trouble...@PIf you don't mind, please help him... I don't think I could...
+371034	This is bad... What should I do...? Ahh, I could never do it...@PWon't somebody lend me a hand...?
+# Sir Leonis
+3711ac	I had hoped that even you two could manage something of this level...@PWell, never mind. Just see that you redeem yourselves next time.
+371218	Thank you for the other day.@PYou were of use to me. Consider it an honor!
+371258	A superior knight such as I needs a weapon to match.@PDo you not agree?
+37133c	Heheheh, searching for things is just the job for the likes of you.@PWell, do try your best!
+37139c	It seems that my brother @C is having some sort of trouble.@PWhy do you two not lend him a hand?@PI-It is not as if I am worried about him!@PIt is just, ah, how to put it... Well, I leave it to you!
+371434	They say that @E is in @F...@PWhy would you ask me that? Do not get any funny ideas!@PI cannot have you making more work for me!
+3714b0	Ohh, what in the world should I do...?@PBut for a knight to rely on others... And there is my pride to think of...
+371508	The number of missing people has shot up lately!@PNothing good has happened since that Phantom Castle appeared!@PYou two had better be careful when you go outside, too!@PY-You, too, are townspeople I must protect, after all!
+3715c0	Enough! Where has Sir Mendel gone?!@PDo not tell me he took what I said to heart... No, that cannot be.@PHe would never do such a thing...
+372328	I like it♪ That outfit! All right, let's go on a journey of creation!@PLet's see... How about @D?

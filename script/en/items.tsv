@@ -1,0 +1,275 @@
+id	en
+# Item names and descriptions. A "Root" is an item that an outfit is made from.
+2b3910	Longbow
+2b38f0	Root of the Archer's outfit.
+2b3918	Root of Rutee's outfit.\nNeeds clothing close to her style.
+2b3950	Lens
+2b3958	Root of the Wizard's outfit.
+2b3974	Book of Alchemy
+2b39ac	Lemon Gel
+2b39b4	Lettuce
+2b39b8	A ring engraved with a Goddess.\nReduces Dark damage.
+2b39e8	Resist Ring
+2b39f4	A leather cape, good for rainy days.\nRaises defense slightly.
+2b3a28	Leather Cape
+2b3a30	Green Crystal: makes Wind outfits.
+2b3a50	Green Crystal
+2b3a5c	Root of Johnny's outfit.\nNeeds clothing close to his style.
+2b3a94	Lute
+2b3a9c	A statue that takes your place.\nRevives you at once if you fall.
+2b3ad0	Reverse Doll
+2b3adc	Root of Reid's outfit.\nNeeds clothing close to his style.
+2b3b10	Last Fencer
+2b3b1c	Root of Farah's outfit.\nNeeds clothing close to her style.
+2b3b54	Rasheans Dye
+2b3b60	The water of life.\nRevives a fallen ally.
+2b3b98	Life Bottle
+2b3ba0	Rice
+2b3bdc	Mental Ring
+2b3c18	Moon Crystal
+2b3c54	Miracle Gel
+2b3c8c	Mixed Gel
+2b3c94	A mystical emblem.\nShortens casting time.
+2b3cb4	Mystic Symbol
+2b3cc0	Root of Fog's outfit.\nNeeds clothing close to his style.
+2b3cf8	Miacis Badge
+2b3d04	A cloth cape.\nRaises defense slightly.
+2b3d2c	Cape
+2b3d30	Root of Stahn's outfit.\nNeeds clothing close to his style.
+2b3d64	Mumbane
+2b3d6c	Combine it with a female Wonder Chef, and...
+2b3d94	Mascot
+2b3d9c	Combine it with a female Inventor, and...
+2b3dbc	Invitation to Magic
+2b3dc8	A crystal ball with smoke sealed inside.\nLets you escape from battle faster.
+2b3df8	Magic Mist
+2b3e04	Tuna
+2b3e38	Mabo Curry
+2b3e88	Mabo Tofu
+2b3e90	An ornamental perennial\nwith deeply cut leaves.
+2b3ebc	Marguerite
+2b3ecc	A thunder sword with seven branching blades.
+2b3ee4	Volt Sword
+2b3ef0	A bottle of sacred energy. Lowers the\nencounter rate for a certain distance.
+2b3f20	Holy Bottle
+2b3f2c	Root of Meredy's outfit.\nNeeds clothing close to her style.
+2b3f64	Whistle
+2b3f6c	Prevents Poison, which drains HP,\nand Weakness, which drains TP.
+2b3fa4	Poison Charm
+2b3fb0	Lets you change clothes even while\nexploring a dungeon. Single use.
+2b3fec	Costume Wand
+2b402c	Persian Boots
+2b4038	A ring engraved with a god of war.\nReduces Elemental damage.
+2b4064	Protect Ring
+2b4070	Bread
+2b4078	Reduces Fire damage in battle\nand prevents heat damage on the map.
+2b40b4	Flare Cape
+2b40e0	Blue Talisman
+2b40ec	Root of Celsius's outfit.\nNeeds clothing close to her style.
+2b4128	Freeze Ring
+2b4134	A charm that prevents freezing\nand cold damage on the map.
+2b416c	Freeze Charm
+2b4178	A sword with a flame-shaped blade.
+2b4194	Flamberge
+2b41d0	Black Onyx
+2b41dc	Root of the Wonder Chef's outfit.
+2b4200	Frying Pan
+2b4250	Puffer Sashimi
+2b4288	Puffer Gel
+2b4294	A ring engraved with a fairy.\nHalves TP use.
+2b42c4	Fairy Ring
+2b42f4	Feat Symbol
+2b4300	Root of the Narikiri Master's outfit.
+2b4320	Fashion Magazine
+2b4330	A charm that halves the time\nits wearer is stunned.
+2b4354	Stun Charm
+2b435c	A Root for women only.\nMakes the Model's outfit.
+2b4380	Beauty Lotion
+2b43d4	Hamburger
+2b43e0	A stuffed panda.
+2b43f4	Toy Panda
+2b4400	A charm that prevents Paralysis.
+2b4418	Paralysis Charm
+2b4424	An unusual clay doll. Some people prize\nit for its shape and archaeological value.
+2b4458	Haniwa
+2b4460	Root of the Jester's outfit.
+2b447c	Funny Glasses
+2b4488	A cure-all.\nCures status ailments.
+2b44a0	Panacea Bottle
+2b44ac	Pasta
+2b44b4	White Crystal: makes Light outfits.
+2b44d4	White Crystal
+2b4508	Pineapple Gel
+2b4510	Root of the Katz outfit.
+2b452c	Cat Teaser
+2b4538	Root of Claus's outfit.\nNeeds clothing close to his style.
+2b4570	Necronomicon
+2b4578	Root of Suzu's outfit.\nNeeds clothing close to her style.
+2b45ac	Chizakura Blade
+2b45b8	Meat
+2b45fc	Napolitan
+2b4604	A military sword carried by knights.
+2b461c	Knight's Saber
+2b4628	Combine it with a male Geologist, and...
+2b464c	Drill
+2b4654	A Root for men only.\nMakes the Gambler's outfit.
+2b4680	Playing Cards
+2b46c4	Tiger Puffer
+2b46cc	Tomato
+2b46d0	Root of the Valkyrie's outfit.\nNeeds clothing close to her style.
+2b470c	Key of Time
+2b4718	A flower often used to dye clothes.\nRasheans Dye is the best known.
+2b4748	Doenis Flower
+2b4794	Tofu Gel
+2b47a0	Tofu
+2b47a8	Iron Ore: makes Elemental outfits.
+2b47c8	Iron Ore
+2b47d4	A brush for scrubbing decks.
+2b47e8	Deck Brush
+2b4830	Tuna Bowl
+2b483c	A digging tool that breaks rocks\nand stones. It breaks now and then.
+2b4874	Pickaxe
+2b48c0	Tuna Sandwich
+2b48c8	Root of the Doctor's outfit.
+2b48e0	Stethoscope
+2b48ec	Root of Kongman's outfit.\nNeeds clothing close to his style.
+2b4924	Champion Belt
+2b4930	Cheese
+2b4938	A Root for women only.\nMakes the Dancer's outfit.
+2b495c	Dance Shoes
+2b498c	Talisman
+2b4994	Onion
+2b49c4	Egg
+2b49cc	A gemstone that sells for a high price.
+2b49e8	Diamond
+2b49f4	A bottle of evil energy. Raises the\nencounter rate for a certain distance.
+2b4a24	Dark Bottle
+2b4a30	Papers that explain how to make an item.\nThe key to new items.
+2b4a64	Blueprint
+2b4a70	Root of Ras's outfit.\nNeeds clothing close to his style.
+2b4aa4	Saint Rapier
+2b4ab0	Red Crystal: makes Fire outfits.
+2b4ad0	Red Crystal
+2b4adc	A blade with a mystical gleam.
+2b4af4	Blue Dragon Blade
+2b4b00	Blue Crystal: makes Water outfits.
+2b4b20	Blue Crystal
+2b4b2c	A cursed sword made to slaughter the living.
+2b4b50	Slayer Sword
+2b4b5c	A small flower that grows in hills and fields.
+2b4b74	Violet
+2b4b80	A mysterious lens that shows\ndetailed information on an enemy.
+2b4bb4	Magic Lens
+2b4bc0	Root of the Swordsman's outfit.
+2b4bd8	Steel Sword
+2b4be4	Root of Mint's outfit.\nNeeds clothing close to her style.
+2b4c1c	Star Mace
+2b4c24	Root of Woodrow's outfit.\nNeeds clothing close to his style.
+2b4c5c	Star Helm
+2b4c64	Root of Leon's outfit.\nNeeds clothing close to his style.
+2b4c98	Star Glove
+2b4ca4	A shard of black crystal.\nGreatly strengthens an outfit.
+2b4cc8	Crystal Shard
+2b4cd4	A Root for men only.\nMakes the Magician's outfit.
+2b4cf8	Top Hat
+2b4d00	Purple Crystal: makes Thunder outfits.
+2b4d20	Purple Crystal
+2b4d2c	Root of the Scholar's outfit.
+2b4d44	Dictionary
+2b4d4c	Amazing boots that make you fast.\nRaises movement speed in battle.
+2b4d80	Jet Boots
+2b4dc4	Sandwich
+2b4dcc	A cape with a thunder emblem.\nReduces Thunder damage.
+2b4dfc	Thunder Cape
+2b4e08	An antique.\nGreatly strengthens an outfit.
+2b4e24	Corleon Jar
+2b4e30	An ornamental perennial\nthat grows among rocks.
+2b4e54	Moth Orchid
+2b4e60	Black Crystal: makes Dark outfits.
+2b4e80	Black Crystal
+2b4e8c	Combine it with a male Trickster, and...
+2b4eb4	Core Crystal
+2b4ebc	A cooking ingredient.\nParalyzes everyone who eats it.
+2b4edc	Fiery Spice
+2b4eec	Root of the Fighter's outfit.
+2b4f08	Black Belt
+2b4f10	A wild plant known for its three leaves.
+2b4f28	Clover
+2b4f30	Prevents all status ailments.
+2b4f48	Krona Symbol
+2b4f54	Root of Chelsea's outfit.\nNeeds clothing close to her style.
+2b4f90	Crescent Arrow
+2b4f9c	Root of Keele's outfit.\nNeeds clothing close to his style.
+2b4fd0	Craymel Cage
+2b4fdc	A Steel Sword made by a master smith.
+2b4ffc	Great Sword
+2b504c	Gratin
+2b5054	A stuffed bear.
+2b5068	Toy Bear
+2b5070	Root of the Ninja's outfit.
+2b5088	Kunai
+2b5090	Root of Mary's outfit.\nNeeds clothing close to her style.
+2b50c8	Golden Frying Pan
+2b50d4	Greatly strengthens an outfit.
+2b50e8	Golden Choker
+2b50f4	Combine it with a female Gourmet Samurai, and...
+2b5118	Silver Ladle
+2b5124	Root of the Cleric's outfit.
+2b5144	Scripture
+2b514c	Root of the Musician's outfit.
+2b5168	Guitar
+2b5170	Yellow Crystal: makes Earth outfits.
+2b5190	Yellow Crystal
+2b51d4	Curry and Rice
+2b5220	Carbonara
+2b5228	A stone made of hardened lava.
+2b5240	Pumice
+2b5248	A small ball of glass.
+2b525c	Glass Marble
+2b5268	Root of the Merchant's outfit.
+2b5280	Coin Purse
+2b528c	Turns an outfit of a lower class\ninto one of a higher class.
+2b52b4	Orb of Awakening
+2b52c0	Unlocks doors.\nAlso the Root of the Thief's outfit.
+2b52fc	Lockpick Set
+2b5308	An ornamental perennial.\nIt looks like a dandelion.
+2b532c	Gerbera
+2b5360	Orange Gel
+2b53a0	Rice Ball
+2b53a8	An ornamental perennial.\nIts fruit is full of powder.
+2b53cc	Four O'Clock
+2b53d4	Root of Dhaos's outfit.\nNeeds clothing close to his style.
+2b5408	Element Orb
+2b5414	Root of Chester's outfit.\nNeeds clothing close to his style.
+2b544c	Elven Bow
+2b5458	Light boots, green as young grass.\nRaises movement speed in battle.
+2b5488	Elven Boots
+2b5494	A mysterious medicine.\nFully restores HP and TP.
+2b54b4	Elixir
+2b54bc	A ring with a special power.\nReduces TP use to two thirds.
+2b54ec	Emerald Ring
+2b54f8	Root of Cress's outfit.\nNeeds clothing close to his style.
+2b552c	Eternal Sword
+2b5538	A legendary sword that shines with light.
+2b554c	Excalibur
+2b5558	A stuffed rabbit.
+2b556c	Toy Rabbit
+2b5574	A magic sword with a gleaming blue blade.
+2b558c	Vorpal Sword
+2b55c0	Seaweed Sheet
+2b55c8	Root of Philia's outfit.\nNeeds clothing close to her style.
+2b5600	Ankh Beret
+2b560c	Stops the enemies' movement\nfor a short time in battle.
+2b563c	Hourglass
+2b566c	Apple Gel
+2b5678	Combine it with a Wonder Chef, and...
+2b569c	Gourmet Badge
+2b56ac	Reduces Water damage in battle\nand prevents cold damage on the map.
+2b56ec	Aqua Cape
+2b56f4	Root of Chat's outfit.\nNeeds clothing close to her style.
+2b572c	Aifread Hat
+2b5738	Root of Arche's outfit.\nNeeds clothing close to her style.
+2b5770	Arche's Ribbon
+2b577c	A sword that holds the power of the earth.
+2b5790	Earth Blade
+2b579c	Squishy!

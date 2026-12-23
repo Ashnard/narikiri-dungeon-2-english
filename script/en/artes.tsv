@@ -1,0 +1,638 @@
+id	en
+# Descriptions, dialogue names and menu names of artes, in ROM order. The game adds TP and element behind a description.
+2bc320	Can make Puffer Sashimi and Mabo Curry.
+2bc344	Lilith's Home Cooking
+2bc354	Lilith's Home Cooking
+2bc360	Prevents surprise attacks.
+2bc378	Vigilance
+2bc380	Vigilance
+2bc388	An attack that turns enemies into food.
+2bc3a4	Food Change
+2bc3b0	Food Change
+2bc3c0	A Pan Rain that ends in an explosion.
+2bc3e0	Super Pan Rain
+2bc3f0	Super Pan Rain
+2bc404	Restores everyone's HP and TP with each step.
+2bc424	Medical Check
+2bc438	Medical Check
+2bc444	Escape from a dungeon.
+2bc45c	Retreat
+2bc464	Retreat
+2bc46c	Throw a hammer that stuns an enemy.
+2bc48c	Strike with a palm, then release energy from both hands.
+2bc4b0	Three spinning kicks in midair.
+2bc4d0	Prevents Water damage while exploring.
+2bc4f8	Cold Resistance
+2bc500	Cold Resistance
+2bc508	Prevents Fire damage while exploring.
+2bc530	Heat Resistance
+2bc538	Heat Resistance
+2bc540	See through the darkness.
+2bc550	Night Vision
+2bc558	Night Vision
+2bc560	Avoids traps.
+2bc574	Trap Avoidance
+2bc580	Trap Avoidance
+2bc588	Earns Gald with each step.
+2bc5a4	Moneymaking
+2bc5ac	Moneymaking
+2bc5b4	Unlock a locked door.
+2bc5cc	Lockpicking
+2bc5d4	Lockpicking
+2bc5dc	Break rocks that block the way.
+2bc5f8	Rock Breaking
+2bc604	Rock Breaking
+2bc60c	Raises the chance of finding food.
+2bc624	Food Gathering
+2bc630	Food Gathering
+2bc63c	A downward slash after Mighty Thunder or Assault Blade.
+2bc65c	Slash!
+2bc664	Slash!
+2bc66c	Fire energy from above, then dive with a kick.
+2bc690	Eagle Dive
+2bc69c	Eagle Dive
+2bc6d0	Damage Injection
+2bc6e0	Damage Injection
+2bc6f0	Launch an enemy with electricity, then punch straight.
+2bc718	Volt Thrust
+2bc728	Volt Thrust
+2bc734	A flurry of slashes that hits many times.
+2bc750	Valkyria Strike
+2bc768	Valkyria Strike
+2bc774	A combo that fires an orb of light with each blow.
+2bc798	Valkyria Saber
+2bc7b0	Valkyria Saber
+2bc7bc	Create a double that copies your actions.
+2bc7e0	Mirror Image
+2bc7e8	Mirror Image
+2bc7f0	Fire one large arrow and four small ones at once.
+2bc818	Dragon Slayer
+2bc820	Dragon Slayer
+2bc844	House Special
+2bc850	House Special
+2bc85c	Punches and kicks that end with Lion's Howl.
+2bc880	Tenfold Ice Assault
+2bc88c	Tenfold Ice Assault
+2bc8a0	A combo of an uppercut, a tackle and electricity.
+2bc8c4	Thunder Sword
+2bc8d4	Thunder Sword
+2bc8e0	Shoot an arrow cloaked in cold.
+2bc8f8	Frost Fang
+2bc900	Frost Fang
+2bc908	A rapid series of punches.
+2bc92c	Tetra Assault
+2bc93c	Tetra Assault
+2bc944	Shoot an arrow that grows huge.
+2bc958	Great Fang
+2bc960	Great Fang
+2bc968	Stop Flow
+2bc978	Stop Flow
+2bc984	Resurrection
+2bc98c	Resurrection
+2bc994	Slash enemies with afterimages.
+2bc9b4	Dragon Flash
+2bc9c0	Dragon Flash
+2bc9d0	Slash repeatedly.
+2bc9dc	Dragon Swarm
+2bc9e8	Dragon Swarm
+2bc9f8	Force the target enemy to flee.
+2bca18	Bribe
+2bca20	Bribe
+2bca2c	A powerful thrust from midair.
+2bca4c	Snipe Air
+2bca5c	Snipe Air
+2bca64	Stun one enemy.
+2bca78	Smile
+2bca84	Smile
+2bcab4	Gathering Chi
+2bcabc	Gathering Chi
+2bcac8	Fire a volley of arrows from midair.
+2bcae0	Eagle Feathers
+2bcae8	Eagle Feathers
+2bcaf0	Follow Sword Rain with Tempest.
+2bcb0c	Rain Tempest
+2bcb18	Rain Tempest
+2bcb4c	Palm Strike
+2bcb54	Palm Strike
+2bcb60	Shoot from midair and attack with shards of earth.
+2bcb84	Shock Blast
+2bcb8c	Shock Blast
+2bcb94	Shoot an arrow that splits when it hits.
+2bcbb0	Heaven's Doom
+2bcbbc	Heaven's Doom
+2bcbf0	Lion's Howl
+2bcbfc	Lion's Howl
+2bcc08	A stronger form of Lion's Howl.
+2bcc1c	Lion's Rage
+2bcc28	Lion's Rage
+2bcc38	Shiranui
+2bcc40	Shiranui
+2bcc48	Shoot arrows in a row.
+2bcc58	Gale Shot
+2bcc60	Gale Shot
+2bcc68	Shoot arrows upward to rain on enemies.
+2bcc90	Sky Shaker
+2bcc98	Sky Shaker
+2bcca0	An attack with long range and great power.
+2bccc0	Vacuum Slash
+2bcccc	Vacuum Slash
+2bccd8	Attack with notes that stun.
+2bccf0	Numbing Rumba
+2bcd00	Numbing Rumba
+2bcd10	Stun all enemies.
+2bcd28	Sexy Pose
+2bcd38	Sexy Pose
+2bcd44	Sweep enemies up with energy, then advance and thrust.
+2bcd68	Sonic Spiral
+2bcd74	Sonic Spiral
+2bcd80	Find Gald.
+2bcd90	Search Gald
+2bcda0	Search Gald
+2bcdac	Three kicks while advancing.
+2bcdc4	Triple Blossom
+2bcdcc	Triple Blossom
+2bcdd4	A barrage of punches and kicks.
+2bcdf0	Fatal Fury
+2bcdfc	Fatal Fury
+2bce0c	A diving kick, then Triple Blossom.
+2bce24	Raging Blossom
+2bce30	Raging Blossom
+2bce40	Cut an enemy to pieces with nonstop attacks.
+2bce58	Summer Rain
+2bce60	Summer Rain
+2bce68	Take an item from an enemy.
+2bce80	Rover Item
+2bce94	Rover Item
+2bcea0	Launch with an uppercut, then punch again.
+2bcec8	Rumble Shoulder
+2bcedc	Rumble Shoulder
+2bcee8	A Demon Fang Plus that paralyzes.
+2bcf04	Fierce Demon Fang
+2bcf10	Fierce Demon Fang
+2bcf1c	A flurry of punches, then one full of energy.
+2bcf44	Chain Punch
+2bcf4c	Chain Punch
+2bcf58	A spinning slash in midair.
+2bcf68	Tempest
+2bcf70	Tempest
+2bcf7c	Fire several Wind bullets.
+2bcf94	Tempest Shot
+2bcf9c	Tempest Shot
+2bcfa8	Launch with an uppercut, then strike in midair.
+2bcfd0	Thunder God Fist
+2bcfd8	Thunder God Sword
+2bcfe0@375690	Thunder God Sword
+2bcfe0@3756a4	Thunder God Fist
+2bcfec	A combo on the ground, then Thunder God Fist.
+2bd014	Tenfold Thunder
+2bd020	Tenfold Thunder
+2bd034	Throw a blade that calls lightning where it hits.
+2bd058	Raiden
+2bd060	Raiden
+2bd068	Attack with a laser of light.
+2bd080	Rage Laser
+2bd090	Rage Laser
+2bd09c	Throw a hammer that poisons.
+2bd0bc	Poison Hammer
+2bd0c8	Poison Hammer
+2bd0d0	Throw a bottle that packs a punch.
+2bd0f8	Philia Bomb
+2bd108	Philia Bomb
+2bd110	Throw a ball that paralyzes.
+2bd130	Paralysis Ball
+2bd140	Paralysis Ball
+2bd170	Cheer
+2bd178	Cheer
+2bd180	Attack with notes that cause sleep.
+2bd198	Sleepy Lullaby
+2bd1a8	Sleepy Lullaby
+2bd1d4	Friendship Waltz
+2bd1e4	Friendship Waltz
+2bd1f0	Launch an enemy with a tackle, then slash upward.
+2bd214	Assault Blade
+2bd21c	Assault Blade
+2bd228	Slash up and down several times.
+2bd24c	Raging Tiger
+2bd258	Raging Tiger
+2bd264	Attack with a mighty roar.
+2bd280	Miracle Voice
+2bd290	Miracle Voice
+2bd29c	Soaring Dark Slash
+2bd2a8	Soaring Dark Slash
+2bd2b8	Mabo Curry
+2bd2c8	Mabo Curry
+2bd2d4	Release flames that hit many times.
+2bd2ec	Demon King's Flame
+2bd2f8	Demon King's Flame
+2bd304	Throw a volley of blazing shuriken.
+2bd324	Red Spider Lily
+2bd330	Red Spider Lily
+2bd33c	A powerful thrust that hits many times.
+2bd360	Marian
+2bd368	Marian
+2bd370	Demon Fang, a short hop, then a flurry of slashes.
+2bd394	Demon Twin Slash
+2bd3a0	Demon Twin Slash
+2bd3b0	Demon Fang with an extra shock wave.
+2bd3c8	Double Demon Fang
+2bd3d8	Double Demon Fang
+2bd3e8	Demon Fang Plus
+2bd3f4	Demon Fang Plus
+2bd400	Send a shock wave along the ground.
+2bd418	Demon Fang
+2bd420	Demon Fang
+2bd42c	Teleport and strike repeatedly from above.
+2bd454	Spatial Leap
+2bd460	Spatial Leap
+2bd470	Link a dash thrust into a jump thrust.
+2bd498	Air Raid
+2bd4a0	Air Raid
+2bd4ac	A series of rising kicks.
+2bd4c0	Rising Dragon Kick
+2bd4cc	Rising Dragon Kick
+2bd4dc	Thrust back and forth.
+2bd4f4	Sky Piercer
+2bd500	Sky Piercer
+2bd510	Imperial Wings
+2bd51c	Imperial Wings
+2bd52c	Slash upward, then downward.
+2bd548	Tiger Blade
+2bd554	Tiger Blade
+2bd560	Dodging March
+2bd570	Dodging March
+2bd57c	Cut enemies with blades of vacuum.
+2bd59c	Wind Sickle
+2bd5a4	Wind Sickle
+2bd5ac	Cloak of Straw
+2bd5b4	Cloak of Straw
+2bd5bc	Reviving Chi
+2bd5c4	Reviving Chi
+2bd5d0	Jump, then strike from above.
+2bd5f4	Heat Haze
+2bd5fc	Heat Haze
+2bd604	Raises defense for a while.
+2bd620	Summon Grace
+2bd628	Summon Grace
+2bd634	Summon a giant toad that attacks with its breath.
+2bd65c	Jiraiya
+2bd664	Jiraiya
+2bd66c	Shoot an arrow that calls lightning where it hits.
+2bd68c	Swift Thunder
+2bd694	Swift Thunder
+2bd69c	Swing down a force that cuts through space itself.
+2bd6c0	Dimension Slash
+2bd6c8	Dimension Slash
+2bd6d4	Jump, then strike from above with a spinning slash.
+2bd6fc	Izuna Drop
+2bd708	Izuna Drop
+2bd714	Shows information on one enemy.
+2bd728	Inspect Eye
+2bd73c	Inspect Eye
+2bd748	Roll the dice and trust your luck.
+2bd768	Gamble
+2bd774	Gamble
+2bd77c	Link a tackle into a hip attack.
+2bd7a4	Groovy Hip
+2bd7b4	Groovy Hip
+2bd7bc	Shoot several arrows upward at the target.
+2bd7e0	White Rain
+2bd7e8	White Rain
+2bd7f0	Punch repeatedly with a freezing fist.
+2bd814	Ice Barrage
+2bd820	Ice Barrage
+2bd830	Thrust repeatedly with a frying pan.
+2bd854	Pan Rain
+2bd860	Pan Rain
+2bd86c	Rise in a phoenix aura, then dive.
+2bd894	Rising Phoenix
+2bd8a0	Rising Phoenix
+2bd8ac	A charge that hits many times.
+2bd8c0	Drill Ahead
+2bd8cc	Drill Ahead
+2bd8d4	Move unharmed to get behind an enemy.
+2bd8f4	Drifting Leaf
+2bd900	Drifting Leaf
+2bd934	Swallow Kick
+2bd940	Swallow Kick
+2bd94c	Fire a piercing bullet from midair.
+2bd968	Swallow Shot
+2bd970	Swallow Shot
+2bd978	Lowers the encounter rate for a while.
+2bd9a0	Hide Party
+2bd9b4	Hide Party
+2bd9c0	A combo that opens with a downward blow.
+2bd9dc	Hell's Hurricane
+2bd9f0	Hell's Hurricane
+2bd9fc	Create a huge ball of light in front of you.
+2bda1c	Heavy Bomber
+2bda2c	Heavy Bomber
+2bda38	Raise a whirlwind and escape from battle.
+2bda5c	Hidden Leaf
+2bda64	Hidden Leaf
+2bda6c	Slash upward, then throw a sword of flame.
+2bda90	Crimson Blade
+2bda98	Crimson Blade
+2bdaa4	Shoot an arrow cloaked in flame.
+2bdabc	Crimson Flame
+2bdac4	Crimson Flame
+2bdacc	Link a punch into an uppercut.
+2bdae8	Great Upper
+2bdafc	Great Upper
+2bdb08	The ultimate arte. Can be used only in a pinch.
+2bdb2c	Aurora Blade
+2bdb34	Aurora Blade
+2bdb40	Raises attack for a while.
+2bdb5c	Summon Might
+2bdb64	Summon Might
+2bdb70	Shoot a piercing arrow at the target.
+2bdb94	Fierce Shot
+2bdb9c	Fierce Shot
+2bdba4	Two slashes with a wide reach.
+2bdbc4	Mighty Thunder
+2bdbcc	Mighty Thunder
+2bdbd8	Shoot a thunder arrow that calls lightning.
+2bdbfc	Roaring Sky
+2bdc04	Roaring Sky
+2bdc0c	A Demon Fang Plus that stuns.
+2bdc28	Mighty Demon Fang
+2bdc34	Mighty Demon Fang
+2bdc44	Attack with musical notes.
+2bdc54	Go-Go Samba
+2bdc64	Go-Go Samba
+2bdc74	Lowers enemy accuracy for a while.
+2bdc90	Illusion
+2bdc98	Illusion
+2bdca0	Purifying Chi
+2bdca8	Purifying Chi
+2bdcdc	Strange Dance
+2bdcec	Strange Dance
+2bdcf8	A thrust that calls lightning.
+2bdd10	Storm God Sword
+2bdd1c	Storm God Sword
+2bdd28	Hit repeatedly from a distance.
+2bdd48	Card Barrage
+2bdd5c	Card Barrage
+2bdd70	Fire a Wind bullet.
+2bdd84	Wind God Sword
+2bdd8c	Wind God Sword
+2bdd98	Trap an enemy, lift it up and drop it.
+2bddb8	Binding Wind
+2bddc4	Binding Wind
+2bddd4	Throw hammers until TP runs out.
+2bddf8	Eternal Throw
+2bde0c	Eternal Throw
+2bde18	Escape
+2bde24	Escape
+2bde2c	Fire lasers of different elements in a row.
+2bde4c	Elemental Master
+2bde64	Elemental Master
+2bde70	Leave the battle.
+2bde84	Getaway
+2bde8c	Getaway
+2bde98	Release dark energy.
+2bdeb4	Dark Eraser
+2bdec8	Dark Eraser
+2bded4	Fire a thick, piercing laser.
+2bdef4	Dhaos Laser
+2bdf04	Dhaos Laser
+2bdf10	Slam down a fist and fire beams from it.
+2bdf34	Dhaos Collider
+2bdf44	Dhaos Collider
+2bdf50	Launch with a tornado, then strike with a weapon.
+2bdf74	Sky Splitter
+2bdf7c	Sky Splitter
+2bdf88	Cover one enemy with a curtain and make it vanish.
+2bdfac	Vanishing Act
+2bdfb4	Vanishing Act
+2bdfc0	Throw a hammer that freezes.
+2bdfe0	Freeze Hammer
+2bdfec	Freeze Hammer
+2bdff4	Healing Chi
+2bdffc	Healing Chi
+2be028	Healing Injection
+2be034	Healing Injection
+2be040	Fire a giant ball of flame.
+2be054	Burning Force
+2be068	Burning Force
+2be074	Throw several exploding bottles.
+2be094	Bomb Rain
+2be0a0	Bomb Rain
+2be0a8	Thrust upward, then stab repeatedly while jumping.
+2be0cc	Bloody Rose
+2be0e0	Bloody Rose
+2be0ec	Raises allies' accuracy for a while.
+2be108	Sure-Hit Symphony
+2be11c	Sure-Hit Symphony
+2be12c	Attack with a spear of water.
+2be144	Aqua Spiral
+2be158	Aqua Spiral
+2be164	Cut an enemy to pieces with rapid thrusts.
+2be180	Sword Rain
+2be188	Sword Rain
+2be194	Fire a piercing bolt of energy.
+2be1b0	Air Blade
+2be1c0	Air Blade
+2be1cc	Attack with blades of wind.
+2be1e0	Wind Cutter
+2be1f4	Wind Cutter
+2be200	Attack with a mass of water.
+2be218	Aqua Edge
+2be228	Aqua Edge
+2be230	Fire several piercing magic arrows.
+2be254	Stream Arrow
+2be268	Stream Arrow
+2be274	Fire a piercing magic arrow.
+2be290	Wind Arrow
+2be2a0	Wind Arrow
+2be2ac	Seal one enemy's spells.
+2be2c4	Silence
+2be2d0	Silence
+2be2d8	Stun one enemy.
+2be2ec	Pow Hammer
+2be2f8	Pow Hammer
+2be300	Cures Poison and Weakness.
+2be318	Antidote
+2be328	Antidote
+2be330	Fully restore HP to one ally.
+2be34c	Cure
+2be354	Cure
+2be374	Heal
+2be37c	Heal
+2be39c	First Aid
+2be3b0	First Aid
+2be3bc	Attack with stone spears from the ground.
+2be3dc	Grave
+2be3e8	Grave
+2be3f0	Attack with lightning.
+2be404	Lightning
+2be414	Lightning
+2be41c	Attack with arrows of ice.
+2be430	Ice Needle
+2be440	Ice Needle
+2be44c	Attack with a ball of fire.
+2be460	Fireball
+2be470	Fireball
+2be47c	Enemies stagger for longer.
+2be498	Stagnation
+2be4ac	Stagnation
+2be4b8	Doubles enemy casting time.
+2be4d4	Delay
+2be4e0	Delay
+2be4e8	Heals damage little by little.
+2be504	Holy Breath
+2be514	Holy Breath
+2be520	Pierce enemies with sharp rocks.
+2be540	Rock Break
+2be550	Rock Break
+2be55c	Revive one fallen ally.
+2be580	Raise Dead
+2be590	Raise Dead
+2be59c	Attack with countless lasers from the sky.
+2be5c0	Ray
+2be5c8	Ray
+2be5cc	Luna fires a laser from above.
+2be5ec	Luna
+2be5f4	Luna
+2be5f8	Cure one ally's status ailments.
+2be618	Recover
+2be624	Recover
+2be62c	Attack with giant falling meteors.
+2be650	Meteor Swarm
+2be660	Meteor Swarm
+2be668	Attack with a giant whirlpool.
+2be68c	Maelstrom
+2be6a0	Maelstrom
+2be6ac	Summon Maxwell.
+2be6c4	Maxwell
+2be6d4	Maxwell
+2be6dc	Pierce the target with countless spears of light.
+2be6f8	Holy Lance
+2be708	Holy Lance
+2be710	Drop a huge rock on an enemy.
+2be728	Press
+2be730	Press
+2be738	Set a trap of flame that explodes on contact.
+2be760	Flame Wall
+2be774	Flame Wall
+2be780	Call up a violent snowstorm.
+2be794	Blizzard
+2be7a0	Blizzard
+2be7ac	Fire countless piercing icicles.
+2be7c8	Freeze Lancer
+2be7dc	Freeze Lancer
+2be7e8	Attack with a mass of intense gravity.
+2be808	Black Hole
+2be818	Black Hole
+2be824	Attack with a storm of flame and fireballs.
+2be844	Fire Storm
+2be858	Fire Storm
+2be864	Raise a wall of flame under an enemy.
+2be880	Fire Wall
+2be894	Fire Wall
+2be8a0	Cause a massive explosion near an enemy.
+2be8c0	Big Bang
+2be8cc	Big Bang
+2be8d8	Raise one ally's defense.
+2be8f4	Barrier
+2be900	Barrier
+2be908	Summon Gnome.
+2be91c	Gnome
+2be924	Gnome
+2be944	Nurse
+2be94c	Nurse
+2be950	Lift enemies into the air and drop them.
+2be974	Tractor Beam
+2be988	Tractor Beam
+2be994	Attack with tornadoes and heavy rain.
+2be9b8	Great Tempest
+2be9c4	Great Tempest
+2be9cc	Pierce enemies with a spear thrown by a demon.
+2be9e8	Demon's Lance
+2be9f8	Demon's Lance
+2bea04	Tetra Spell
+2bea14	Tetra Spell
+2bea1c	Cast four kinds of magic in a row.
+2bea38	Divine Power
+2bea4c	Divine Power
+2bea58	Remove spell effects from allies.
+2bea80	Dispel
+2bea8c	Dispel
+2bea94	Stop enemies for a few seconds.
+2beab0	Time Stop
+2beac0	Time Stop
+2beacc	Swallow enemies in a giant wave.
+2beae4	Tidal Wave
+2beaf8	Tidal Wave
+2beb04	Attack with a pillar of water.
+2beb1c	Spread
+2beb28	Spread
+2beb30	Rain stones on enemies.
+2beb50	Stone Blast
+2beb64	Stone Blast
+2beb70	Crush enemies with a wall of stone.
+2beb88	Stone Wall
+2beb9c	Stone Wall
+2beba8	Attack with stones and wind.
+2bebc4	Storm
+2bebd0	Storm
+2bebd8	Summon Sylph.
+2bebec	Sylph
+2bebf4	Sylph
+2bebf8	Attack with shooting stars.
+2bec10	Shooting Star
+2bec28	Shooting Star
+2bec34	Summon Shadow.
+2bec48	Shadow
+2bec54	Shadow
+2bec5c	Raise one ally's attack.
+2bec78	Sharpness
+2bec88	Sharpness
+2bec90	Attack with a sword of lightning.
+2beca4	Thunder Blade
+2becb8	Thunder Blade
+2becc4	Attack with a tornado.
+2bece0	Cyclone
+2becec	Cyclone
+2becf4	Crush enemies with wind pressure.
+2bed14	God Breath
+2bed24	God Breath
+2bed30	Summon Origin.
+2bed44	Origin
+2bed50	Origin
+2bed58	Cause an explosion near an enemy.
+2bed74	Explode
+2bed84	Explode
+2bed90	Summon Undine.
+2beda8	Undine
+2bedb8	Undine
+2bedc0	Summon Volt.
+2bedd4	Volt
+2bede0	Volt
+2bede8	Raise a whirlwind around the target.
+2bee08	Wind Wall
+2bee1c	Wind Wall
+2bee28	Attack with a giant bolt of lightning.
+2bee40	Indignation
+2bee54	Indignation
+2bee60	Attack with lava and fireballs.
+2bee78	Eruption
+2bee88	Eruption
+2bee90	Summon Efreet.
+2beea8	Efreet
+2beeb4	Efreet
+2beebc	Aska appears and attacks.
+2beed8	Aska
+2beee0	Aska
+2beee4	Lower several enemies' defense.
+2bef00	Acid Rain
+2bef10	Acid Rain
+2bef1c	Attack with a storm of ice.
+2bef30	Ice Tornado
+2bef44	Ice Tornado
+2bef50	Freezing icicles keep enemies away.
+2bef74	Icicle Fall
+2bef88	Icicle Fall
+2bef94	Attack with a great earthquake.
+2befb0	Earthquake
+2befc0	Earthquake
+2befc8	No text defined.

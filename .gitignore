@@ -1,0 +1,35 @@
+# Game data and saves
+/rom/
+*.gba
+*.sav
+*.srm
+*.mss
+*.state
+*.ss[0-9]
+
+# Build output and scratch
+/build/
+/work/
+__pycache__/
+.venv/
+
+# Local programs
+/tools/*/
+!/tools/hooks/
+
+# Local notes and settings
+/.agents/
+/.claude/
+/.codex/
+/.opencode/
+/AGENTS.md
+/CLAUDE.md
+/skills-lock.json
+/docs/status.*
+/docs/decisions.md
+/docs/PLAN.md
+/docs/CONTINUATION_PLAN.md
+/docs/re/debug.md
+/tests/test_debug.py
+/tools/skill.py
+/tools/smoke.py

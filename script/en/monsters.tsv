@@ -1,0 +1,443 @@
+id	en
+# Enemy names, as used in battle, the monster book and dialogue (@E).
+2c165c	Arche
+2c1664	Mary
+2c1668	Rutee
+2c1670	Kongman
+2c1678	Farah
+2c167c	Cress
+2c1680	Thanatos
+2c1688	Reid?
+2c1690	Stahn?
+2c1698	Cress?
+2c16a0	Thanatos?
+2c16a8	Valkyrie
+2c16b0	Celsius
+2c16b8	Dhaos
+2c16c0	Leon?
+2c16c8	Mendel
+2c16d0	Bronze Golem
+2c16dc	Octoslimy
+2c16e8	Spirit
+2c16f0	Red Pudding
+2c1700	Red Scissors
+2c170c	King Frog
+2c1718	Kick Frog
+2c1724	Venom
+2c172c	Evil Star
+2c1738	Aqua Spin
+2c1740	Triton
+2c1748	Float Dragon
+2c1754	Frozen Hare
+2c1760	Bone Knight
+2c1768	Poison Toad
+2c1774	Living Sword
+2c1780	Light Sword
+2c1788	Dark Sword
+2c1794	Thunder Sword
+2c17a0	Wind Sword
+2c17ac	Rock Sword
+2c17b4	Aqua Sword
+2c17bc	Flame Sword
+2c17c8	Tamatebako
+2c17d4	Pandora
+2c17dc	Fake
+2c17e4	Light Mage
+2c17ec	Flame Mage
+2c17f8	Necromancer
+2c1800	Wind Mage
+2c180c	Wizard
+2c1814	Flame Witch
+2c1820	Light Witch
+2c1828	Aqua Witch
+2c1830	Rock Witch
+2c1838	Witch
+2c1840	Light Guard
+2c184c	Dark Guard
+2c1858	Heavy Guard
+2c1864	Electric Guard
+2c1870	Soldier
+2c1878	Rock Battler
+2c1884	Flame Battler
+2c1890	Aqua Battler
+2c189c	Gust Battler
+2c18a8	Battler
+2c18b0	Fist King
+2c18b8	Grappler
+2c18c4	God Hand
+2c18d0	Electric Puncher
+2c18dc	Macho
+2c18e4	Yoichi
+2c18e8	Electric Shooter
+2c18f4	Aqua Shooter
+2c1900	Gust Shooter
+2c190c	Archer
+2c1914	Wight
+2c1918	Living Dead
+2c1924	Ghoul
+2c192c	Kraken
+2c1934	Snow Lobster
+2c1940	Sea Horse
+2c1948	Rapid Rabbit
+2c1954	Shadow Servant
+2c1960	Dragon Tooth
+2c196c	Skeleton
+2c1974	Carver Doyle
+2c1980	Air Slicer
+2c1988	Reaper Sickle
+2c1994	Hell Kite
+2c199c	Drake
+2c19a4	Wyvern
+2c19ac	Hell Hound
+2c19b4	Dire Wolf
+2c19c0	Night Raid
+2c19c8	Will-o'-Wisp
+2c19d4	Poas
+2c19dc	Laukamar
+2c19e4	Tall Man
+2c19ec	Superstar
+2c19f8	Starfish
+2c1a04	Needle Shell
+2c1a10	Scorpion
+2c1a18	Ice Tiger
+2c1a24	Bandersnatch
+2c1a30	Bloodsucker
+2c1a3c	Sea Slug
+2c1a44	Beast Ogre
+2c1a50	Ogre
+2c1a58	Troll
+2c1a60	Lamia
+2c1a64	Medusa
+2c1a6c	Garrow
+2c1a74	Manticore
+2c1a7c	Phantom Knight
+2c1a88	Ochre Jelly
+2c1a94	Slime
+2c1a9c	Deadly Insect
+2c1aac	Fire Bug
+2c1ab8	Grasshopper
+2c1ac4	Prairie Hawk
+2c1ad0	Forest Hawk
+2c1adc	Rocky Hawk
+2c1ae4	Breeze Keeper
+2c1af0	Feather Magic
+2c1afc	Harpy
+2c1b04	Mithril Golem
+2c1b10	Iron Golem
+2c1b1c	Falcia Horns
+2c1b28	Buffalo
+2c1b30	Poltergeist
+2c1b3c	Aranea
+2c1b44	Tarantula
+2c1b4c	Giant Spider
+2c1b58	Bullfrog
+2c1b64	Fire Flyer
+2c1b70	Night Flyer
+2c1b7c	Kingfish
+2c1b84	Sea Spin
+2c1b8c	Gallows Bird
+2c1b98	Phoenix
+2c1ba0	Firebird
+2c1bac	Megadeath
+2c1bb4	Death
+2c1bb8	Scythe Carrier
+2c1bc4	Hornet
+2c1bcc	Terror Needle
+2c1bd8	Killer Bee
+2c1be0	Grizzly
+2c1be8	Egg Bear
+2c1bf0	Kanbalar Bear
+2c1bfc	Nocturnal Fly
+2c1c08	None
+# Monster book.
+2c6384	The incarnation of the dragon that has long protected the world.
+2c63a0	Shadows of heroes, created by Thanatos.
+2c6400	An apostle of Odin.\nVarious powers dwell in her great sword.
+2c6434	The Craymel of Ice.\nFreezes enemies and drains their HP.
+2c6458	A being shrouded in mystery.\nHigh defense.
+2c647c	Looks and fights exactly like Leon.\nLeon himself called it an impostor, but...
+2c64b8	Mendel, free of his faint heart.\nHas a powerful charge.
+2c64ec	A golem made of bronze.\nStrong against blows.
+2c6508	A giant octopus.\nFaster than it looks.
+2c6528	An evil ghost that exists to harm people.
+2c6548	An Ochre Jelly gone berserk.
+2c6564	High attack and defense.\nNot to be taken lightly.
+2c6588	A giant frog.\nIt can jump far higher than you'd think.
+2c65b4	A large frog.\nAttacks with flying kicks and its tongue.
+2c65e0	A scorpion strengthened by an evil power.
+2c6600	A starfish that lives near water.\nFires needles that cause Weakness.
+2c6634	A floating fish that lives near water.\nPerforms a spinning attack.
+2c665c	A powerful foe in the water.\nPins enemies down with tail strikes.
+2c6688	At home in cold places.\nAttacks by firing bubbles.
+2c66b4	A hare whose strong legs help it survive in cold regions.
+2c66d8	An undead monster.\nA stronger Skeleton.
+2c6704	A large frog.\nHas an attack that poisons.
+2c6724	A cursed sword with a soul.\nIt thirsts for blood.
+2c6740	A cursed sword with a soul.\nSaid to be a favorite of the gods.
+2c6768	A cursed sword with a soul.\nIts dark, all-draining blade weakens foes.
+2c6798	A cursed sword with a soul.\nStrikes with the force of lightning.
+2c67b8	A cursed sword with a soul.\nAttacks by creating a vacuum.
+2c67d8	A cursed sword with a soul.\nIts blade is coated with poison.
+2c67fc	A cursed sword with a soul.\nIts keen blade freezes everything.
+2c6824	A cursed sword with a soul.\nSlashes with a searing blade.
+2c6848	A demon disguised as a treasure chest.\nShortens the life of whoever opens it.
+2c6870	A demon disguised as a treasure chest.\nWill any hope be left for its opener?
+2c689c	A demon disguised as a treasure chest.\nAttacks with bites and magic.
+2c68c8	A male mage of the Light attribute.
+2c68e0	A male mage of the Fire attribute.
+2c68f8	A male mage of the Dark attribute.
+2c6910	A male mage of the Wind attribute.
+2c6928	A male mage.\nAttacks with magic.
+2c694c	A female mage of the Fire attribute.
+2c6964	A female mage of the Light attribute.
+2c697c	A female mage of the Water attribute.
+2c6994	A female mage of the Earth attribute.
+2c69ac	A female mage.\nAttacks with magic.
+2c69d0	An armored warrior of the Light attribute.\nLikes high places.
+2c69f0	An armored warrior of the Dark attribute.
+2c6a04	An armored warrior of the Elemental attribute.
+2c6a1c	An armored warrior of the Thunder attribute.
+2c6a30	An armored warrior.\nUtterly heartless.
+2c6a44	A swordsman of the Earth attribute.
+2c6a58	A swordsman of the Fire attribute.
+2c6a6c	A swordsman of the Water attribute.
+2c6a80	A swordsman of the Wind attribute.
+2c6a94	A master of the sword.\nCuts down passersby for fun.
+2c6aac	A fighter of the Dark attribute.\nWanders in search of strong opponents.
+2c6ad8	A fighter of the Fire attribute.
+2c6aec	A fighter of the Light attribute.\nToo undisciplined to live up to the name.
+2c6b1c	A fighter of the Thunder attribute.
+2c6b30	A fighter whose whole body is a weapon.
+2c6b4c	An archer of the Light attribute.\nHas perfect aim.
+2c6b6c	An archer of the Thunder attribute.
+2c6b80	An archer of the Water attribute.
+2c6b94	An archer of the Wind attribute.
+2c6ba8	An archer.\nTakes aim at anything and everything.
+2c6bc0	An undead monster.\nHas an attack that freezes.
+2c6bec	An undead monster.\nMoves slowly, but attacks fast.
+2c6c18	An undead monster.\nIt can regenerate.
+2c6c3c	The mightiest beast of the sea.\nJumps, then attacks by whirling its legs.
+2c6c6c	A lobster that resists the cold.\nPounces on enemies that come near.
+2c6c98	Lives mainly near water.\nAttacks with its tail.
+2c6cc8	Resists the cold.\nGood at attacks that use its strong legs.
+2c6cec	A demon of darkness from another dimension.
+2c6d0c	An undead monster.\nThe highest form of Skeleton.
+2c6d34	An undead monster.\nIt endures a lot at close range.
+2c6d60	A floating creature.\nMoves swiftly and slices up enemies.
+2c6d84	A floating creature.\nIts dash attack is powerful.
+2c6da0	A floating creature.\nAppears in groups and dives at its foes.
+2c6dc4	The highest form of winged dragon.\nIts destructive power is astounding.
+2c6de4	A winged dragon a rank above the Wyvern.
+2c6e04	A winged dragon.\nAttacks with fire breath and magic.
+2c6e24	The watchdog of hell.\nResists fire.
+2c6e38	A starving wolf.\nGood at dashing attacks.
+2c6e60	A wild dog.\nPounces when it finds its prey.
+2c6e88	A ghostly flame. High Wisdom.\nMagic has little effect on it.
+2c6ea8	A wandering soul.\nAttacks people out of bitterness.
+2c6ecc	A stronger Tall Man.
+2c6ee4	A demon in human form.\nIts laser attack is powerful.
+2c6f0c	A starfish that lives near water.\nHas a wide variety of attacks.
+2c6f28	A starfish that lives near water.\nAttacks skillfully with its feet.
+2c6f54	A scorpion that lives in the tropics.\nFires shots that cause Weakness.
+2c6f80	Known for its hard shell\nand the mighty blow of its needle.
+2c6fa4	A fierce beast unbothered by the cold.
+2c6fc0	A monster that goes on senseless rampages.
+2c6fdc	A Sea Slug with a taste for blood.\nIts abilities have increased.
+2c700c	A large slug.\nLives near water.
+2c7028	An Ogre poisoned by an evil power\nand made even more violent.
+2c7054	A man-eating ogre.\nHas mighty arms and can regenerate.
+2c7070	A demon hostile to humans.\nHas mighty arms and can regenerate.
+2c7098	A monster, half woman and half snake.\nThe blow of its tail is powerful.
+2c70c8	Beware of its glare, which can freeze you on the spot.
+2c70ec	A kind of magical creature.\nHigh Wisdom. Resists magic.
+2c7110	A kind of magical creature.\nHas a wide variety of attacks.
+2c7130	A knight's grudge given form.\nStrong at close range.
+2c7154	A kind of Slime that lives almost anywhere.
+2c7174	A creature that lives in caves.\nAttacks by spitting its body fluids.
+2c71a0	A large insect.\nHigh attack.
+2c71bc	A large insect.\nResists heat.
+2c71d0	A large insect.\nAttacks by pinching foes with its legs.
+2c71f8	The most violent of all hawks.\nIt normally lives on the grasslands.
+2c7220	A hawk that lives in forests.\nIts weapon is its sharp claws.
+2c7240	A hawk that lives among rocks.\nAttacks by circling before your eyes.
+2c7270	A wise demon bird that uses magic.\nAttacks by shooting its feathers.
+2c72a0	A wise demon bird that uses magic.\nLives in forests and buildings.
+2c72c8	A wise demon bird that uses magic.\nLives in forests.
+2c72f0	A golem made of mithril.\nResists many attributes. Hard to defeat.
+2c7320	A golem made of steel.\nExtremely sturdy.
+2c733c	Lives in hills and fields.\nIts horned charge is a real threat.
+2c7364	The most vicious beast in the wild.
+2c737c	An evil ghost that destroys everything.\nAttacks with a hammer.
+2c73a8	An enormous spider.\nLives almost anywhere.
+2c73c4	An enormous spider.\nPrefers to live indoors.
+2c73e4	An enormous spider.\nHas an attack that poisons.
+2c7404	A giant frog.\nAttacks repeatedly with its tongue.
+2c742c	A large moth that resists fire.\nAttacks in straight lines.
+2c7458	A carnivorous moth that attacks under cover of darkness.
+2c7478	A floating fish that lives in castle moats and the like.
+2c7494	At home on beaches and at sea.\nHas a spinning attack.
+2c74bc	A bird of the cold that spreads frost.\nNo heat can beat its chill.
+2c74f8	Can regenerate, healing its wounds\nin an instant.
+2c7524	A scorching bird cloaked in flames.\nIts charge is powerful.
+2c7548	An undead that looks like the reaper.\nIts close-range attacks are fierce.
+2c7584	An undead that looks like the reaper.\nStrong at close range. Also uses magic.
+2c75c4	An undead that looks like the reaper.\nIt can teleport.
+2c75fc	A large bee.\nAttacks in swarms.
+2c7618	A large bee.\nWatch for its speed and its poison needle.
+2c7644	A large bee.\nHas a poison needle attack.
+2c765c	The mightiest of bears.\nShows no mercy to those who come near.
+2c7684	A bear that hatches from an egg.\nHas an attack that stuns.
+2c769c	A bear that lives in Hunter's Woods.\nIts mighty arms give it high attack.
+2c76cc	A bloodsucking butterfly of the night.\nAttacks by stretching its proboscis.
+# The same names in the test menu of the developers.
+2c804c	Arche 6
+2c8054	Arche 5
+2c805c	Arche 4
+2c8064	Arche 3
+2c806c	Arche 2
+2c8074	Arche 1
+2c807c	Mary 6
+2c8084	Mary 5
+2c808c	Mary 4
+2c8094	Mary 3
+2c809c	Mary 2
+2c80a4	Mary 1
+2c80ac	Rutee 6
+2c80b4	Rutee 5
+2c80bc	Rutee 4
+2c80c4	Rutee 3
+2c80cc	Rutee 2
+2c80d4	Rutee 1
+2c80dc	Thanatos
+2c80e4	Shadow Reid
+2c80ec	Shadow Stahn
+2c80f4	Shadow Cress
+2c80fc	Thanatos F
+2c8104	Zombie Leon
+2c8110	Mendel
+2c8118	Bronze Golem
+2c8124	Octoslimy
+2c8130	Spirit
+2c8138	Red Pudding
+2c8148	Red Scissors
+2c8154	King Frog
+2c8160	Kick Frog
+2c816c	Venom
+2c8174	Evil Star
+2c8180	Aqua Spin
+2c8188	Triton
+2c8190	Float Dragon
+2c819c	Frozen Hare
+2c81a8	Bone Knight
+2c81b0	Poison Toad
+2c81bc	Living Sword
+2c81c8	Light Sword
+2c81d0	Dark Sword
+2c81dc	Thunder Sword
+2c81e8	Wind Sword
+2c81f4	Rock Sword
+2c81fc	Aqua Sword
+2c8204	Flame Sword
+2c8210	Tamatebako
+2c8218	Pandora
+2c8220	Fake
+2c8228	Light Mage
+2c8230	Flame Mage
+2c823c	Flame Witch
+2c8248	Light Witch
+2c8250	Aqua Witch
+2c8258	Rock Witch
+2c8260	Light Guard
+2c826c	Dark Guard
+2c8278	Heavy Guard
+2c8284	Electric Guard
+2c8290	Soldier
+2c8298	Rock Battler
+2c82a4	Flame Battler
+2c82b0	Aqua Battler
+2c82bc	Gust Battler
+2c82c8	Masutatsu
+2c82d0	Grappler
+2c82dc	God Hand
+2c82e8	Electric Puncher
+2c82f4	Macho
+2c82fc	Yoichi
+2c8300	Electric Shooter
+2c830c	Aqua Shooter
+2c8318	Gust Shooter
+2c8324	Wight
+2c8328	Living Dead
+2c8334	Ghoul
+2c833c	Kraken
+2c8344	Snow Lobster
+2c8350	Sea Horse
+2c8358	Rapid Rabbit
+2c8364	Shadow Servant
+2c8370	Dragon Tooth
+2c837c	Skeleton
+2c8384	Carver Doyle
+2c8390	Air Slicer
+2c8398	Reaper Sickle
+2c83a4	Hell Kite
+2c83ac	Drake
+2c83b4	Wyvern
+2c83bc	Hell Hound
+2c83c4	Dire Wolf
+2c83d0	Night Raid
+2c83d8	Will-o'-Wisp
+2c83e4	Poas
+2c83ec	Laukamar
+2c83f4	Tall Man
+2c83fc	Superstar
+2c8408	Starfish
+2c8414	Needle Shell
+2c8420	Scorpion
+2c8428	Ice Tiger
+2c8434	Bandersnatch
+2c8440	Bloodsucker
+2c844c	Sea Slug
+2c8454	Beast Ogre
+2c8460	Ogre
+2c8468	Troll
+2c8470	Lamia
+2c8474	Medusa
+2c847c	Garrow
+2c8484	Manticore
+2c848c	Phantom Knight
+2c8498	Ochre Jelly
+2c84a4	Slime
+2c84ac	Deadly Insect
+2c84bc	Fire Bug
+2c84c8	Grasshopper
+2c84d4	Prairie Hawk
+2c84e0	Forest Hawk
+2c84ec	Rocky Hawk
+2c84f4	Breeze Keeper
+2c8500	Feather Magic
+2c850c	Harpy
+2c8514	Mithril Golem
+2c8520	Iron Golem
+2c852c	Falcia Horns
+2c8538	Buffalo
+2c8540	Poltergeist
+2c854c	Aranea
+2c8554	Tarantula
+2c855c	Giant Spider
+2c8568	Bullfrog
+2c8574	Fire Flyer
+2c8580	Night Flyer
+2c858c	Kingfish
+2c8594	Sea Spin
+2c859c	Gallows Bird
+2c85a8	Phoenix
+2c85b0	Firebird
+2c85bc	Megadeath
+2c85c4	Death
+2c85c8	Scythe Carrier
+2c85d4	Hornet
+2c85dc	Terror Needle
+2c85e8	Killer Bee
+2c85f0	Grizzly
+2c85f8	Egg Bear
+2c8600	Kanbalar Bear
+2c860c	Nocturnal Fly

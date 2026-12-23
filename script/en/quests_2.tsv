@@ -1,0 +1,417 @@
+id	en
+# Quest dialogue by giver. @T can be anyone, so no "he" or "she".
+# Chat
+35b678	Your foe is @E in @D!@PWe can't let this chance slip away!@PAnd so, I want the two of you to beat it!
+35b6dc	I thought so! I thought so! After all, my worries are your worries!
+35b728	There's something I want you to deliver to @T!@PI went to the trouble of putting it in the item bag, and it got taken right back out!@PHonestly! After I got it ready and everything!
+35b7ac	There's something I'm looking for!@PBut it wouldn't do for me, the captain, to go myself...
+35b7fc	I hear a pack of @E is on a rampage!@PThe people's pain is Aifread's pain! As a captain, I can't ignore this!
+35b860	It seems that @E has appeared!@PI bet it's something furry, slimy and really, really gross!
+35b8b4	So you'll do what I ask!@PWell, of course you will!
+35b8f8	Honestly! Where have you been?! In my hour of need!@PAnyway, listen to me!
+35b95c	Oh, perfect timing! It's terrible!@PPlease, listen to me!
+35b9a0	Hello!@PThe truth is, I have a favor to ask you! You'll hear me out, won't you?!
+# Keele
+35b9ec	Oh, take this with you, too! I'm sure it'll come in handy somewhere!
+35ba28	Please, take this! It isn't much, but...@PThank you so much.
+35ba70	I see... This is fascinating data.
+35ba8c	Well? They were happy with it, right?@PI knew it! I'm never wrong!
+35bad0	So this is @I?@PIt really is just like the one I saw in the encyclopedia... Amazing!
+35bb08	Ahh... Thank goodness you're safe... It's all thanks to you two!
+35bb38	Are you sure? If you want to refuse, now's the time. Of course, I'd be glad if you did it...
+35bb80	It seems you don't understand how important this is...@PForget it. I'm sorry I wasted your time.
+35bbc8	Don't tell me you're going to refuse?
+35bbe4	I know that it's difficult. But you two are the only ones I can ask...
+35bc20	There's no telling what might happen... Be careful out there!
+35bc50	This should be easy for you two. I'm counting on you!
+35bc80	What?! You won't do it?!@PPlease, think it over!
+35bcb4	You'll find @E in @D.@PWell then, I'm counting on you!
+35bcdc	Give this @I to @T.@PI'm sure I'll be thanked for it later!
+35bd18	It's @I. I want to try touching one for myself...@PCall it curiosity. Sorry, but please do this for me!
+35bd60	Well then, go and find @T! Honestly, what a handful!
+35bd98	Thank you! I'm counting on you!
+35bdb0	I'd like to analyze @E.@PI think that with that information, we could fight with an advantage.@PIf you don't mind, would you go and find out its weak point?
+35be24	There's something I want to give to @T.@PI said to take it along, but it seems to have been left behind...
+35be80	I'm looking for @I.@PI read about it in a book at the Elder's place, and I'd love to see the real thing!
+35bec8	I'm looking for @T... I only looked away for a moment...@PAnd after all the times I've warned about that!
+35bf20	Are you ready to listen to me now?
+35bf48	Y-You two! T-Trouble's in terrible! I mean...@PN-No! Calm down, Keele!@PWhat you need right now is a cool head!
+35bfa8	Oh, good! You came at just the right time!@PCould you spare me a moment? There's something I want to talk to you about...
+35c008	Hey, you two. Say, do you have a minute?@PI have a little favor to ask.
+# Farah
+35c048	But this one was really tough, wasn't it? Then maybe I'll throw this in, too!@PNo, you've earned it, so don't be shy!
+35c0b4	Here, this is to say thanks!
+35c0cc	You delivered it? Thank you! You really helped me out!@PSo, did they like it, I wonder?
+35c124	Yep, this is what I was looking for!@PThank you! You two really saved me!
+35c16c	Oh, good! I'm so glad you found it!
+35c190	Wow, amazing!@PIt's all because you two helped out!
+35c1c4	Yep, that's perfect! You two are so cool!
+35c1ec	Yeah, of course! Then good luck!
+35c218	Hmm, I guess it can't be helped...@POh, don't worry about it! I can do the rest by myself!
+35c26c	Huh? You mean you can't?
+35c288	It might be hard, but do your best!
+35c2b0	Yep! You can definitely do it! Let's do our best!
+35c2d4	Don't worry!@PI know you two can do it! Please!
+35c304	Oh... Well, let me know if you change your mind!
+35c330	I want to give this to @T.
+35c348	It's @I...@PI'm good at beating monsters, but not at this... Please!
+35c384	Okay, let's go and look for @T!
+35c39c	It's @E!@PI know that we can beat it together!
+35c3c0	I heard it's in @D!@PPeople are in trouble. We can't just leave them be, can we?
+35c404	Thank you♪ I knew you'd say that!
+35c430	There's something I want to give to @T...
+35c44c	I'm in trouble without @I...@PI've been looking, but I can't find any.
+35c488	It looks like @T has gone missing!@PWhere could they have gone? Come on, let's go and look!
+35c4e4	Did you hear?@PIt sounds like there are a lot of @E in @D!@PThis is where we come in!
+35c530	It sounds like @E is on a rampage!@PWe can't leave something that dangerous alone!@PLet's do something about it!
+35c594	Oh, good! You changed your minds!
+35c5b8	Oh, you two! This is terrible! Please, help me out!
+35c5ec	Hmm, what should I do...?@POh, you two! Good timing!
+35c624	@B, @G!@PHey, do you have a minute? I have a little favor to ask...
+# Stahn
+35c668	Oh, have this, too!
+35c680	Here, this is to say thanks.@PIt's not much, but please take it!
+35c6c0	Oh! @I! Looks delicious!
+35c6d8	We managed to bring them back... You really helped me out! Thanks!
+35c714	Looks like we managed to take care of it...@PPhew, now that I can relax, I'm getting sleepy...
+35c760	Thank goodness! It's all thanks to you two! You saved me!
+35c78c	That joke wasn't funny! Come on, do your best!
+35c7bc	That's too bad... It can't be helped...@PI'll manage by myself somehow...
+35c7f0	Huh? So it really is too much?
+35c80c	It'll be tough, but we have to do it! Stay sharp!
+35c840	Good luck! I'm counting on you!
+35c864	You two will be fine!@PI know you can do it!
+35c88c	I see. I guess it can't be helped...@PIf you change your mind, let me know! I'll be waiting!
+35c8dc	All right, @I, please!
+35c8f0	All right, let's look for @T!@PIf we all pitch in, it shouldn't take long!
+35c934	They say @E is in @D.@PThere are a lot of them, but if it's us, we'll manage somehow!
+35c984	We have to beat @E in @D.@PDon't let your guard down!
+35c9ac	All right! I knew you'd say that!
+35c9d4	I want to eat @I.@PMake me some!
+35c9f4	I hear nobody knows where @T is.@PI just can't leave it be, you know?
+35ca30	I hear a pack of @E is on a rampage!@PThis is bad! We have to do something, fast...@PLet's go and beat them!
+35ca88	I hear @E has shown up.@PIt'd be awful if the townspeople were attacked! I want to deal with it before that happens!@PWon't you come and help me beat it?
+35cafc	Oh, are you ready to listen now?
+35cb20	Oh, perfect timing! Something terrible is happening!@PWon't you lend me a hand?!
+35cb74	Oh, I'm glad I ran into you. Could you give me a hand?
+35cbb0	Oh, hey, you two! You look well!@POh, yeah! If you don't mind, there's something I'd like you to help me with. Is that okay?
+# Rutee
+35cc10	Wh-What's with that look?!@PA-All right, already! You can have this, too!
+35cc48	Here, this is your reward!@PI'll be counting on you if anything else comes up!
+35cc84	I'm glad I had you two around.@PBut never mind that. You didn't lay a finger on the treasure, did you?
+35ccd8	Yes! This is it! I have to cash it in right away!
+35cd08	Honestly, what a lot of trouble... Well, I'm glad everyone's safe, but still...
+35cd44	Good work! You two did pretty well!
+35cd68	I'm glad I had you two around.
+35cd8c	Yeah, I thought so!@PThere's no way you'd turn down a deal this sweet!
+35cdc8	What?! I don't believe it!@PForget it! I was a fool to ask you two...
+35ce10	Hey! What?!@PYou're not going to tell me you don't want to do it, not now!
+35ce54	It might be a little hard, but...@PDon't worry! So long as you don't give up, I'm sure you can do it!
+35cea4	All right, put your backs into it!@PDon't you mess this up!
+35cedc	Well, take it easy! It's not that hard of a job!
+35cf14	Huh, you're going to refuse? And here I had such a nice reward ready...
+35cf48	Once you've beaten the guardian, come straight back.@PDon't even think about keeping the treasure for yourselves!
+35cf9c	The treasure is @I!@PI'll be looking for it, too, so help me out!@PIt'll go faster with more people, right?
+35d004	All right, let's go and look for @T.
+35d020	We'll have @E there to greet us!@PThe party's in @D!@PI wish Mary were here, too, but...@PAnyway, let's enjoy ourselves, just us!
+35d098	Our enemy is @E in @D!
+35d0ac	Great! That's what I wanted to hear!
+35d0d0	I hear there are dwarven ruins in @D,@Pbut there's a guardian at the entrance...@PSwords and axes don't work on it at all. I had an awful time!@PSay, why don't you two go and beat that guardian for me?
+35d17c	I heard there's some nice treasure, so I've been looking for it...@PBut it's just not turning up...
+35d1d0	I hear @T hasn't come back.@PIt doesn't matter to me, but everyone keeps nagging me to go and help!@PWell, I think they'll come home even if we do nothing...@PBut waiting isn't my style.@PSo I figured I'd go and get them myself!@PAnd of course, you're coming with me, right?
+35d2c8	I hear there are tons of @E around.@PIf we beat them, we get a reward! How about it? Want to come?@POf course, I'll pay you! (Around ten percent, that is...)
+35d340	I'm about to go and beat up @E.@PWon't you be my shie... I mean, come with me?
+35d388	Oh? So you want to do it, after all?
+35d3ac	Honestly! I've been looking for you! Don't go wandering around so much!
+35d3e4	Hey! Where have you been? Oh, well. I've been looking for you!@PSay, I've got a nice deal for you...
+35d440	Oh, you two♪@PPerfect timing! Want to get in on a deal of mine?
+# Claus
+35d480	Hm, that's right. I'll give you this, too. No need to be shy!
+35d4b0	Thank you so much!@PIt's only a small token, but... Well, see you again!
+35d4e8	You were a great help. It's all thanks to you two!
+35d510	This is it! This is what I was searching for!@PNow I can complete my research!
+35d558	I'm sorry about this... Please don't push yourselves too hard...
+35d588	I see. That's too bad...@PIt can't be helped. I'll do the rest on my own.
+35d5c0	Hm? Do you want to refuse?
+35d5dc	I'm sorry...@PI know it will be hard, but do your best.
+35d608	I'm sorry...@PRight now, you two are the only ones I can rely on! Please, see it through somehow...
+35d64c	You two should be fine. I'm counting on you!
+35d674	No, it was too much to ask...@PIf you change your mind, let me know.
+35d6b0	Give this to @T.@PI'm sure it's needed.
+35d6e4	It's something called @I...@PI'm counting on you.
+35d70c	Thank you! So you'll do it!
+35d730	There's something I'd like to give to @T, but...@PMy research is at a critical point right now, and I can't get away!
+35d778	There's something I need for my current research...@PI've been searching, but I just can't seem to find it...
+35d7d4	You'll hear me out? That's a great help!
+35d7f0	Talk about perfect timing!@PI need your help! Won't you listen to me?
+35d840	You've come at just the right time. To tell the truth, I'm in a bit of trouble...@PIf you don't mind, would you listen to me?
+35d89c	Oh, yes! Are you two free? There's something I'd like to ask of you.
+# Mint
+35d8dc	And this as well. Please do your best.
+35d900	It's only a small token, but if you'd like it...@PPlease help me again sometime.
+35d948	Thank you very much.@PI wonder if they liked it...
+35d980	Thank you. You really helped me.
+35d9ac	You found @T, safe and sound.@KThank you so much.
+35d9dc	Oh, thank goodness...@PI'm sorry for asking so much of you...@PPlease, I'm counting on you...
+35da30	I see...@POh, please don't worry about it. I'm the one who asked too much of you...
+35da80	Could it be... that you have something else to do?
+35daac	I'm so sorry to get you mixed up in this...@PUm... Please do your best...
+35daf4	I'm sorry for asking so much of you...@PPlease, I'm counting on you...
+35db34	I'm sure that you two will be fine...@PBut please be careful...
+35db78	I'm sorry for asking so much of you...@PIf you change your mind, please help me then...
+35dbc4	Then please take this @I to @T...
+35dbdc	I'm looking for @I...@PBut I can't find any by myself... Won't you please help me?
+35dc2c	Then let's hurry.
+35dc40	Oh, heavens above... And thanks to you two as well...
+35dc70	Um... Please take this @I to @T...@PI'm sure that it must be needed...
+35dca4	I'm looking for something...@PI tried searching by myself, but I couldn't find it...
+35dcec	They say that no one knows where @T is.@PI'm sure that @T must be all right, but...@PAfter what happened to Cress...@PPlease, won't you help me look?
+35dd90	You'll hear me out? Thank you.
+35ddc0	Oh! @B, @G...@PSomething terrible has happened...@PWhat should I do...?
+35de0c	Oh, this must be fate... The truth is, I have a favor to ask you.@PIf you don't mind, would you listen to me?
+35de7c	Hello, @B, @G.@PTo tell the truth, there's a favor I would like to ask of you...@PWould you please listen to me?
+# The Elder
+35df68	Oh, you delivered it? It's a great help having young folks around...
+35dfd8	So @T was all right!@PGood grief, what a reckless thing to do! But I'm glad everyone's safe...
+35e024	Oh! You did it!@PI only hope this will calm @E down...
+35e064	You've beaten that @E for us!@PNow the town can rest easy!@PMy, my, how strong you've become!
+35e138	I know it will be difficult, but I'm counting on you.
+35e158	I think you'll be able to manage, but... Do be careful...
+35e18c	I'm counting on you... Remember, one good deed a day!
+35e1b4	I suppose it can't be helped...@PWell, never mind...@PIf you have nothing else to do, come and see me again...
+35e1fc	Give this @I to @T, please.@PSorry to trouble you, but I'm counting on you.
+35e22c	Then could you go and get @I for me?
+35e254	Please bring @T back, no matter what it takes.
+35e278	Then go and beat @E in @D.@PThere are a great many of them. Don't let your guard down!
+35e2bc	Then go and beat @E in @D.
+35e2dc	Oh, so you'll do it? Yes, you've grown into such good children.
+35e314	I'd like you to make a delivery for me.@PWell, it may just be an old man's meddling...@PBut I do worry about what lies ahead for young folks...
+35e374	There's something I'd like you to find for me.@PIf I were thirty years younger, I'd go myself...@PBut my back has been killing me lately...
+35e3e8	It seems someone from town went out and never came back.@PI only hope they're all right, but if a monster should...
+35e448	It seems that there's a pack of @E about!@PAt this rate, it's not only travelers... The townspeople are in danger, too...
+35e498	It seems that @E has appeared.@PThe townspeople can't live in peace like this.
+35e4e0	Oh, you came! Good, good.@PAre you ready to take the job?
+35e528	Oh, you two! It's an emergency!@PA-Anyway, listen to what I have to say!
+35e568	Oh, there you are! Good grief, I was looking for you.@PThe truth is, I have a favor to ask you two...
+35e5bc	Oh, it's you two! Fine weather we're having today.@PWell? How have you been?@POh, I almost forgot! I have a little favor to ask.
+# Elaine
+35e63c	Oh, yes, I'll give you this, too! Don't worry about it!@P@G, you and I are friends, aren't we?
+35e67c	Here, this is thanks for all your hard work.
+35e6a0	Yes, it's not bad at all.@PI'm sure you understand, but...@PI'm the one who made this food. Got that?!
+35e700	It looks like you made the delivery. I hope it was well received!
+35e734	Oh, this is it! This is it! I'm so glad you found it!
+35e764	Now Grandpa can rest easy, too.@PLet me thank you as well. Thank you.
+35e7ac	What?! You beat @E?!@PThank you! What a relief!
+35e7e4	You beat it for me?@PI was right to ask you two!@PI'll be counting on you if anything else comes up!
+35e83c	Thank you. I knew you'd say that.
+35e86c	And I thought we were friends! What about you and me, @G?!
+35e89c	Don't tell me you're going to refuse?!
+35e8b8	Come back safe, okay?@PI know I'm the one who asked, but... I believe in you.
+35e8f0	Then please, and be careful out there.
+35e914	Well, I don't think there will be any trouble. Do it right, okay?
+35e944	Huh? You mean you can't do it? You're kidding, right?
+35e970	Then get me @I, right away!
+35e984	Please deliver this @I to @T.
+35e9a0	Go and find @I for me.@PI simply must have it!
+35e9cc	It seems @T hasn't come home.@PMaybe I'm being nosy, but it'll be too late once something has happened...
+35ea24	They say @E is in @D!@PWon't you two do something about it?
+35ea70	I want you to beat @E.@PIt's in @D! Please, before something awful happens...
+35eaac	You'll listen to me! Thank you!
+35eacc	I want to treat my dear prince to some home cooking, but...@PI've never cooked before in my life.@PSo, here's the thing.@PYou two could at least make @I, couldn't you?@PThen that settles it!@PGo and make @I for me!@POh, and get all the ingredients yourself, of course!
+35ebb0	I want you to make a delivery for me, to @T.@PMaybe I'm being nosy, but I thought it might be appreciated...
+35ec04	I'm looking for @I. If I had it, then he and I could...@PSay, you'll help me, right?
+35ec44	It seems someone from town hasn't come back...@PI want to do something about it before Grandpa starts to worry.
+35eca0	The flowers in my garden were trampled!@PIt was @E!@PAnd not just one! I'll never forgive them!
+35ecf4	Did you know? @E has shown up!@PGrandpa seems worried about it... Say, couldn't you do something about it?
+35ed54	I knew you and @G would listen to me!
+35ed80	Oh, I'm so glad you're here! It's terrible!@PThere's something I want you two to do! Listen to me! It's important!
+35edec	Oh! You two! There's something I want you to do.@POf course you'll listen, won't you?
+35ee34	I'm so glad you're here!@PI have a little favor to ask. Do you mind?
+# Lucia
+35ee78	Then I'll give you this, too!
+35ee90	Here! You guys can have this!
+35eeb4	So much @I♪@PYou're amazing! Thank you!
+35eeec	You brought it for me! Thanks, you guys!@PYou didn't fall down? Are you okay?
+35ef3c	It's @I♪@PYou're amazing! Thank you!
+35ef6c	Yay! You're back! It's all because of you two!
+35efa8	You beat it up?! Wow! Wow!
+35efe8	Is @E gone now?@PThen it's not scary anymore, right?@PThank you, you guys!
+35f038	Okay, I'll be good, so you guys do your best!@PPretty please!
+35f084	But I was being so good! You two are big meanies! Hmph!
+35f0c4	Huh? You won't do it...? You won't do what I asked?
+35f0f0	I'll be good, so you have to come back...
+35f120	Do your best! I'll be good and wait for you...
+35f154	Do your best, both of you!@PYou two are strong, so you'll be okay!
+35f1a0	Waaah... You guys are so mean...
+35f1c4	Bring me @N of @I, okay?
+35f1dc	Give this @I to @T, okay?
+35f1f8	It's @I! Go find it for me!
+35f21c	Um, @T isn't here! Maybe they got lost...@PGo find them for me!
+35f25c	They say @E is in @D!@PYou can't lose, okay?
+35f28c	Don't lose to that @E, okay?
+35f2a4	Yay! Thank you♪
+35f2bc	I need lots and lots of @I!@PPlease go find some for me!
+35f2f0	Um, um, I want to give somebody this!@PI don't know where they are, so I want you guys to do it for me!
+35f350	Jean hid my dolly...@PI don't know where it is... I thought maybe you guys would know...
+35f3c4	@T is gone...@PDo you think they're okay?
+35f3f8	There's lots and lots of @E, right?@PAre we gonna be okay? They won't eat us, will they?@PI'm scared! Do something!
+35f470	Um, I'm scared! I heard there's @E in a place called @D!
+35f4a4	Oh, good! Will you listen to me?
+35f4d0	It's terrible!@PWill you do me a favor, you guys?
+35f50c	Hey, you guys, will you do me a favor?
+35f538	Um, I want to ask you something!
+# Nick
+35fcdc	Have this, too! It's on the house!@PIn exchange, be sure an' shop with us!
+35fd24	This is to say thanks!@PIt ain't much, but take it!
+35fd5c	Ya delivered it for me? Thank ya, thank ya! Sorry for all the trouble!
+35fd9c	Ya found it?@PYep, that's @I, all right!@PThank ya so much!
+35fddc	Ya found 'em?!@PThey weren't in somethin's stomach, were they?@PI'm kiddin'! Don't look at me like that!
+35fe2c	Thank goodness!@PNow I can go an' play without a care in... I-I mean, get to work!
+35fe70	Ain't ya somethin'! Beatin' that @E!@PThere's nothin' like havin' good friends!
+35feb8	Jeez, don't scare me like that!@PC'mon, time is money! Get out there an' do your best!
+35fefc	Noooo! An' I was countin' on ya!@PFine, I'll ask somebody else...
+35ff38	What's wrong? Oh, don't tell me ya wanna quit...
+35ff68	I'm beggin' ya! I believe in ya!
+35ff88	You'll be fine, @B, my friend! But don't let your guard down...@PI don't want my friends gettin' hurt!
+35ffd8	Thank ya kindly! Well, do your best, an' don't get hurt!
+360010	You're so mean!@PI ain't askin' ya to do it for free, so think it over again!
+360044	Take this @I here, an' give it to @T!@PC'mon, don't look so sour! Think of it as helpin' somebody out!
+3600a4	Well then, I'm countin' on ya! It's @I!@PWithout it, I can't go home!
+3600e0	There's a whole mess of @E in @D!@PGo an' beat 'em up for me!
+360114	That @E in @D is in my way!@PI don't care how ya do it, just knock the stuffin' out of it!
+360154	Huh, ya'll lend me a hand? Boy, that's a big help!
+360184	I gotta deliver some goods in a hurry, but I can't find the customer!@PI hear they went to @D, but...@PI've got other work to do today, too!
+360208	I'm lookin' for @I!@PIf I can't find it, who knows what my dad'll say...
+360254	One of our regulars hasn't come back!@PWhere could they have gone?@PThey ain't in some monster's belly by now, are they...?
+3602c8	There's @E over here, an' @E over there! It's killin' our business!
+360300	There's @E about, an' I'm in a real fix!@PI can't even go huntin' for bargains! Somethin's gotta be done!
+36035c	Now that's a friend! Ya'll listen to me after all, right?
+36038c	It's awful! It's awful!@PI need your help, @B, my friend!@PAnyway, just listen!
+3603e0	Oh, there ya are! Listen to this, it's awful!
+36041c	Hey there! Thanks for your business!@PI've got a favor to ask. Will ya hear me out?
+# Rose
+360460	And please take this, too.
+36047c	Here, this is to say thanks.
+360490	Welcome back! I'm sorry for all the trouble...
+3604c0	Yes, this is it! Oh, I'm so happy!@PThank you so much!
+3604f8	Oh, thank goodness you're safe! Honestly, making me worry like that!@POh dear, I'm tearing up... I must have something in my eye...
+360564	Now my customers can rest easy, too.@PThank you... We all owe you two.
+3605b0	My goodness, you really beat it! What a relief!
+3605e4	Oh, don't scare me like that! Heehee, I'll be looking forward to it!
+360620	Oh dear, and here I thought I could relax... I suppose it can't be helped.@PYou have things of your own to do, after all.
+36066c	Huh? You mean it was too much to ask?
+360688	I think it's going to be dangerous...@PSo promise me that you'll come back, no matter what...@PYou don't have to push yourselves...
+3606e4	Don't let your guard down! Be careful!
+360704	With you two, I have nothing to worry about. Well then, I'm counting on you!
+360730	That's all right. I'm the one asking too much...@PI'll be waiting, so come back if you change your mind.
+360788	I want to give this @I to @T.@PAnd pass on a message, too: good luck!
+3607c4	Well then, it's @I. Don't mix it up!
+3607e0	Then go and find @T.@PPlease hurry. I have a bad feeling about this.
+36081c	@E is in @D. There are a lot of them, so be careful!
+36084c	I want you to teach @E in @D a lesson.
+36086c	You'll do it? I'm so happy!
+360890	I'd like you to make a delivery for me. I can't just leave the pub...@PSo, please?
+3608d8	I want some flowers to decorate the pub.@PLet's see... I think @I would be nice.@PThey should be blooming in @D, so could you go and pick some for me?
+360944	@T hasn't shown up lately.@PI'm worried...@PSay, could you go and look?
+360998	I heard this from a customer, but...@PThey say that a pack of @E is on a rampage...
+3609d4	I heard this from a customer...@PThey said they saw @E in @D!@PAnd the customer I had the other day was even attacked by that @E...
+360a3c	Oh, good, I was waiting for you. Will you listen to me now?
+360a70	I was waiting for you! I have a favor to ask you!@PWill you listen?
+360aac	Say, do you have a moment? I have a favor to ask you.@PWill you listen?
+360af4	Welcome! You've got perfect timing!@PThere's something I'd like you to help me with.
+# Swindell
+360b38	Oh, an' this! It's on the house!
+360b50	Well, this is to say thanks! I threw in a little extra, so help me out again, 'kay?
+360b98	That's @N of @I, all present an' accounted for!@PYa really helped me out!@PThank ya, thank ya!
+360be4	Ya delivered it for me? Boy, thank ya kindly!
+360c10	This is it! Ya really helped me out!@PI can see a halo shinin' behind ya!
+360c5c	Boy, was I worried! I'm so glad you're back safe!
+360c94	Boy! Thank ya so much!@PI thought I was gonna have to close down the shop for a while there, so I'm twice as happy! Thank ya kindly!
+360d04	Ya really did it for me?@PI'm so grateful, I could cry! Now this shop is safe!
+360d54	Right? I've got a proper reward ready for ya, too.@PSo ya gotta do your best!
+360d94	That could never happen! I believed in ya!
+360dc4	Don't tell me ya took the job an' now you're backin' out?
+360df0	It might be tough, but please do it for me!@PLook, I'm beggin' ya!
+360e28	Thank ya! I'm countin' on ya!
+360e4c	It'll be a breeze for you two! I'm countin' on ya!
+360e78	Don't be so mean! C'mon, won't ya think it over?
+360eac	Get me @N of @I, 'kay?
+360ec0	Deliver this @I to @T, will ya?@PI went to all the trouble of stockin' it, an' nobody's come to pick it up!
+360f0c	It's @I! I gotta have it, no matter what!@PThink of it as savin' this shop! Please!
+360f54	Well, the one I want ya to find is @T! It'll be too late once somethin's happened!
+360f90	There's a whole mess of @E in @D...@PIt's a real nuisance! Go an' give 'em a good poundin'!
+360fe8	There's @E in @D!@PGive me a break already! Do somethin' about it for me!
+361034	Ya'll do it? Boy, the Great Tree must be watchin' over me!
+361064	I gotta have @N of @I, no matter what!@PCould ya go an' find some for me?@PThink of it as savin' me! Please!
+3610cc	I've been so busy lately!@PI don't even have time to go make a delivery... An' Nick ain't around when I need him...@PCould ya deliver this @I to @T?
+361140	I'm lookin' for @I, but...@PIt just ain't turnin' up...
+36117c	Where in the world could they have gone?@PHave ya seen @T around?
+3611b4	There's a whole mess of @E out there!@PI can't even go an' stock up in peace!
+3611f4	With @E around, I can't do any business!@PIt's just awful, I tell ya!
+361238	What a relief! I'm countin' on ya!
+36125c	Jeez, I was lookin' for ya! It's awful, just awful!@PAnyway, listen to what I've got to say!
+3612b4	Hey, hey, you two! Listen, I've got a favor to ask!
+3612f4	Hey there! How's business?@PI've got a favor to ask ya two!
+# Chef Beck
+361334	And this, too! Oh, it's just some leftovers from the shop!
+361360	Here, take this! It's to say thanks! It's not much, though...
+36138c	I was waiting for you!@PThat's @N of @I, all right!
+3613b8	You delivered it for me! Were they happy?
+3613e0	This is it! There's no mistake! This will make a delicious dish!
+361418	You're safe! Thank goodness!@PI'll make you a nice cup of hot tea!
+36145c	Thank goodness! Now I can relax.
+361478	Thank you!@PIt's all because of you two.
+3614a4	Don't scare me like that! Well then, I'm counting on you.
+3614d0	I see... *Sigh* What am I going to do? This is bad...
+3614f8	Huh... You can't? Don't tell me you want to back out...
+361520	I know it'll be tough, but please!@PYou two are my only hope!
+36155c	You two can do it! Well then, I'll be waiting.
+361588	Well then, good luck.
+36159c	Well, come back if you feel like it. I'll be waiting.
+3615cc	Then please go and get @N of @I.@PAs quickly as you can!
+361608	Deliver this @I to @T.@PPlease hurry!
+361630	What I need is @I.@PIt gives the flavor some body! Please, I've just got to have it!
+361688	Then go and find @T.@PPlease hurry!
+3616b4	You'll find @E in @D.@PThere are a lot of them, so be careful!
+3616f0	Then go and beat @E.@PBe careful!
+361720	Are you sure? What a help!
+361738	I don't have enough @I.@PI can't open my shop like this!@PPlease, could you get @N of @I for me?
+361794	I want you to deliver some food to a customer in @D.@PThey must be getting hungry right about now.
+3617f4	I'm looking for a certain ingredient!@PIt makes all the difference in the world!
+361838	There's a customer who hasn't shown up lately...@PI'm worried that something might have happened...
+361888	With that much @E around,@PI can't even go out to look for ingredients!
+3618c8	There's @E in @D,@Pso I can't go and look for ingredients!@PCan't something be done?
+36190c	You'll listen to me? Ahh, that's a big help!
+361930	Oh! There you are!@PI've been waiting for you! Boy, am I in trouble!
+36196c	You came at just the right time! Give me a hand!
+361998	Hello! Are you free right now? There's something I'd like to ask you.
+# Polpol
+3619d0	Might as well! Take this, too, ya little robbers!
+3619f0	Here ya go! Take it!@PCall it a reward!
+361a20	Well, ya do a better job than any old errand runner!
+361a50	Heheh, ya found it! With this, all my problems are solved!
+361a88	Oh, yer safe! Sheesh, ya had me worried!
+361ab0	That oughta keep @E quiet for a while!@PWell, I'm just glad you two are safe!
+361b00	Well, well, ya actually did it! I gotta hand it to ya!
+361b34	Yeah, I figured! That's the right answer!
+361b64	Hah, what a pathetic pair! Get outta here!
+361b98	What?@PDon't tell me yer gonna refuse?
+361bbc	It might be a little tough, but it'll do ya more good than some boring lessons.@PDo it right!
+361c0c	If ya mess this up, ya'll be sorry! I ain't gonna worry about ya, either!
+361c48	It shouldn't be hard for you two. Anyway, I'm counting on ya!
+361c80	What? Yer saying ya won't do me a favor?
+361ca8	Give this @I to @T.@PIt's a real fine piece of work! Baths and jobs are best done quick!
+361d00	What I want ya to get is @I.@PDon't mix it up!
+361d38	@T is nowhere to be found. Sheesh, what a handful!
+361d70	There's a whole party of @E in @D!
+361d94	It's @E! They say it's in @D...@PI don't like it one bit!
+361dc0	I like it! Ya made up yer mind just like that! But don't get cocky!
+361e00	I finished an order for @I,@Pbut the customer won't come and pick it up!@PAnd here I am, busy as can be!
+361e5c	I'm looking for @I.@PWith that, I could make something real good.
+361ea0	There's somebody I'm looking for. They're nowhere to be seen.
+361ec8	There's a pack of @E out there!@PMore ain't always better, ya know? They get on my nerves!
+361f1c	They say that @E has set up camp in @D and is causing trouble.@PI just don't like that sort of thing!@PWhy don't ya go and teach it a lesson?
+361fa0	Oh? What's this? So ya feel like doing it, after all?
+361fd0	Hey! Where have ya been wandering around?! At a time like this!@PClean out yer ears and listen up!
+362028	Hey! Lend me yer ears! I've got a favor to ask ya!
+362064	Yo! Perfect timing, you two! I've got a little favor to ask ya.

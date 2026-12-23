@@ -1,0 +1,113 @@
+# kind	key	jp	en
+# title: resource index in the title archive
+title	12	こうかん	TRADE
+title	13	つづきから	CONTINUE
+title	14	はじめから	NEW GAME
+title	15	ちゅうだんから	RESUME
+# place: row of the map label table 0x2C23B8
+place	3	レグニア教会	Regnia Church
+place	4	フンダクル商店	Swindell's Shop
+place	5	ステビア服飾店	Stevia's Clothes
+place	6	ポルポル工房	Polpol's Workshop
+place	7	パブ・ローズ	Pub Rose
+place	8	カフェ・ベック	Cafe Beck
+place	9	長老の館	Elder's House
+place	10	アナスイ通り	Anasui Street
+place	11	レグニア通り	Regnia Street
+place	12	路地裏	Back Alley
+place	13	中央広場	Central Square
+place	14	門	Gate
+place	15	漆黒の坑道	Pitch-Black Mines
+place	16	万年氷洞	Eternal Ice Cave
+place	17	試練の塔	Tower of Trials
+place	18	水の古城	Ancient Water Castle
+place	19	浮遊死都	Floating Dead City
+place	20	狩人の森	Hunter's Woods
+place	21	幻の城	Phantom Castle
+place	22	大樹の神殿	Great Tree Shrine
+place	23	竜の迷宮	Dragon Maze
+place	24	レグニアの町	Regnia Town
+# hint: resource index in the map (m) or menu (u) archive; + joins pieces, a/b is the left/right half of one
+hint	m6+7	LRでうわさ	LR: Rumors
+hint	u32	とくぎ	Arte
+hint	u33	のセッティング	Setup
+hint	u35	をつかう	Use
+hint	u36a	LRで	LR:
+hint	u37+36b	キャラ	Character
+hint	u38	きりかえ	Switch
+hint	u39	じょうほう	Info
+hint	u40	へ	
+hint	u41	左右で	<>:
+hint	u42	ページ	Page
+hint	u43	おくり	Next
+hint	u45	ふりわけ	Assign
+hint	u59	ねだん	Price
+hint	u60	しょじすう	Owned
+hint	u70	はんてん	Flip
+hint	u71+72	つうしんちゅう	Linking...
+hint	u73+74+75+76	SELECTでオートON/OFF	SELECT: Auto ON/OFF
+# answer: Yes/No prompt sprites in the menu archive
+answer	82	はい	Yes
+answer	84	いいえ	No
+# medal: element medallions in the menu archive -> picture in icons.txt
+medal	51	火	fire
+medal	52	水	water
+medal	53	地	earth
+medal	54	風	wind
+medal	55	氷	ice
+medal	56	雷	lightning
+medal	57	光	light
+medal	58	闇	dark
+medal	67	元	elemental
+# screen: tilemap index:x,y,width,height of the area cleared and centred (l = left-aligned) in screen pixels
+screen	5:2,2,60,12	じゅつ・わざ	Artes
+screen	5:2,18,60,12	アイテム	Items
+screen	5:2,34,60,12	ふく	Clothing
+screen	5:2,50,60,12	ステータス	Status
+screen	5:2,66,60,12	たいれつ	Order
+screen	5:2,82,60,12	さくせん	Strategy
+screen	5:2,98,60,12	りょうり	Cooking
+screen	5:2,114,60,12	クエスト	Quest
+screen	5:2,130,60,12	カスタム	Config
+screen	5:2,146,60,12	セーブ	Save
+screen	9:2,2,60,12	あたらしい	New
+screen	9:2,18,60,12	ぜんぶ	All
+screen	9:2,34,60,12	どうぐ	Items
+screen	9:2,50,60,12	たべもの	Food
+screen	9:2,66,60,12	ルーツほか	Roots etc.
+screen	9:2,82,60,12	つける	Equip
+screen	9:2,98,60,12	はずす	Remove
+screen	11:2,2,60,12	きがえ	Change
+screen	11:2,18,60,12	かくにん	View
+screen	13:2,8,44,16	たいき	Bench
+screen	13:50,8,188,16	せんとうさんか	In Battle
+screen	15:8,8,220,16l	モンスターずかん	Monster Book
+screen	15:8,24,220,16l	なりきりずかん	Clothing Book
+screen	15:8,40,220,16l	キャラクターめいかん	Character Book
+screen	15:8,56,220,16l	せんとうモード	Battle Mode
+screen	15:8,72,220,16l	メッセージスピード	Message Speed
+screen	15:8,88,220,16l	ボタンせってい	Button Config
+screen	16:2,26,60,12	かう	Buy
+screen	16:2,42,60,12	うる	Sell
+screen	16:2,58,60,12	やめる	Quit
+screen	17:2,2,60,20	かう	Buy
+screen	17:2,26,60,12	どうぐ	Items
+screen	17:2,42,60,12	たべもの	Food
+screen	17:2,58,60,12	アクセサリー	Accessory
+screen	17:2,74,60,12	ルーツほか	Roots etc.
+screen	18:2,2,60,20	うる	Sell
+screen	18:2,26,60,12	どうぐ	Items
+screen	18:2,42,60,12	たべもの	Food
+screen	18:2,58,60,12	アクセサリー	Accessory
+screen	18:2,74,60,12	ルーツほか	Roots etc.
+screen	19:2,26,60,12	かう	Buy
+screen	19:2,42,60,12	うる	Sell
+screen	19:2,58,60,12	ふくへんか	Tailor
+screen	19:2,74,60,12	きがえ	Change
+screen	21:2,66,236,20	つうしんする	Connect
+screen	21:2,90,236,20	やめる	Quit
+# battle: command menu row; letters that fall in the same tile are shared
+battle	0	とくぎ	Artes
+battle	1	さくせん	Strategy
+battle	2	どうぐ	Items
+battle	3	たいれつ	Order

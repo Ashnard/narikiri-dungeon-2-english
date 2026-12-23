@@ -1,0 +1,324 @@
+id	en
+# Class names in the clothing book.
+2c4d14	Driller
+2c4d20	Valkyrie
+2c4d30	Celsius
+2c4d3c	Dhaos
+2c4d44	Dymlos
+2c4d50	Lilith
+2c4d58	Mirald
+2c4d64	Ami
+2c4d6c	Ras
+2c4d74	Chat
+2c4d80	Fog
+2c4d8c	Meredy
+2c4d98	Keele
+2c4da0	Farah
+2c4da8	Reid
+2c4db0	Johnny
+2c4dbc	Kongman
+2c4dc8	Mary
+2c4dd0	Chelsea
+2c4ddc	Woodrow
+2c4de8	Philia
+2c4df4	Leon
+2c4dfc	Rutee
+2c4e08	Stahn
+2c4e10	Suzu
+2c4e18	Arche
+2c4e24	Claus
+2c4e30	Mint
+2c4e38	Chester
+2c4e44	Cress
+2c4e4c	Model
+2c4e54	Juggler
+2c4e60	Conjurer
+2c4e68	Illusionist
+2c4e7c	Trickster
+2c4e8c	Magician
+2c4e94	Katz
+2c4ea0	Physicist
+2c4eac	Astronomer
+2c4eb8	Theologian
+2c4ec0	Inventor
+2c4ec8	Geologist
+2c4ed4	Oceanographer
+2c4ee0	Meteorologist
+2c4eec	Volcanologist
+2c4ef8	Scholar
+2c4f00	Musician
+2c4f08	Nurse
+2c4f10	Doctor
+2c4f1c	Jester
+2c4f24	Gourmet Samurai
+2c4f30	Wonder Chef
+2c4f40	Dancing Princess
+2c4f48	Shadow Dancer
+2c4f5c	Idol
+2c4f68	Shrine Maiden
+2c4f70	Tap Dancer
+2c4f80	Water Juggler
+2c4f88	Street Performer
+2c4f90	Fire Dancer
+2c4fa4	Dancer
+2c4fac	Gambler
+2c4fbc	Merchant
+2c4fc4	Treasure Hunter
+2c4fd8	Assassin
+2c4fe4	Phantom Thief
+2c4fec	Brigand
+2c4ff4	Pirate
+2c4ffc	Spy
+2c5004	Thief
+2c500c	Witch Lord
+2c501c	Wizard Lord
+2c5030	Necromancer
+2c5040	Enchantress
+2c5054	Enchanter
+2c5064	Thunder Mage
+2c5074	Earth Mage
+2c5084	Aqua Mage
+2c5094	Wind Mage
+2c50a4	Flare Mage
+2c50b4	Witch
+2c50c0	Wizard
+2c50cc	Ninja Master
+2c50d8	Secret Agent
+2c50e0	Demon Sealer
+2c50e8	Kunoichi
+2c50f4	Jiraiya
+2c5100	Tsuchigumo
+2c5108	Tsunade
+2c5110	Kirigakure
+2c5118	Kamaitachi
+2c5124	Arashi
+2c512c	Flame Ninja
+2c5138	Ninja
+2c5140	Bishop
+2c514c	Fallen Monk
+2c5154	Prophet
+2c515c	Mystic
+2c516c	Druid
+2c5178	Priestess
+2c5188	Priest
+2c5194	Pilgrim
+2c519c	Shaman
+2c51a8	Cleric
+2c51b4	Heavy Archer
+2c51bc	Sniper
+2c51c8	Artemis
+2c51d4	Little Li Guang
+2c51dc	Thunder Archer
+2c51e4	Huntress
+2c51f0	Hunter
+2c51fc	Ice Archer
+2c5208	Shooter
+2c5214	Archer
+2c5220	Iron Fist
+2c5228	Overlord
+2c5230	Monk
+2c5238	Thunder Fighter
+2c5240	Stone Fighter
+2c524c	Ice Fighter
+2c5258	Gale Fighter
+2c5264	Blazing Fighter
+2c5270	Fighter
+2c5278	Sword Master
+2c5280	Magic Swordsman
+2c5288	Holy Swordsman
+2c5290	Thunder Swordsman
+2c5298	Amazon
+2c52a4	Berserker
+2c52b0	Sleet Swordsman
+2c52bc	Gale Swordsman
+2c52c8	Flame Swordsman
+2c52d0	Swordsman
+2c52d8	Narikiri Master
+2c52f0	%0t%lChoose a character.
+2c531c	You haven't met this character yet.%k
+# Monster book page.
+2c6008	%0t%lAlready discovered.
+2c601c	%0t%lNot yet discovered.
+2c6038	Gald %5d
+2c60a4	Dropped Items
+2c60bc	\nMagic Resistance
+2c60dc	Attack    ?????\n
+2c60f0	Defense   ?????\n
+2c6104	Wisdom    ?????\n
+2c6118	Agility   ?????\n
+2c612c	Attribute\n
+2c6138	Strong\n\n\n\n
+2c6144	Weak
+2c76f0	Enter a Name
+# Test menu of the developers.
+2c7af0	Character Select
+2c7af8	Player Character
+2c7b00	Magic
+2c7b04	Assign Artes
+2c7b0c	Control Type
+2c7b14	Character Stop
+2c7b20	Damage
+2c7b28	Strategy
+2c7b30	Recovery
+2c7b38	Walk Speed
+2c7b44	Run Speed
+2c7b50	Map
+2c7b58	Quit
+2c7c08	Bishop
+2c7c10	Mystic
+2c7c18	Druid
+2c7c20	Priestess
+2c7c28	Priest
+2c7c30	Gourmet Samurai
+2c7c38	Juggler
+2c7c40	Conjurer
+2c7c48	Illusionist
+2c7c54	Trickster
+2c7c5c	Physicist
+2c7c68	Astronomer
+2c7c74	Theologian
+2c7c7c	Inventor
+2c7c84	Geologist
+2c7c90	Oceanographer
+2c7c9c	Meteorologist
+2c7ca8	Volcanologist
+2c7cb4	Street Dancer
+2c7cc0	Shadow Dancer
+2c7ccc	Idol
+2c7cd4	Para Para Queen
+2c7ce0	Tap Dancer
+2c7cec	Water Juggler
+2c7cf8	Street Performer
+2c7d04	Fire Dancer
+2c7d10	Treasure Hunter
+2c7d1c	Assassin
+2c7d24	Phantom Thief
+2c7d2c	Brigand
+2c7d34	Pirate
+2c7d3c	Spy
+2c7d44	Sage
+2c7d4c	Necromancer
+2c7d54	Enchantress
+2c7d60	Enchanter
+2c7d68	Thunder Mage
+2c7d74	Earth Mage
+2c7d7c	Aqua Mage
+2c7d84	Wind Mage
+2c7d90	Flare Mage
+2c7d98	Future Ninja
+2c7da4	Secret Agent
+2c7dac	Demon Sealer
+2c7db4	Plasma Ninja
+2c7dc0	Tsunade
+2c7dc8	Jiraiya
+2c7dd0	Kirigakure
+2c7dd8	Gale Ninja
+2c7de4	Flame Ninja
+2c7df0	Fallen Monk
+2c7df8	Prophet
+2c7e00	Pilgrim
+2c7e0c	Shaman
+2c7e14	Heavy Archer
+2c7e1c	Sniper
+2c7e24	Artemis
+2c7e2c	Little Li Guang
+2c7e34	Thunder Archer
+2c7e40	Hunter
+2c7e48	Ranger
+2c7e50	Shooter
+2c7e58	Karate Master
+2c7e60	Overlord
+2c7e64	Monk
+2c7e68	Thunder Fighter
+2c7e70	Quake Fighter
+2c7e78	Ice Fighter
+2c7e80	Gale Fighter
+2c7e8c	Blazing Fighter
+2c7e94	Musketeer
+2c7e9c	Mercenary
+2c7ea4	Holy Swordsman
+2c7eac	Thunder Swordsman
+2c7eb4	Amazon
+2c7ebc	Berserker
+2c7ec4	Sailor
+2c7ecc	Gale Swordsman
+2c7ed8	Flame Swordsman
+2c7ee0	Thief
+2c7ee8	Driller
+2c7ef0	Valkyrie
+2c7ef8	Model
+2c7f00	Magician
+2c7f08	Katz
+2c7f10	Scholar
+2c7f18	Musician
+2c7f20	Doctor
+2c7f24	Jester
+2c7f2c	Wonder Chef
+2c7f38	Dancer
+2c7f40	Gambler
+2c7f4c	Merchant
+2c7f54	Witch
+2c7f5c	Wizard
+2c7f64	Ninja
+2c7f6c	Cleric
+2c7f74	Archer
+2c7f7c	Fighter
+2c7f84	Swordsman
+2c7f88	Narikiri Master
+2c7f90	Dymlos
+2c7f98	Ami
+2c7f9c	Mirald
+2c7fa4	Celsius
+2c7fac	Lilith
+2c7fb0	Dhaos
+2c7fb8	Ras
+2c7fbc	Chat
+2c7fc4	Fog
+2c7fcc	Meredy
+2c7fd4	Keele
+2c7fd8	Farah
+2c7fdc	Reid
+2c7fe4	Johnny
+2c7fec	Kongman
+2c7ff4	Mary
+2c7ff8	Chelsea
+2c8000	Woodrow
+2c8008	Philia
+2c8010	Leon
+2c8014	Rutee
+2c801c	Stahn
+2c8020	Suzu
+2c8024	Arche
+2c802c	Claus
+2c8034	Mint
+2c8038	Chester
+2c8040	Cress
+# Battle.
+2c89b0	Down + B Button
+2c89bc	Right + B Button
+2c89c8	Up + B Button
+2c89d4	     B Button
+2c89fc	Up to You
+2c8a04	Save TP
+2c8a10	Protect Others
+2c8a18	Don't Worry About TP
+2c8a20	Don't Use TP
+2c8b48	You were defeated.
+# Artes of enemies and some party members.
+300d40	Scatter Rain
+300eb4	Longhorn Train
+301240	Fire Breath
+3013bc	Body Press
+3015d4	Secret Kick Combo
+301648	Force Laser
+3017fc	Fire Breath
+30180c	Fire Shot
+301958	Bone Blade
+301c04	Pretty Kiss
+30253c	Shadow Needle
+302550	Dragon Tail
+302560	Shadow Whisper
+302574	Dark Force
+302b4c	Ray
+# The kana map of the name-entry editor. The editor shows the Latin page only; this is a copy of its map.
+2c7704	ABCDEFGHIJKLMNOPQRSTUVWXYZ    abcdefghijklmnopqrstuvwxyz    1234567890     !?#&:+-*/=    \s

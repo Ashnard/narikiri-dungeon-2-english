@@ -1,0 +1,222 @@
+id	en
+# Title, church and shops.
+2c1c0c	%0tStart with your books\nand Gald carried over?
+2c1c3c	%0t%lStarting with your data carried over.%k
+2c1c64	%0t%lStarting without your old data.%k
+2c1c90	The save data is damaged and cannot be loaded.%k
+2c1cc0	Leave Town
+2c1cf4	I'm kind of tired...\nLet's go back to the church...
+2c1d20	That didn't go so well...\nLet's go back to the church...
+2c1d48	I'm glad that turned out all right...\nLet's go back to the church!
+2c1d74	Heheh, now that I can relax, I'm hungry.\nLet's head back to the church!
+2c1dac	Welcome back. You're in a good mood today!\nDid something nice happen?%k
+2c1de4	Welcome back. Oh, what's the matter?\nCome now, cheer up!%k
+2c1e1c	Off you go, then.\nDo be careful out there...%k
+2c1e50	This way, please, both of you...%k
+2c1e6c	Let's hurry over to @C.
+2c1e8c	Come on, let's get to @C.
+2c1ea8	Nobody's here.
+2c1ec0	There's nobody here.
+2c1ed8	Huh? I think we already have @I.@PMaybe we should just take it to @C.
+2c1f24	Whoa! Come to think of it, we've already got @I.@PSo that's it for this request from @C, right?
+2c1f64	Huh? If I remember right,@Pwe already repaired the pump.@PThen the request is done!
+2c1fa8	Whoa! Come to think of it,@Pwe repaired the pump just now.@PSo that means the request is already done.
+2c2000	Huh? If I remember right,@Pwe already defeated the guardian.@PThen the request is done!
+2c2040	Whoa! Come to think of it,@Pwe beat the guardian just now.@PSo that means the request is already done.
+2c2098	Huh? If I remember right,@P@E is already in the Monster Book.@PThen the request is done!
+2c20e8	Whoa! Come to think of it,@P@E is already in the Monster Book.@PSo that means the request is already done.
+2c2150	Welcome!%k
+2c2164	Oops, nearly forgot my day job!\nCare to do some shoppin'?
+2c21a4	Welcome~!%k
+2c21e8	Hmm, so you want to go to that floating island.@POkay!@KWe're a little over capacity, but hop on the back.
+2c224c	Maybe we could fly there on this magic broom.@PCome on, get on the back!
+2c2294	There's no way to get to a place like that unless you can fly!
+2c22c4	We might not be able to come back...@PLet's finish the request from @C first...
+2c230c	Once we go, we might not get back, y'know...@PLet's finish the request from @C first...
+# Names over the opening draft.
+2c2808	Sister Mil
+2c294c	Cress
+2c2a24	Rose
+2c2be4	Polpol
+2c2d10	Lyell
+2c2e14	Keele
+2c2f94	Swindell
+2c30a8	Mamma
+2c30fc	Mint
+2c327c	Farah
+2c32a0	Reid
+2c339c	Leonis
+2c34ac	Meredy
+2c34dc	Quickie
+2c36ac	Chelsea
+2c37ac	Fog
+# Clothing, cooking and settings.
+2c38e4	Choose clothes\nfor %s.
+2c38fc	Choose the clothes to look at.
+2c3918	Already wearing this.%k
+2c3928	%lIs this all right?
+2c393c	%lStop here.\nIs this all right?
+2c395c	%lYou can't change clothes here.%k
+2c397c	%lYou are already wearing this.%k
+2c3994	%lChange into this?
+2c39a8	%lUse %s\nto change clothes?
+2c39f0	%lIngredients Needed\n
+2c3a18	%lYou don't know how to make this.%k
+2c3a34	%lYou don't have enough ingredients.%k
+2c3a4c	%lYou can't carry any more.%k
+2c3a84	Auto
+2c3a88	Semi-Auto\s
+2c3a90	Manual\s
+2c3a98	Slow\s
+2c3aa0	Normal\s
+2c3aa8	Fast\s
+2c3ab0	%0t%lSet the buttons used in battle.
+2c3af4	%0t%lRead about the Tales characters you have met.
+2c3b1c	%0t%lA book of all the clothes you have made.
+2c3b40	%0t%lA book of the monsters you have met and studied.
+2c3b68	%0t%lFight automatically.
+2c3b84	%0t%lYour distance from the enemy is adjusted for you in battle.
+2c3bb0	%0t%lControl everything in battle yourself.\nFor advanced players.
+2c3be4	Target\nGuard\nAttack\nArtes\nReset\nConfirm
+2c3c0c	%0t%lConfirm the button settings.
+2c3c2c	%0t%lReset the button settings.
+2c3c4c	%0t%lChoose the arte button.
+2c3c6c	%0t%lChoose the attack button.
+2c3c8c	%0t%lChoose the guard button.
+2c3cb0	%0t%lChoose the button for selecting a target.
+2c3d10	Gald %7d
+2c3d44	%lYou feel as if evil energy surrounds your whole body.%k%l
+2c3d70	%lYou feel as if sacred energy surrounds your whole body.%k%l
+2c3db8	%0tRemove this equipment.
+2c3e00	(%d)
+2c3e10	%0t%lNot enough TP.
+2c3e54	Strategy
+2c3e5c	Don't Use Artes
+2c3e68	Hold Back
+2c3e74	Focus on Defense
+2c3e80	Go All Out
+2c3e90	Fight Freely
+# Reminders of the current request.
+2c3ea0	Shall we go and apologize to @C?
+2c3eb4	But we did lose @I, didn't we...
+2c3edc	Shall we head straight back to town?\n
+2c3efc	All that's left is to report to @C.
+2c3f1c	But we've already done what we came to do.
+2c3f48	Okay, let's do our best!
+2c3f64	Right, we just had to go to @D.
+2c3f84	There was talk of something that needed looking into, right?
+2c3fb0	Collecting lots of @I is hard work.
+2c3fd0	In that case, we've gotta gather the materials first.@PThe shops sell the basics, but we'll have to look for the rest outside town.
+2c4074	The guardian, huh?@PIt'll be tough unless we go for its weak point.
+2c40a0	We might not be able to repair it without the right clothes.
+2c40d0	They say @T is in @D.
+2c40e8	So @I is in @D, by the sound of it.
+2c410c	It looks like @T is in @D.
+2c412c	@E was in @D, right?
+2c4144	Oh yeah, that's right.
+2c4190	We're going to explore @D with Rutee!
+2c41b4	Special 8
+2c41bc	Special 7
+2c41c4	Special 6
+2c41cc	We're collecting @I! We need @N of them.
+2c41e4	We're making @I!
+2c41f8	We're finding out the weak point of @E!
+2c4214	We're defeating the guardian at the entrance to the ruins!
+2c4238	We're repairing the pump in @D!
+2c425c	We're delivering @I to @T!
+2c4274	We're looking for @I!
+2c428c	We're looking for @T!
+2c42a0	We're going to beat @E!
+2c42b8	Honestly! Pull yourself together!
+2c42d0	I think @C asked us for something, right?
+2c42f8	There's nothing right now.
+2c4308	Did somebody ask us for something just now?
+# Saving.
+2c4374	%0tSave your game.\nIs this all right?
+2c4398	%0tYou cannot save here.
+2c43b4	\n     No Save Data
+2c43d0	%0t%lSaving. Do not turn off the power.
+2c43fc	%0t%lYour game has been saved.%k
+2c4418	%0t%lSaving failed.%k
+2c443c	Dragon Maze
+2c4448	Great Tree Shrine
+2c4458	Phantom Castle
+2c4464	Hunter's Woods
+2c4470	Floating Dead City
+2c4478	Ancient Water Castle
+2c4484	Tower of Trials
+2c4490	Eternal Ice Cave
+2c44a0	Pitch-Black Mines
+2c44b0	Saved At\s
+2c44c4	Regnia Town
+2c44d0	World Map
+# Artes, abilities and equipment.
+2c450c	%0t%lNot enough TP.
+2c4528	%lYou feel as if sacred energy surrounds your whole body.%k
+2c4550	%lYou hide your presence so that monsters won't notice you.%k
+2c4578	%lYou go outside.%k
+2c45cc	Remove Arte
+2c4680	 Cold Resistance
+2c468c	 Heat Resistance
+2c4694	 Survives Death Blows
+2c46a0	 Regeneration
+2c46a8	 Always Healthy
+2c46b8	 Magic Resistance
+2c46c4	 Saves TP
+2c46d0	 Fast Casting
+2c46d8	 Heavy Blows
+2c46e4	 Fast Growth
+2c46f0	 Swift Feet
+2c46fc	 Hard to Knock Down
+2c4708	 Agility Up
+2c4714	 Magic Up
+2c4720	 Toughness Up
+2c4730	 Strength Up
+2c473c	 Never Freezes
+2c4748	 Never Paralyzed
+2c4754	 Never Weakened
+2c4764	 Never Poisoned
+2c4770	%l\nBonus Abilities
+2c4784	\n\nEquipment\n\s
+2c481c	Your parameters have changed.
+# Swindell's Shop.
+2c4840	%0t%lLeave the shop.
+2c4854	%0t%lSell items.
+2c486c	%0t%lBuy items.
+2c4884	%lCome again, friends!%k
+2c4898	Choose Item
+2c48a8	Choose Amount\n
+2c48b8	Confirm
+2c48c4	%lYa can't carry any more than that!%k
+2c48e0	%lYa haven't got enough money, friend!%k
+2c4904	%0t%lIs this all right?
+2c491c	%0t%lChoose the kind of item to sell.
+2c4944	%0t%lChoose the kind of item to buy.
+2c496c	%0tHow many will you sell?
+2c4984	%0tHow many will you buy?
+2c49b0	%lGald %7d
+2c49c0	%lTotal%7d
+# Stevia's Clothes.
+2c49e0	%0t%lChange clothes.
+2c49f8	%0t%lUse the power hidden in items\nto transform clothes.
+2c4a30	%0t%lSell clothes.
+2c4a44	%0t%lBuy clothes.
+2c4a58	%lPlease come again~!%k
+2c4a74	%lYou don't have any items to combine~!%k
+2c4a98	Choose Item
+2c4aa8	Confirm
+2c4ab4	See Details
+2c4ac4	%lYou don't have enough money~!%k
+2c4ae0	%0t%lIs this all right?
+2c4af8	%lYou can't carry any more than that~!%k
+2c4b18	%lI can't buy the clothes you're wearing~!%k
+2c4b3c	%lUm, I can't take that...%k
+2c4b54	%lIt looks like you're %d levels short.%k
+2c4b78	%lThat will cost %d Gald.\nIs that all right?
+2c4be4	%lGald %7d
+2c4bf4	%lTotal%7d
+2c4c0c	Agility
+2c4c18	Wisdom
+2c4c24	Defense
+2c4c34	Attack
+2c4c84	Parameter Growth\n

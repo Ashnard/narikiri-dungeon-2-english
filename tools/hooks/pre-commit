@@ -1,0 +1,9 @@
+#!/bin/sh
+# Refuse ROMs and saves, then run the tests. Enable with: git config core.hooksPath tools/hooks
+if git diff --cached --name-only --diff-filter=AM | grep -iE '\.(gba|sav|srm|mss|state|ss[0-9])$'; then
+  echo "pre-commit: do not commit ROMs, saves or savestates"
+  exit 1
+fi
+# A commit that touches documents only has nothing to test.
+git diff --cached --name-only | grep -qvE '\.(md|png)$' || exit 0
+exec python -X utf8 tools/check.py
