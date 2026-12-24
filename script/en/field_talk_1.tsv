@@ -55,7 +55,7 @@ id	en
 306fb0	Ah, you saved me. This must be divine providence...@PThank you so very much for your aid.
 306ff4	Hmph, meddlers! What? What's with that look, like I owe you something?!@PDon't look at me like that! F-Fine, I'll thank you...
 307058	What are you doing?!@PI almost got myself killed there!@PWell, I guess I'm grateful. A few kind words are all the thanks you need, right?
-3070d0	Yikes! Thanks for the save! Guess that's what they mean by letting your guard down. Seriously, thank you!
+3070d0	Yikes! Thanks for the save! Guess that's what I get for letting my guard down. Seriously, thank you!
 30711c	Thank you for your assistance.@PSomeday I will repay this debt, with my life if need be.
 307170	What's the big idea?!@PI was just about to go BOOM! on them!@PBut I guess you did help a little. Thanks♪
 3071e4	My, how embarrassing. You've seen me at my worst.@PEven summoning requires time to chant the incantation.@PIn any case, thank you. I'm safe because of you.
@@ -77,9 +77,9 @@ id	en
 309c74	They called it the Phantom Castle, so I had high hopes. What a weird ol' place! What a letdown!
 309cdc	@B, my friend! Let's go swimmin' in Eryante's Spring again!@PHeh heh heh... On the sly, of course!
 309d28	I heard there was somethin' here worth a whole heap o' money...@PThis ain't some tall tale, is it?
-309d7c	Sheesh! Pitfalls, needle traps... This place is dangerous!@PYou watch yourself too, @B, my friend!
-309dd0	Heh heh, this is quite a sight! Sure is hot, though. Maybe I oughta sell some paper fans?
-309e18	If only I could take this ice home and sell it. I bet I'd make a tidy profit...
+309d7c	Sheesh! Pitfalls, needle traps... This place is dangerous!@PYa watch yourself, too, @B, my friend!
+309dd0	Heheh, this is quite a sight! Sure is hot, though. Maybe I oughta sell some paper fans?
+309e18	If only I could take this ice home an' sell it. I bet I'd make a tidy profit...
 309e58	Never forget about business, no matter what! That's the iron rule of Swindell's Shop!
 309ea4	@I?@PSomebody just asked me about that. I wonder if it'd fetch a good price...
 309edc	Makin' a delivery?@P@T is in @F!@PTime is money! Hurry on over there!
@@ -110,7 +110,7 @@ id	en
 30a5e8	@I?@PSomebody asked me about that earlier, too. Is it really that amazing?
 30a624	A delivery? Isn't it for me?@PTsk! No fun!
 30a65c	@I? I think there's some in @F.@PBecause before, I... Uh, no, it's just a hunch!
-30a6a0	@T is in @F!@PHeh heh, I'm pretty helpful, huh? Hey, take me with you!@PYeah, yeah, you're gonna say "go home," right? I get it!
+30a6a0	@T is in @F!@PHeheh, I'm pretty helpful, huh? Hey, take me with you!@PYeah, yeah, you're gonna say "go home," right? I get it!
 30a71c	Whoa! There's @E everywhere!@PI-I'm not scared! (I think I'm gonna wet myself!)
 30a768	I came to see some @E!@PLet me watch you beat them up!@PTsk! Fine! I'll go back to town, okay?!
 30a7c8	No townsfolk allowed! At least, that's what my big brother told me to say.@PI guess you two are all right. But be careful out there!
@@ -164,18 +164,18 @@ id	en
 30b60c	@I? You'll find that in @F.@PI just happened to overhear something. Why not go and look?
 30b65c	@T is in @F!@PYou should hurry over there. I'm sure they're waiting for you.
 30b69c	Watch out for @E!@PI've taken care of quite a few, but there seem to be plenty left...
-30b6dc	I saw @E in @F...@PDon't let your guard down. You only live once!
+30b6dc	I saw @E in @F...@PDon't let your guard down. Staying alive comes first!
 30b724	It's kind of a lonely place, isn't it?@PMy cabin is much livelier!
 30b76c	I wonder if there are any furry things in there... I-I'm not scared or anything!
 30b7b8	What amazing machines! This is like a dream!@P*Rub, rub*... Ahh, machines really are the best...
 30b81c	No sense of style at all! Controlling the canals with pumps...@PI would have built a much classier contraption!
 30b87c	Urgh... It's hot...@PWhy is there lava inside a tower?! What horrible taste!
-30b8c4	Brrr, it's cold...@PHah! As if this could get the better of me!@P...Huh? Oh, I-I'm fine! I'm a captain, after all!
-30b940	These rocks are in the way!@PH-Hey, if you have a Pickaxe, please break them!
+30b8c4	Brrr, it's cold...@POh! I can't let something like this get to me!@P...Huh? Oh, I-I'm fine! I'm a captain, after all!
+30b940	These rocks are in the way!@POh, you two! If you have a Pickaxe, please break them!
 30b98c	It seems others are looking for @I, too.@PYou'd better hurry! Swift action is the key to victory!
-30b9e4	@T? That would be @F!@PI'm pretty reliable, aren't I? Ask me anything!
+30b9e4	@T? In @F!@PI'm pretty reliable, aren't I? Ask me anything!
 30ba40	According to my hunch...@P@I is in @F!@PDon't worry! Just trust me on this!@PThat's what the blood of Aifread is telling me, after all!
-30bac8	@T? That would be @F!@PI'm so reliable, aren't I? Ask me anything!
+30bac8	@T? In @F!@PI'm so reliable, aren't I? Ask me anything!
 30bb24	Eeek! There are so many furry things and slimy things... H-Hurry up and do something!
 30bb6c	@E? In @F!@PThey're disgusting, aren't they?! Please hurry up and get rid of them!
 30bbb8	Yeah?! This is just like Shizel's place... What's it doing here?
@@ -186,7 +186,7 @@ id	en
 30bd14	Yeah? What's wrong? Something happen?@PYou're cold? Gahahaha! Really? It's just whatsit for me, though!
 30bd68	Nothing but rocks in the way! Can't you just whatchamacallit them?
 30bda4	Yeah? You guys are doing that, too? Somebody just asked me about it!
-30bdd8	Yeah? What is it?@P@T? You guys doing that thing?@PThen it's @F!@PHurry up and take it over there!
+30bdd8	Yeah? What is it?@P@T? You guys doing that thing?@PThen try @F!@PHurry up and take it over there!
 30be2c	Yeah? @I? What the heck is that?
 30be48	@T?@PWhat the heck is that? Is it one of those thingies?
 30be6c	Gahaha! That's nothing! Compared to that other thing, this'll be a cinch!
@@ -211,7 +211,7 @@ id	en
 30c3b8	The Craymel Cage is resonating faintly.@PAre there Craymels in this world, too?
 30c408	The Dwarven Ruins... You see, I heard they were around here.@PDo you two know anything?
 30c450	@I? Someone else just asked me the same thing.@PThey're probably after it, too! You'd better hurry!
-30c4b0	@I? That would be @F.@PBased on the information I've gathered, it ought to be there.
+30c4b0	@I? You'll find that in @F.@PBased on the information I've gathered, it ought to be there.
 30c4f4	@T?@PIf I recall, they said they were going to @F...
 30c51c	Why is there so much @E?!@PBlast it!@PAt this rate, I'll run out of Craymel artes first!
 30c56c	Judging from the habits of the monsters in this area...@P@E should be in @F.@PYou'd better be careful. They're not to be taken lightly!

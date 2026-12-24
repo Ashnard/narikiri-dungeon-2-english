@@ -32,7 +32,7 @@ Every entry is an official English Tales spelling or our own translation of the 
 | ルーティ | Rutee | | Destiny, official | |
 | リオン | Leon | | Destiny, official | |
 | フィリア | Philia | | Destiny, official | |
-| ウッドロウ | Woodrow | | Destiny, plain reading (the PlayStation release says Garr) | |
+| ウッドロウ | Woodrow | | Destiny, plain reading; the 1998 English release calls him Garr Kelvin | |
 | リッド | Reid | | Eternia, official | |
 | ファラ | Farah | | Eternia, official | |
 | キール | Keele | | Eternia, official | |
@@ -44,9 +44,9 @@ Every entry is an official English Tales spelling or our own translation of the 
 | マリアン | Marian | | Destiny | |
 | チェルシー | Chelsea | | Destiny; Chelsea Torn | |
 | マリー | Mary | | Destiny; Mary Argent | |
-| コングマン | Kongman | | Destiny; Mighty Kongman | |
-| ジョニー | Johnny | | Destiny; Johnny Shiden | |
-| フォッグ | Fog | | Eternia; アレ = whatsit, whatchamacallit | |
+| コングマン | Kongman | | Destiny; Mighty Kongman; English release: Bruiser Khang | |
+| ジョニー | Johnny | | Destiny; Johnny Shiden; English release: Karyl Sheeden | |
+| フォッグ | Fog | | Eternia; アレ = whatsit, whatchamacallit; English release: Max | |
 | チャット | Chat | | Eternia | |
 | レイス | Ras | | Eternia; Rassius Fomalhaut | |
 | クィッキー | Quickie | | Eternia, Meredy's pet | |
@@ -111,7 +111,7 @@ From the map label graphics; the exact strings are in `graphics/labels.tsv`.
 | 裂空斬 / 三散華 | Tempest / Triple Blossom | | artes | |
 | モリュウ | Moreau | | Destiny | |
 | リーネ | Lienea | | Stahn's village | |
-| シルエシカ | Sylesica | | provisional: official spelling not confirmed | |
+| シルエシカ | Shileska | | Eternia; spelling of the English release, as listed by the Aselia wiki | Sylesica |
 | ルーツ | Root | | item a class's clothes are made from | |
 | 記憶陣 | Memory Circle | | save point | |
 | ボーナスアビリティ | Bonus Ability | | | |
