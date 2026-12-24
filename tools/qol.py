@@ -94,8 +94,8 @@ PATCHES = (
 # company, the others by element.
 SPECIAL_PAIRS = (
     (1, 3), (2, 5), (4, 26), (6, 23),               # Cress Mint, Chester Arche, Claus Mirald, Suzu Dhaos
-    (7, 8), (9, 10), (11, 12), (13, 14),            # Stahn Rutee, Leon Philia, Woodrow Chelsea, Mary Kongman
-    (15, 27), (16, 17), (18, 19), (20, 21),         # Johnny Ami, Reid Farah, Keele Meredy, Fog Chat
+    (7, 8), (9, 10), (11, 12), (13, 14),            # Stahn Rutee, Leon Philia, Garr Chelsea, Mary Khang
+    (15, 27), (16, 17), (18, 19), (20, 21),         # Karyl Ami, Reid Farah, Keele Meredy, Max Chat
     (22, 25), (24, 28),                             # Ras Celsius, Lilith Dymlos
     (45, 60), (46, 59), (61, 62),                   # Gambler Model, Dancer Magician, Valkyrie Driller
     (163, 187), (167, 188), (168, 189), (169, 190),  # dancers and magicians of fire, thunder, light and dark
