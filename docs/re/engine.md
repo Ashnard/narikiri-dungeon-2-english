@@ -95,6 +95,11 @@ tokens where unavoidable, with every consumer audited.
 | `@o` | unknown | not in visible set; appears rarely; treat carefully |
 | other `@x` | unknown | do not invent arguments; `@` consumes one letter only, following digits are literal text |
 
+Request record read by the filler `0x9A43C(text, record, name mode, flag)`: giver +0 (through `0x7F2164` to the person table), place pointer
++8 (dungeon byte, room byte), monster type +0xD, monster +0xF, person +0x10, item +0x13, count +0x14. **Monster type 7 (rooms of the
+Bandits' Hideout) shows the word at `0x7F21AC` instead of the monster's name.** It stands where a name stands ("They say @E is in @D"), so it is
+the singular "Bandit". In a request template, person `0x3A` is the giver of the request before it: `@T` in `350658` is always Elaine.
+
 ### `%` format directives (formatter `0x08002648` and compact mode)
 
 | Token | Meaning |
