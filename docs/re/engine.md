@@ -107,7 +107,7 @@ tokens where unavoidable, with every consumer audited.
 | `%t` / `%0t` | seen at start of some UI templates; neutral per spacing audit; exact runtime effect unknown |
 | `0x12` (raw byte) | stored mode-toggle between two one-byte kana tables; not an ASCII control; persists across tokens |
 | `0x0A` | newline; line break/boundary |
-| other `%x` | unknown; do not invent |
+| `%` + any other character | the original drops both; the build prints them, so "20% HP" stays whole (table at `0x26B0`, `tools/events.py`) |
 
 Raw byte scanning for `@`/`%` is unsafe: CP932 trail bytes can equal ASCII `@` (0x40) or `%` (0x25).
 Scan by decoded glyph/token boundaries, never with a naive regex over raw bytes.
@@ -265,6 +265,11 @@ assumed Japanese.
   after it found one box too narrow for English, the strategy heading (`0x12746`, 4 -> 5 cells). Boxes whose size or text comes from a
   register are not covered by that scan.
 
+- **Line break `@K`:** the original skipped it when the text before it was exactly 36 characters (`0x9A73A`); it always breaks now.
+- **Battle messages** (arte names, "You were defeated."): the original padded them with wide spaces to centre them. `draw_centred`
+  at `0x25D0C` measures the text and centres it on pixel 120. The box is `0x25A90` (r0 text, r1 y, r2 time, r3 palette).
+- **Item list:** the shirt after a Root's name comes from the string at `0x117DC`, now with a space in front.
+
 ## 10. Narrow names and lists (built 2026-12-22)
 
 `asm/names.s` + `tools/names.py` hook the loop of the compact renderer (`0x1ADE`). The 8x8 layer shows tile numbers, so a run of
@@ -275,7 +280,8 @@ words is composed into tiles of its own with `graphics/fonts/narrow.txt`.
 - A run needs a lowercase letter; digits and capitals alone keep one cell each, so numbers stay aligned. A word before two or
   more spaces takes at least a cell a letter, which keeps columns in place.
 - Between `%h` and `%h` letters keep one cell each: the name-entry grid.
-- The arte box prints the description, a line break if it is 35 bytes or shorter, then the TP cost and elements.
+- The arte box prints the description, a line break, then the TP cost and elements. The original broke the line only after 35 bytes or
+  fewer; `0x13DE8` now looks at whether the pen is still on the first row.
 
 ## 11. Optional patch (built 2026-12-23)
 

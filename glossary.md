@@ -144,6 +144,7 @@ From the map label graphics; the exact strings are in `graphics/labels.tsv`.
 | 殺劇舞荒拳 / 鳳凰天駆 / 秋沙雨 | Fatal Fury / Rising Phoenix / Sword Rain | | artes | |
 | テンペスト | Great Tempest | | the spell; keeps it apart from the arte Tempest | |
 | 剣士 / 格闘家 / 盗賊 / 手品師 / 遊び人 | Swordsman / Fighter / Thief / Magician / Jester | | classes; the rest are in `script/en/classes.tsv` | |
+| 雷剣士（カミナリケンシ） | Volt Swordsman | | "Thunder Swordsman" is 80 pixels; the Clothing Book has 72 | |
 | ウィザード・魔術師 / クレリック / ねこにん / あじむしゃ | Wizard / Cleric / Katz / Gourmet Samurai | | classes | |
 | 第１・第２・第３採掘場 | Mine No. 1, 2, 3 | | floors are written 1F, B1F | |
 | 盗賊のアジト / 魔物の巣 | Bandits' Hideout / Monsters' Nest | | Ancient Water Castle | |

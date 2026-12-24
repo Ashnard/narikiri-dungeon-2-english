@@ -1,0 +1,69 @@
+# id	why the game never draws it
+0cad90	Shown only when the console itself fails a hardware check at start (code at 0x5018).
+2b579c	Description of item 0, "no item"; the item lists start at 1.
+2befc8	Description of arte 0, "no arte"; the arte lists start at 1.
+2bf2a4	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2a8	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2ac	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2b4	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2b8	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2bc	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2c0	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2c4	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2cc	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2d0	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2d4	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2d8	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2dc	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2e0	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2bf2e4	Speaker name (numbers 43-57 of the table at 0x375D40) that none of the 247 scenes or the town talk uses.
+2c1c08	Name of monster 0, "no monster"; never placed in a battle.
+2c7704	First page of the original name-entry grid; the English screen opens on the Latin page and has no page switch.
+2c7af0	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7af8	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b00	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b04	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b0c	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b14	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b20	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b30	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b38	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b44	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b50	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7b58	Developers' battle test menu (table 0x2C7B60, used only at 0x1C334); no way into it was found.
+2c7cb4	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7cd4	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7d44	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7d98	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7db4	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7dd8	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7e48	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7e58	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7e70	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7e94	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7e9c	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c7ec4	Draft outfit name in the developers' battle test menu (table before 0x3AE3A0); the game uses the names in classes.tsv.
+2c804c	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c8054	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c805c	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c8064	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c806c	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c8074	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c807c	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c8084	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c808c	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c8094	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c809c	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80a4	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80ac	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80b4	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80bc	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80c4	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80cc	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80d4	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80e4	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80ec	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80f4	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c80fc	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c8104	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.
+2c82c8	Draft fighter name in the developers' battle test menu (table 0x3AE4C0-0x3AE69C, used only at 0x1C44C); no way into it was found.

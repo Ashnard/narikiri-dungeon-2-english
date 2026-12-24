@@ -28,7 +28,7 @@ SITE_RANGES = ((0, CODE_END), (0x2B0000, 0x380F08), (0x3A4000, 0x3AF000), (0x734
 # Binary data that happens to decode: soft-float and sound constants, sprite pointers, and the records listed at 0x374990.
 NOT_TEXT = {0x302D14, 0x3059D0, 0x313554, 0x31355C, 0x374568, 0x3746D8, 0x37621C}
 # Strings right after a byte table, so neither a zero nor a pointer comes before them.
-AFTER_BYTES = {0x2C4840, 0x2C49E0, 0x3125F4}
+AFTER_BYTES = {0x2B8A4C, 0x2C4840, 0x2C49E0, 0x3125F4, 0x312BF8}
 # The second range lists the Japanese signs that may not start a line (0x0809A968).
 NOT_SITES = {*range(0x374990, 0x374A38), *range(0x7F21B0, 0x7F2220)}
 

@@ -57,12 +57,17 @@ def widths() -> dict[str, int]:
     return dict(zip(CHARACTERS, glyphs()[0]))
 
 
-def build_block()-> tuple[bytes, dict[str, int]]:
+def advance_table() -> int:
+    """Address of the letters' widths in the built ROM, a byte each from the space on."""
+    return 0x08000000 + FREE[0] + 32 * len(glyphs()[1])
+
+
+def build_block() -> tuple[bytes, dict[str, int]]:
     advances, rows = glyphs()
     start = 0x08000000 + FREE[0]
     glyph_data = b"".join(struct.pack("<16H", *cell) for cell in rows)
     advance_data = bytes(advances) + b"\0"
-    constants = {"GLYPHS": start, "ADVANCE": start + len(glyph_data), "SPACE": SPACE,
+    constants = {"GLYPHS": start, "ADVANCE": advance_table(), "SPACE": SPACE,
                  "DIGIT": advances[ord("0") - 0x20]}
     code_at = start + len(glyph_data) + len(advance_data)
     code, labels = assemble(SOURCE.read_text(encoding="utf-8"), code_at, constants)

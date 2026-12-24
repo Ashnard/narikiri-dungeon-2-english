@@ -9,6 +9,7 @@ from tools.check_rom import ROOT
 
 import events  # tools/ is on sys.path once build is imported
 import extract
+import inventory
 import names
 import script
 
@@ -85,6 +86,15 @@ class ScriptTests(unittest.TestCase):
             if speaker:
                 self.assertNotRegex(en, r" \d", key)
 
+    def test_outfit_names_leave_room_for_the_gender_sign(self):
+        """The Clothing Book draws the sign 9 cells after the start of the name."""
+        found = 0
+        for line in (ROOT / "script/en/classes.tsv").read_text(encoding="utf-8").splitlines():
+            if line and not line.startswith(("#", "id\t")):
+                found += 1
+                self.assertLessEqual(names.cells(line.split("\t")[1]), 9, line)
+        self.assertGreater(found, 200)
+
     def test_places_bring_their_own_article(self):
         """Dialogue gets "the Dragon Maze" from the table and "the Prison" from asm/events.s, always inside a sentence."""
         dungeons, floors = [], []
@@ -127,10 +137,33 @@ class ScriptTests(unittest.TestCase):
                 high = self.original.index(b"\0", low) + 1
                 self.assertEqual(self.target[low:high], self.original[low:high], key)
 
+    def test_the_extractor_leaves_no_text_out(self):
+        """Every candidate that is referenced from where text is referenced is a string, or known not to be one."""
+        known = {0x320700, 0x320703, 0x347355, 0x375EAC,  # words that look like pointers; a lone "＞"
+                 0x2BF4A8, 0x2BF4B4,                      # the players' default names, set by code (asm/events.s)
+                 *extract.NOT_TEXT, *events.HONORIFICS}
+        taken = {int(key, 16) for key in self.source}
+        for row in inventory.scan(self.original):
+            sites = [site for site in row["sites"] if site not in extract.NOT_SITES
+                     and any(low <= site < high for low, high in extract.SITE_RANGES)]
+            if sites and row["target"] not in taken | known:
+                self.fail(f"{row['target']:x} {row['jp']}")
+
+    def test_percent_signs_are_printed(self):
+        """The formatter knows its codes by a table from "%" to "x"; what is no code goes to `unknown`."""
+        for row in range(ord("&"), ord("@") + 1):
+            at = 0x26AC + 4 * (row - ord("%"))
+            self.assertEqual(struct.unpack_from("<I", self.original, at)[0], 0x0800286E)
+            self.assertEqual(struct.unpack_from("<I", self.target, at)[0], events.SIGNS[2])
+        self.assertEqual(self.target[0x26A0:0x26A2], bytes.fromhex("013c"))  # subs r4, #1
+        for key, _, _, (_, text, _) in self.rows():
+            self.assertNotRegex(text, r"%%|%$|%[^ -~]", key)
+
     def test_code_patches_stay_in_their_blocks(self):
         places = [events.BLOCK, events.NEAR, names.BLOCK, names.NEAR, (names.HOOK, names.HOOK + 4)]
         places.append((0x1DA64, 0x1DA9A))  # the code that wrote Quickie's name letter by letter
-        places.append((events.BEAT, events.BEAT + 4))
+        places += [(events.BEAT, events.BEAT + 4), events.SIGNS[:2], (events.ICON_SITE, events.ICON_SITE + 4)]
+        places.append((0x25D00, 0x25DA8))  # the centring routine, over the one it replaces
         places += [(offset, offset + 24) for offset, *_ in events.PATCHES] + [(at, at + 1) for at in events.HONORIFICS]
         for offset, _, data, by in self.log.entries:
             if by.split(".")[0] in ("events", "names"):

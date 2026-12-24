@@ -1,6 +1,7 @@
 id	en
 # Outfits and classes: menu name, then the same name for dialogue. The dialogue names in the ROM are partly early drafts;
 # ours always match the menu name.
+2b8a4c	Bishop
 2b8a54	Bishop
 2b8a64	Mystic
 2b8a6c	Mystic
@@ -155,8 +156,8 @@ id	en
 2b9174	Magic Swordsman
 2b917c	Holy Swordsman
 2b9188	Holy Swordsman
-2b9194	Thunder Swordsman
-2b91a0	Thunder Swordsman
+2b9194	Volt Swordsman
+2b91a0	Volt Swordsman
 2b91a8	Amazon
 2b91b0	Amazon
 2b91bc	Berserker

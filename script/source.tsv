@@ -1,4 +1,5 @@
 id	kind	sites	jp
+0cad90	compact	5018	ＧＢＡガ　コショウ　シテイマス％ｋ
 2b38f0	full	2b38ec	アーチャーの服が作れるルーツ
 2b3910	compact	2b38dc	ロングボウ
 2b3918	full	2b38d8	ルーティの服が作れるルーツ\n彼女のイメージに近い服が必要
@@ -302,6 +303,7 @@ id	kind	sites	jp
 2b577c	full	2b2cd0	大地の力を封じた剣
 2b5790	compact	2b2cc0	アースブレイド
 2b579c	full	2b2cbc	ぷいにゅ
+2b8a4c	compact	2b89d0,2b8a10	ビショップ
 2b8a54	compact	2b89cc,2b8a0c	元クレリック
 2b8a64	compact	2b8950,2b8990	ミスティック
 2b8a6c	full	2b894c,2b898c	雷クレリック
@@ -3341,6 +3343,7 @@ id	kind	sites	jp
 312964	full	7bfaa4	ん？なんだ、お仲間か\n通っていいぜ
 312988	full	7bfaa0	おい、おまえたち\nどこへ行くつもりだ@Pこの先は俺たちの縄張りだ\nおまえらなんかお呼びじゃないぜ@Pそれとも力ずくで通ってみるか？
 312a08	compact	8c438	みはりシーフ
+312bf8	compact	7c08a8	『猛獣注意！』
 312c0c	full	90348	狩猟の神『エリャンテ様』の像だ%k
 312c30	full	90580	↑『採取場』\n←『森の入口』
 312c4c	full	90854	↑『エリャンテの泉』\n→『森の出口』

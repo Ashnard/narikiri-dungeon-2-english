@@ -13,10 +13,10 @@ class InventoryTests(unittest.TestCase):
 
     def test_plausible_population(self):
         # Includes punctuation-only lines ("……", "！？", "『』") since Phase 1A.
-        self.assertEqual(len(self.rows), 9715)
+        self.assertEqual(len(self.rows), 9716)
         kinds = {kind: sum(1 for row in self.rows if row["kind"] == kind) for kind in ("full", "compact")}
-        self.assertEqual(kinds, {"full": 7578, "compact": 2137})
-        self.assertTrue(all(0x280000 <= row["target"] < 0x380000 for row in self.rows))
+        self.assertEqual(kinds, {"full": 7578, "compact": 2138})
+        self.assertTrue(all(0x280000 <= row["target"] < 0x380000 or row["target"] in inventory.OUTSIDE_BAND for row in self.rows))
 
     def test_known_compact_item(self):
         # Pointer slot 0x2B2CFC (item record 4's name) points at 0x2B56EC.

@@ -34,6 +34,7 @@ CONTROL_ESCAPE = re.compile(r"\[[0-9A-F]{2}\]")
 # 0x28 and above 0x37 hold binary false positives that happen to decode. A
 # candidate outside this band must be added with a reason, never silently.
 TEXT_BAND = (0x280000, 0x380000)
+OUTSIDE_BAND = {0x0CAD90}  # the hardware check's error message, between the font tables
 
 
 def scan(rom: bytes, limit: int = 4096):
@@ -44,7 +45,7 @@ def scan(rom: bytes, limit: int = 4096):
             refs[pointer - ROM_BASE].append(site)
     rows = []
     for target, sites in sorted(refs.items()):
-        if not TEXT_BAND[0] <= target < TEXT_BAND[1]:
+        if not TEXT_BAND[0] <= target < TEXT_BAND[1] and target not in OUTSIDE_BAND:
             continue
         end = rom.find(b"\0", target, min(target + limit, len(rom)))
         if end < 0:
