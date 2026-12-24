@@ -9,6 +9,7 @@
 
 # Build output and scratch
 /build/
+/release/
 /work/
 __pycache__/
 .venv/
@@ -31,5 +32,6 @@ __pycache__/
 /docs/CONTINUATION_PLAN.md
 /docs/re/debug.md
 /tests/test_debug.py
+/tools/release.py
 /tools/skill.py
 /tools/smoke.py

@@ -1,0 +1,9 @@
+# Japanese byte runs the build keeps on purpose, for the leftover scan of tools/release.py. Hex offset, then why.
+0x009550	Machine code that happens to read as Japanese.
+0x0CAEE0	The game's table of kana with voicing marks. Kana names from Japanese saves need it.
+0x292229	Graphics data.
+0x29882B	Graphics data.
+0x29CA63	Graphics data.
+0x2A2315	Graphics data.
+0x2BF4A8	Old default name of the boy; the routine that read it now uses "Julio".
+0x2BF4B4	Old default name of the girl; the routine that read it now uses "Caro".

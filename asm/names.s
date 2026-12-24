@@ -58,6 +58,9 @@ letters:                        ; between %h and %h letters keep one cell each: 
     ldr r0, [sp, #80 + 16]
     cmp r0, #0
     bne give_back
+    ldrb r0, [r4, #1]           ; a letter by itself is one typed into the name box: same font as the grid
+    cmp r0, #0
+    beq give_back
     bl measure
     cmp r0, #0
     beq give_back
