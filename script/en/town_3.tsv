@@ -17,8 +17,8 @@ id	en
 31c2e8	Yes. And that fruit becomes land!
 31c308	@LNow then, I told you before how the Great Tree turns what it sees in other worlds into fruit, didn't I?
 31c348	I didn't see it myself, mind you. It's only what the legends say...
-31c37c	They say she was very beautiful...
-31c39c	Ho ho ho.@PLong ago, she even showed herself before people.
+31c37c	They're said to have been very beautiful...
+31c39c	Ho ho ho.@PLong ago, they even showed themselves before people.
 31c3cc	Huh? No, I just felt like hearing it!
 31c3f0	Hm? Do you know this story, @B?
 31c414	Oh! Great timing!
@@ -197,7 +197,7 @@ id	en
 31ec04	Heheh, I remember that! For a Swordsman, it's sword artes, right?
 31ec38	@LThe artes that come with the job of each outfit...
 31ec58	Now, now. Clothes have all kinds of other powers, too.
-31ec84	What about you?!
+31ec84	You heard me!
 31ec90	What's that supposed to mean?!
 31ec9c	I wonder. Aren't you just doing it at random?
 31ecc8	Heheh, yeah, we've got it down!
@@ -259,6 +259,7 @@ id	en
 320454	*Sigh*...
 3205b4	Yeah...
 3205bc	You're right...
+3205bc@32b724	Let me see...
 # Cress before the battle with Thanatos.
 32088c	Got it! Thanks... Cress!
 3208b4	@LDon't lose! @S@B!

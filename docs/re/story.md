@@ -21,6 +21,12 @@ Read from the clean ROM on 2026-12-23. Addresses are ROM offsets. "Seen" means t
 - So a chapter takes about 10 ordinary requests, and the whole game about 45 to 55. Which ones is chance: they are drawn from 164
   templates at `0x7F22BC` (0x4C bytes each). None of them is required by itself.
 
+- The story requests lead to 0:10, 5:27, 2:23, 4:40 and 6:14 (dungeon:room), the final scenes to 8:0 and 8:1 (table at `0x7F2020`,
+  12 bytes each: dungeon, room, ..., x at +4, y at +5). The first two were seen.
+- New offers come only when a request is finished or given up. Some givers refuse until one of the two wears suitable clothes:
+  template +0x48 picks a class mask at `0x7F904C` (12 bytes each; -1 asks for nothing). Talking to the giver before the goal is
+  reached offers to call the request off.
+
 ## Requests
 
 Two offers at `[0x02003FF4]`, 0x24 bytes each:
@@ -33,7 +39,11 @@ Two offers at `[0x02003FF4]`, 0x24 bytes each:
 | +8 | place: dungeon, room, ..., tile x (+4), tile y (+5) |
 | +0x0F, +0x13, +0x14 | monster, item, how many |
 | +0x10 | person looked for |
+| +1 | kinds: 0 beat one, 1 beat a pack, 2 find a person, 3 fetch, 4 deliver, 5 repair the pump, 6 beat the guardian, 7 learn a weak point, 8 make, 9 collect |
 | +0x18 | 0 empty, 1 accepted, 2 or 3 on offer, 4 goal reached, 5 set aside |
+
+A pack to be beaten (type 1) waits at fixed spots: the bits of +0x1C pick them from the 32 entries of the dungeon at `0x7F7180`
+(8 bytes each: +0 room, +4 x, +5 y). +0x1B counts the wins; eight are enough.
 
 People: `[0x0200314C]`, 12 bytes each; +3 is the town place (0-10), or 12 + dungeon.
 

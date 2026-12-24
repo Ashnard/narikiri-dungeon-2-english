@@ -91,7 +91,7 @@ tokens where unavoidable, with every consumer audited.
 | `@K` | line boundary | line control; exact effect unknown (likely line clear/line control) |
 | `@S` | neutral | zero-width/boundary-transparent |
 | `@B`, `@G` | visible substitution | verified from event wrapper design: `@B` -> first full-name string, `@G` -> second full-name string. Full names must stay <13 bytes incl. NUL in that path |
-| `@C @D @E @F @I @M @N @R @T @c @d @e @f @i @n @r @t` | visible substitution (classified by spacing audit) | runtime variable/name/item/place/other substitutions; individual meanings not yet confirmed (some are obvious from context: `@I` item, `@E` enemy, `@D`/`@F` place/floor, `@T` target/person, `@C`/`@N` person/name/count) |
+| `@C @D @E @F @I @N @R @T`, lowercase the same | visible substitution | filled in by the letter table at `0x9A524` (starts at `B`). Capitals read the current request, lowercase the one it follows from. With no such request the code stays on screen as typed, which normal play should never reach. A townsperson not met yet is called `???` |
 | `@o` | unknown | not in visible set; appears rarely; treat carefully |
 | other `@x` | unknown | do not invent arguments; `@` consumes one letter only, following digits are literal text |
 
@@ -279,7 +279,7 @@ words is composed into tiles of its own with `graphics/fonts/narrow.txt`.
   shows is overwritten. Kana (Japanese player names) are drawn through the same cache.
 - A run needs a lowercase letter; digits and capitals alone keep one cell each, so numbers stay aligned. A word before two or
   more spaces takes at least a cell a letter, which keeps columns in place.
-- Between `%h` and `%h` letters keep one cell each: the name-entry grid.
+- Between `%h` and `%h` letters keep one cell each: the name-entry grid. So does a letter that is a whole string, as each letter typed into the name box is.
 - The arte box prints the description, a line break, then the TP cost and elements. The original broke the line only after 35 bytes or
   fewer; `0x13DE8` now looks at whether the pen is still on the first row.
 
