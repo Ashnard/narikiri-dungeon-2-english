@@ -49,14 +49,14 @@ id	en
 369758	The more friends, the better, right? We've all got to help each other. Want a hand?
 369798	Hey, I'll give you a hand, if you'll have me! It's gotta be tough for you two!
 3697d0	Hm? What are you up to? I'm going that way, so mind if I come along?
-# Karyl.
-369808	It's time to say goodbye! Whoa! Don't try to stop me!@PThe wandering Karyl hits the road again! See you!
+# Johnny.
+369808	It's time to say goodbye! Whoa! Don't try to stop me!@PThe wandering Johnny hits the road again! See you!
 369860	Lalala~♪ I see, that's too bad... Then here's a song to give you courage!
 3698a0	Leave it to me, and everything will be A-OK! Let's go!
 3698cc	Hey! Looks tough! Want me to come along? My shout will knock 'em dead!
-369920	You always need a song, right? And that's when the great Karyl takes the stage! I'm coming with you!
+369920	You always need a song, right? And that's when the great Johnny takes the stage! I'm coming with you!
 369978	Yeah♪ Want me to come along?@PIf I don't get enough time on stage, my honeys all over the land will be sad~♪
-# Khang.
+# Kongman.
 3699cc	So long! My audience is waiting for me! Later!
 369a00	Heh, trying to act tough, you brats! Don't come crying to me later!
 369a34	Gahaha! I'm more than enough on my own, but that'd be no fun for you!@PI'll leave you one or two of the small fry!
@@ -77,7 +77,7 @@ id	en
 369d40	That sounds so hard...@PI know! If you'll have me, I'll help!
 369d80	If I can be of any help, please take me with you!@PIt'll be good practice with my bow, too...
 369dc8	Won't you let me come with you? I'm so lonely all by myself...
-# Garr.
+# Woodrow.
 369e00	I must be going now. Farewell...
 369e28	I understand... Be careful on your way. Do your best...
 369e5c	Let's go, then. You can fight without worry. I am with you...
@@ -298,11 +298,11 @@ id	en
 36bb94	\sKeele
 36bb9c	\sFarah
 36bba4	\sReid
-36bbac	\sKaryl
-36bbb4	\sKhang
+36bbac	\sJohnny
+36bbb4	\sKongman
 36bbbc	\sMary
 36bbc4	\sChelsea
-36bbcc	\sGarr
+36bbcc	\sWoodrow
 36bbd4	\sPhilia
 36bbdc	\sLeon
 36bbe4	\sRutee
@@ -377,7 +377,7 @@ id	en
 372030	Well, it's fine by me... Okay, some other time!
 372058	Okay, let's go! I hope we catch something big!
 372080	Yo! I'm going hunting. Want to come along?@PI'm thinking of going to @D...
-# Karyl.
+# Johnny.
 3720d0	Baby! Let's make it here!@PThis place is perfect for my sophisticated, burning passion!@POh, and no changing clothes on the way! It'd kill the mood!@POkay, let's go! Make it really rock!
 37219c	Mmm, there's nothing like a song!@PThanks to you two, it was a nice change of pace!@PTake this! It'll come in handy for something!
 37221c	Baby~! You can't do this to me! Don't let me down!

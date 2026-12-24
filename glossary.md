@@ -32,7 +32,7 @@ Every entry is an official English Tales spelling or our own translation of the 
 | ルーティ | Rutee | | Destiny, official | |
 | リオン | Leon | | Destiny, official | |
 | フィリア | Philia | | Destiny, official | |
-| ウッドロウ | Garr | | Destiny; Garr Kelvin in the English release (D18) | Woodrow |
+| ウッドロウ | Woodrow | | Destiny; Woodrow Kelvin, as in the PS2 version (D19) | Garr |
 | リッド | Reid | | Eternia, official | |
 | ファラ | Farah | | Eternia, official | |
 | キール | Keele | | Eternia, official | |
@@ -44,8 +44,8 @@ Every entry is an official English Tales spelling or our own translation of the 
 | マリアン | Marian | | Destiny | |
 | チェルシー | Chelsea | | Destiny; Chelsea Torn | |
 | マリー | Mary | | Destiny; Mary Argent | |
-| コングマン | Khang | | Destiny; Bruiser Khang in the English release, always just Khang here (D18) | Kongman, Bruiser |
-| ジョニー | Karyl | | Destiny; Karyl Sheeden in the English release (D18) | Johnny |
+| コングマン | Kongman | | Destiny; Mighty Kongman, as in the PS2 version (D19) | Khang, Bruiser |
+| ジョニー | Johnny | | Destiny; Johnny Shiden, as in the PS2 version (D19) | Karyl |
 | フォッグ | Max | | Eternia; アレ = whatsit, whatchamacallit; name of the English release (D18) | Fog |
 | チャット | Chat | | Eternia | |
 | レイス | Ras | | Eternia; Rassius Fomalhaut | |
@@ -53,14 +53,14 @@ Every entry is an official English Tales spelling or our own translation of the 
 | セルシウス / オーディン | Celsius / Odin | | bosses | |
 
 Full names: Cress Albane, Mint Adenade, Chester Burklight, Claus F. Lester, Arche Klein, Suzu Fujibayashi, Stahn Aileron,
-Rutee Katrea, Leon Magnus, Philia Philis, Garr Kelvin, Reid Hershel, Farah Oersted, Keele Zeibel.
+Rutee Katrea, Leon Magnus, Philia Philis, Woodrow Kelvin, Reid Hershel, Farah Oersted, Keele Zeibel.
 
 Our own names for minor people: explorers Al, Saul, Lloyd, Karl, Mark; miners Leck, Clay, Jeff, Sam, Colin; hunters Harry,
 Ross, Ralph, Sims, Danny; the monster ベンジャミンちゃん = Benjamin. Goddesses: Ciel (Past), Stella (Present, disguised as
 Stevia), Ada (Future).
 
 Voices: Polpol says "ya", "yer" and "ain't" but keeps "-ing" and "and"; "you two" stays. Swindell and Nick drop the g ("nothin'", "an'")
-and say "ya" and "ain't" but "your" and "you're"; Nick calls his father "Pops" to his face and "my dad" to others. Khang boasts with
+and say "ya" and "ain't" but "your" and "you're"; Nick calls his father "Pops" to his face and "my dad" to others. Kongman boasts with
 "you" and "-ing", no "ain't". Stevia ends lines with "~!". Meredy calls herself Meredy and uses no contractions. Leonis and Suzu are
 formal, without contractions. The Elder is old-fashioned but uses contractions ("Ho ho ho. It's quite all right..."). Thanatos is
 childlike and says "Mama". Mint, Philia and Sister Mil speak of "the heavens", not "God". Meredy's バイバ / ワイール = Baiba / Hweel.

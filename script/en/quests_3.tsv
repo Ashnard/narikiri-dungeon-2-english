@@ -150,7 +150,7 @@ id	en
 365d40	@I, is it? I've got it, safe and sound. Thank you...
 365d68	For me? It must have been hard.@PI'm sorry for making you do something so reckless...
 365da0	Take care on your way. Carelessness is your greatest enemy.
-365dcc	@I, for me?@PCould it be, could it be... from Garr?@POh, I guess not... I'm so sad...
+365dcc	@I, for me?@PCould it be, could it be... from Woodrow?@POh, I guess not... I'm so sad...
 365e38	Ahh, I didn't know what was going to become of me... Thank you so much!
 365e78	Oh, it's you two...@PThis is a dangerous place. Be careful.
 365ea4	@I, is it...?@PI'm much obliged. It must have been hard, coming all this way.@PI'll be fine now. Please go back and get some rest.
@@ -205,11 +205,11 @@ id	en
 36bce4	*Keele
 36bcec	*Farah
 36bcf4	*Reid
-36bcfc	*Karyl
-36bd04	*Khang
+36bcfc	*Johnny
+36bd04	*Kongman
 36bd0c	*Mary
 36bd14	*Chelsea
-36bd1c	*Garr
+36bd1c	*Woodrow
 36bd24	*Philia
 36bd2c	*Leon
 36bd34	*Rutee
@@ -253,20 +253,20 @@ id	en
 36c6f4	You're going to @D, right?@PI'm a hunter, so it was on my mind...@PGood luck!
 36c738	Sounds like Farah gave you a lot of trouble.@PShe's always like that, you know? I wish she'd think about how I feel...@P...Wait, what am I saying? But I bet you two understand...@PI can't just leave her be... I worry too much.
 36c800	I hear you beat @E? That's amazing!@PI've got a whole new opinion of you! I'd better do my best, too!
-# Karyl
+# Johnny
 36c850	Goodbye to sorrow~♪ It's time to meet a smile~♪@PToo bad about that business with @C...@PWell, there are days like that! Sing with me and cheer up!
 36c8c8	Save the @T~♪ I'll save you, honey~!@PA little rock and roll is good once in a while!@PYeah! Keep up that groove!
 36c934	A match for a thousand~♪ Send @E flying~♪@PHow was that? My present to you, in song!@PNo, don't say a thing! I know how you feel!@PIt's in those burning eyes you're turning on me!
 36c9d8	A song of triumph for the heroes who beat @E!@PLalala~♪ Seize the victory~♪@PMmm, no matter how often I hear them, my songs really are the best!
-# Khang
+# Kongman
 36ca4c	I hear you beat @E!@PNot as bad as I thought!@PBut you've still got a long way to go to be like me! Well, keep trying!
 36cabc	Hah! If you can't even beat @E, you've got a long way to go!@PWhat a pathetic pair! Go and train those bodies a little!
 36cb1c	Gahaha! Now you know how strong I am!@PWell, call this an ordeal from me! A lion throws its cubs into a ravine, and only accepts the ones who climb back up!@PThat's exactly what this is! If you don't like it, climb back up! I'll be waiting! Gahaha!
 36cbf0	Hmph, I lost on purpose the other day!@PI'd have felt sorry for you if I'd gone all out! Gahaha!
 # Chelsea
-36cc5c	Garr? He's in @D!@PUm, if you don't mind, could you tell him that I adore him...?@PN-No, never mind!
+36cc5c	Woodrow? He's in @D!@PUm, if you don't mind, could you tell him that I adore him...?@PN-No, never mind!
 36cce0	You took care of @C's request! That's wonderful!@PYou're amazing! And you're not that much older than me...@PI have to do my best, too...
-# Garr
+# Woodrow
 36cd48	That was a shame about @C... Oh, a rumor reached my ears.@PYou had no ill intent. There's no need for you to worry yourselves over it.@PNo, that's all... Do your best, you two!
 36cdd8	I hear that you fulfilled @C's request. I'm glad to hear it.@PDoing something for others is hard work.@PPlease do your best. I expect great things from you.
 36ce60	I see. So you took on @C's request...@PDo be careful out there. Don't do anything reckless...
