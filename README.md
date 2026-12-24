@@ -41,9 +41,21 @@ If the patcher reports a wrong checksum, the dump is a different version or has 
 **Saves:** in-game saves from the Japanese version load, but names already stored in them stay in Japanese. Start a new game to
 have everything in English. Do not load savestates made with the Japanese version.
 
+## Optional patch with conveniences
+
+`narikiri2_en_qol.bps` is the same translation with three additions. Apply it to the clean Japanese dump **instead of**
+`narikiri2_en.bps`, not on top of it. Saves work with both.
+
+- **Running by default:** in dungeons the party runs, and holding B walks. The original does the opposite. As in the original,
+  battles met while running can begin with a surprise attack, so walk when you want to be careful.
+- **Quick text:** hold R to show text at once and turn pages. It stops at choices.
+- **Trading without a cable:** choose Trade on the title screen, then Connect. If no other console is found, you can trade an
+  outfit for its counterpart at the same level, for example a boy's Swordsman for the girl's. The outfit you get is new: its
+  statistics are the basic ones for that level. Trade appears only while no suspended game is waiting.
+
 ## Known limits
 
-- Link trading has not been tested, and the game has not been played from start to finish in one go.
+- Trading over a link cable has not been tested, and the game has not been played from start to finish in one go.
 - Found a problem? Please open an issue with a screenshot.
 
 ## Building from source
@@ -52,7 +64,7 @@ Needs Python 3.12 or newer, no packages. Put the clean dump at `rom/narikiri2.gb
 
 ```sh
 python -X utf8 tools/check.py    # checks the dump and runs the tests
-python -X utf8 tools/build.py    # writes build/narikiri2_en.gba and build/narikiri2_en.bps
+python -X utf8 tools/build.py    # writes build/narikiri2_en and build/narikiri2_en_qol, each as .gba and .bps
 ```
 
 The English text is in `script/en/`, names and terms are in `glossary.md`, and technical notes are in `docs/re/`.

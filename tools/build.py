@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import bps  # noqa: E402
 import events  # noqa: E402
 import names  # noqa: E402
+import qol  # noqa: E402
 import script  # noqa: E402
 import textgfx  # noqa: E402
 import vwf  # noqa: E402
@@ -22,6 +23,7 @@ from check_rom import check  # noqa: E402
 from writes import WriteLog  # noqa: E402
 
 TRANSFORMS = (textgfx.apply, vwf.apply, events.apply, names.apply, script.apply)
+QOL_TRANSFORMS = (*TRANSFORMS, qol.apply)  # a second, optional patch; the normal one has no gameplay changes
 
 SOURCE = ROOT / "rom/narikiri2.gba"
 OUTPUT_DIR = ROOT / "build"
@@ -51,11 +53,12 @@ def build_image(source: bytes | None = None, transforms=()):
     return target, log
 
 
-def write_outputs(source: bytes, target: bytes, log: WriteLog, output_dir: Path = OUTPUT_DIR):
+def write_outputs(source: bytes, target: bytes, log: WriteLog, output_dir: Path = OUTPUT_DIR,
+                  name: str = "narikiri2_en", writes: str = "writes.txt"):
     output_dir.mkdir(parents=True, exist_ok=True)
-    rom_path = output_dir / "narikiri2_en.gba"
-    patch_path = output_dir / "narikiri2_en.bps"
-    log.save(output_dir / "writes.txt")
+    rom_path = output_dir / f"{name}.gba"
+    patch_path = output_dir / f"{name}.bps"
+    log.save(output_dir / writes)
     rom_path.write_bytes(target)
     patch = bps.make(source, target)
     if bps.apply(source, patch) != target:
@@ -66,12 +69,12 @@ def write_outputs(source: bytes, target: bytes, log: WriteLog, output_dir: Path 
 
 def main():
     source = load_clean()
-    target, log = build_image(source, TRANSFORMS)
-    rom_path, patch_path = write_outputs(source, target, log)
-    digest = hashlib.sha1(target).hexdigest()
-    state = "identity" if target == source else f"{len(log.entries)} writes"
-    print(f"{rom_path.relative_to(ROOT)}: {len(target)} bytes, {state}, sha1 {digest}")
-    print(f"{patch_path.relative_to(ROOT)}: {patch_path.stat().st_size} bytes")
+    for transforms, label in ((TRANSFORMS, ()), (QOL_TRANSFORMS, ("narikiri2_en_qol", "writes_qol.txt"))):
+        target, log = build_image(source, transforms)
+        rom_path, patch_path = write_outputs(source, target, log, OUTPUT_DIR, *label)
+        digest = hashlib.sha1(target).hexdigest()
+        print(f"{rom_path.relative_to(ROOT)}: {len(target)} bytes, {len(log.entries)} writes, sha1 {digest}")
+        print(f"{patch_path.relative_to(ROOT)}: {patch_path.stat().st_size} bytes")
 
 
 if __name__ == "__main__":

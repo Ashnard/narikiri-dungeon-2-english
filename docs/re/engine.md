@@ -276,3 +276,24 @@ words is composed into tiles of its own with `graphics/fonts/narrow.txt`.
   more spaces takes at least a cell a letter, which keeps columns in place.
 - Between `%h` and `%h` letters keep one cell each: the name-entry grid.
 - The arte box prints the description, a line break if it is 35 bytes or shorter, then the TP cost and elements.
+
+## 11. Optional patch (built 2026-12-23)
+
+`asm/qol.s` + `tools/qol.py`, only in `narikiri2_en_qol`. Buttons: held `0x03003370`, just pressed `0x03003368`, repeating
+`0x0300336C`. All of this was read from the code and **verified** in the emulator unless marked.
+
+- **Dungeon steps:** `0x7DAA8` takes a direction and starts a step of 8 pixels. The speed is in 1/16 pixel a frame: `0x10`, or `0x20`
+  while B is held (`0x7DAC4`). Town and world map moves take 16-20 frames and are unchanged.
+- **Battle start:** `0x7F894` picks how a random battle begins. While B is held, a story flag (`0x47D`) is set and nobody has the arte
+  Vigilance (230), two more outcomes are possible (1 and 2; surprise attacks by the arte's description, **guess** which is which).
+  Encounters count steps, not time (`0x02001CA0`). The patch flips both tests, so the odds stay with running.
+- **Text:** `0x1568` waits after a letter and `0x23B8` at the end of a page; a press of A, B, L or R already ended either. Holding R now
+  does too, a page staying 8 frames. Window byte +11 marks text that may not be hurried, and is respected.
+- **Trade screen:** mode `0xA3F5D`. Record: +0 own number, +4 the other's, +0xA0 pointer to the outfit given, +0xA4 outfit received,
+  +0xE0 partner lost. Outfits are 56 bytes from `[0x02003FF8] + 0xFC`, 40 of them: +0 number, +1 level, +2 gender. The trade copies
+  one over the other, sets flag `0x374` + number (the clothing book) and saves.
+- **Alone:** when the connection check fails (2 or 6), the link is switched off and the received words are filled in every frame, so
+  the rest of the game's trade runs as it is. `0x85D0` makes the new outfit. The save changes in the outfit, its flag and the checksum.
+- **Nothing needs trading:** following the tailor's table `0x374714` from the two starting outfits reaches all 200. Whether every item
+  can be found was not checked.
+- Not tested: a real cable trade with this patch.
