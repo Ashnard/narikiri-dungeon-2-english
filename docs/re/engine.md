@@ -297,3 +297,20 @@ words is composed into tiles of its own with `graphics/fonts/narrow.txt`.
 - **Nothing needs trading:** following the tailor's table `0x374714` from the two starting outfits reaches all 200. Whether every item
   can be found was not checked.
 - Not tested: a real cable trade with this patch.
+
+
+## 12. Battle voices and subtitles (test build, 2026-12-23)
+
+`tools/voices.py` exports the clips to `build/voices` with a page for writing them down; `asm/subtitles.s` + `tools/subtitles.py`
+build `narikiri2_en_subtitle_test`, where every clip shows its number. Neither patch contains any of it.
+
+- **Sounds:** `0x5F90` starts sound r0 from the table `0x0CD9FC` (827 entries of 8 bytes). The voices are the one-track sounds whose
+  recording runs at 8 kHz: 263 recordings, 271 numbers from 358 to 826. Some may be effects; nobody has listened to them all.
+- **Speakers:** `0x3AE950` holds a fighter record for each outfit; its state handlers name the sounds. Lists of {state, arte} around
+  `0x2DD000-0x2E6000` tie states to artes. **Verified** for one clip: 657 plays when Cress uses Sword Rain. The rest follows from the data.
+- **Banner:** `0x25A90` (text, layer, frames, 0 top or 1 bottom) shows an arte name with the dialogue font, on the first of the pixel
+  buffer's two text lines. Subtitles use the second, palette 12, on map rows 3-4, or 15-16 while no HP and TP are shown.
+- **State** is kept in columns 30-31 of the text layer's map in RAM, outside the picture; clearing the layer ends a subtitle.
+- **Frame:** `0x518` runs once a frame outside the interrupt; its call to the upload `0x1EF8` is where subtitles are drawn.
+- Seen in the emulator: a real clip with its arte name, a banner starting during a subtitle, the results, the longest line, and a
+  dialogue box opening during a subtitle (the box wins). The last four used a forced start.
