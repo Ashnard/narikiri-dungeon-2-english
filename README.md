@@ -3,6 +3,11 @@
 An unofficial English patch for **Tales of the World: Narikiri Dungeon 2** (Game Boy Advance, Namco, 2002). The story, requests, menus,
 items, artes, monsters and title screen are all in English. Gameplay is unchanged.
 
+**Made with AI:** the translation, code and redrawn graphics are the work of Anthropic's Claude under human direction, and nobody who
+reads Japanese has reviewed them.
+
+**[Download](../../releases)** | [How to patch](#how-to-patch) | [Known limits](#known-limits) | [Report a problem](../../issues)
+
 | Japanese | English |
 |:-:|:-:|
 | ![Opening scene in Japanese](docs/screenshots/compare_story_jp.png) | ![Opening scene in English](docs/screenshots/compare_story_en.png) |
@@ -18,12 +23,17 @@ items, artes, monsters and title screen are all in English. Gameplay is unchange
 You need your own clean dump of the Japanese game (`AN9J`, 8 MiB, CRC32 `231B9FCA`,
 SHA-1 `2FEB4CFF9485C68758C1FAC847C6EB907E747A01`).
 
-1. Get **one** patch from the Releases page:
+1. Get **one** patch from the [Releases page](../../releases):
    - `narikiri2_en.bps`: the translation.
    - `narikiri2_en_qol.bps`: the translation plus the extras below.
 2. Apply it to the dump with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in a browser) or
    [Floating IPS](https://github.com/Alcaro/Flips).
 3. Play the new `.gba` file in an emulator or on a flash cartridge.
+
+| Patched game | CRC32 | SHA-1 |
+|---|---|---|
+| `narikiri2_en` | `F31166B3` | `89BCFA65F565065A12B1E58A58B432E00CAF457B` |
+| `narikiri2_en_qol` | `FB9402AE` | `466D83AB82490B15F56580DE37F73BB8D85E9A84` |
 
 In-game saves from the Japanese version load, but names stored in them stay in Japanese. Do not load its savestates.
 
