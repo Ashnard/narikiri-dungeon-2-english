@@ -49,7 +49,7 @@ class OptionalPatchTests(unittest.TestCase):
             return behind + 1, both - behind, far - both
 
         self.assertEqual(shares(self.normal), (38, 38, 13))
-        self.assertEqual(shares(self.target), (6, 6, 13))
+        self.assertEqual(shares(self.target), (16, 16, 13))
         self.assertEqual(self.target[0x7F8E2:0x7F8E4], self.source[0x7F8E2:0x7F8E4])  # walking
 
     def test_counterparts(self):

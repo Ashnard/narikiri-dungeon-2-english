@@ -299,7 +299,7 @@ words is composed into tiles of its own with `graphics/fonts/narrow.txt`.
   Vigilance (230), the two surprise attacks are possible. Outcomes, each seen by forcing it: 0 normal, 1 enemies behind the party,
   2 an enemy beyond the party (behind it when alone), 3 enemies far away. Chances in 128: walking 96, 0, 0, 32; running 39, 38, 38, 13.
   Encounters count steps, not time (`0x02001CA0`). The patch flips both tests, so the odds stay with running, and lowers the limits at
-  `0x7F8C2`, `0x7F8D4` and `0x7F8DC`: running is 103, 6, 6, 13.
+  `0x7F8C2`, `0x7F8D4` and `0x7F8DC`: running is 83, 16, 16, 13.
 - **Text:** `0x1568` waits after a letter and `0x23B8` at the end of a page; a press of A, B, L or R already ended either. Holding R now
   does too, a page staying 8 frames. Window byte +11 marks text that may not be hurried, and is respected.
 - **Trade screen:** mode `0xA3F5D`. Record: +0 own number, +4 the other's, +0xA0 pointer to the outfit given, +0xA4 outfit received,
