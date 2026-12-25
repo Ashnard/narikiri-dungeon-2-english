@@ -95,6 +95,15 @@ class ScriptTests(unittest.TestCase):
                 self.assertLessEqual(names.cells(line.split("\t")[1]), 9, line)
         self.assertGreater(found, 200)
 
+    def test_numbers_fit_their_narrow_boxes(self):
+        """One cell too many wraps the last digit and scrolls the rest away. The boxes are opened at 0x10D8C and 0xA5148."""
+        for site, width_at, keys in ((0x10D8C, 0x10D8A, ["2c3d10"]), (0xA5148, 0xA5146, ["373824", "373834", "373844", "373854"])):
+            cells, opcode = self.target[width_at:width_at + 2]
+            self.assertEqual(opcode, 0x23, hex(site))  # movs r3, #cells
+            for key in keys:
+                line = re.sub(r"%(\d)d", lambda code: "0" * int(code[1]), self.english[key].replace("\\n", "").strip())
+                self.assertLessEqual(len(line), cells, key)
+
     def test_places_bring_their_own_article(self):
         """Dialogue gets "the Dragon Maze" from the table and "the Prison" from asm/events.s, always inside a sentence."""
         dungeons, floors = [], []
