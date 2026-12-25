@@ -29,7 +29,7 @@ In-game saves from the Japanese version load, but names stored in them stay in J
 
 ## Extras in the optional patch
 
-- **Run by default** in dungeons; hold B to walk. As in the original, running can lead to surprise attacks.
+- **Run by default** in dungeons; hold B to walk. Running still risks surprise attacks, but in about 1 battle in 11 instead of 3 in 5.
 - **Quick text:** hold R to show text at once and turn pages. It stops at choices.
 - **Trade without a cable:** swap an outfit for its counterpart (such as the boy's Swordsman for the girl's) at the same level, with
   that level's basic statistics.

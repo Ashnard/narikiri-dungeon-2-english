@@ -40,6 +40,18 @@ class OptionalPatchTests(unittest.TestCase):
             self.assertEqual(self.target[offset + 1], 0xD1)
             self.assertEqual(self.target[offset], self.normal[offset])
 
+    def test_surprise_attacks_while_running(self):
+        """Three limits in ascending order share out the numbers 0 to 127."""
+        def shares(rom):
+            for at, opcode in ((0x7F8C2, 0x2C), (0x7F8D4, 0x2C), (0x7F8DC, 0x2C)):
+                self.assertEqual(rom[at + 1], opcode)  # cmp r4, #limit
+            behind, both, far = rom[0x7F8C2], rom[0x7F8D4], rom[0x7F8DC]
+            return behind + 1, both - behind, far - both
+
+        self.assertEqual(shares(self.normal), (38, 38, 13))
+        self.assertEqual(shares(self.target), (6, 6, 13))
+        self.assertEqual(self.target[0x7F8E2:0x7F8E4], self.source[0x7F8E2:0x7F8E4])  # walking
+
     def test_counterparts(self):
         table = qol.counterparts()
         self.assertEqual(len(table), qol.OUTFITS)

@@ -1,6 +1,7 @@
 """Optional conveniences (build transform; standard library only). Never part of the normal patch.
 
 - Dungeons: running is the default and holding B walks. The original walks, and runs while B is held.
+  Surprise attacks, which only happen while running, are much rarer.
 - Text: holding R shows pages at once and turns them.
 - Clothing trades: with no other console, an outfit can be traded for its counterpart.
 
@@ -75,11 +76,18 @@ state_near:
 .pool
 """
 PAGE_FRAMES = 8  # how long a finished page stays while R is held
+AMBUSH = 6       # chances in 128 for each of the two surprise attacks while running; the original has 38
+FAR = 13         # as in the original
 
 # Offset, original bytes, replacement source.
 PATCHES = (
     (0x7DAC4, "00d0", "bne 0x0807DAC8"),            # speed: B held keeps the walking speed
     (0x7F8B2, "16d0", "bne 0x0807F8E2"),            # how a battle starts: the running odds go with running, not with B
+    # A random number from 0 to 127 picks the start of a battle met while running. Up to the first limit the enemies come
+    # from behind, up to the second from both sides, up to the third they stand far away, above it all is normal.
+    (0x7F8C2, "252c", f"cmp r4, #{AMBUSH - 1}"),
+    (0x7F8D4, "4b2c", f"cmp r4, #{2 * AMBUSH - 1}"),
+    (0x7F8DC, "582c", f"cmp r4, #{2 * AMBUSH + FAR - 1}"),
     (0x156C, "28680028", "bl letter_pause"),
     (0x242C, "0c480188", "bl page_wait"),
     (0xA44B0, "e821", f"movs r1, #{RECORD}"),
