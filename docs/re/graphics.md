@@ -189,5 +189,6 @@ Drawn by the game in scratch copies of the build that swap only which entry is d
 Dragon Maze (in the place of Hunter's Woods), the other eight medallions, Use Arte and LR: Switch Info. All are clean.
 Not yet reached by normal play; Use Arte needs Julio or Caro to know an arte, then Left or Right on their artes screen.
 
-No code that loads them was found (composite hints go through `0x14E00`, single ones through `0x14CDC`): LR: Switch Info
-(hint 13), Linking... (hint 14), and Page, Next and Assign (menu entries 42, 43 and 45). They are in English anyway.
+Composite hints go through `0x14E00` (hint, x, y; the x is fixed per screen), single ones through `0x14CDC`. The trade code
+loads LR: Switch Info (hint 13, at `0xA4F58`) and Linking... (hint 14, at `0xA44E0`). No code that loads Page, Next and
+Assign (menu entries 42, 43 and 45) was found. They are in English anyway.

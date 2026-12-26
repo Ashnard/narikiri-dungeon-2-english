@@ -378,13 +378,17 @@ def hint_labels(archives, rows) -> None:
 
 # Composite hints: layout address -> (original, English) lists of (x, shape, first tile). Shape 5 is 32x8, 4 is 16x8.
 HINT_LAYOUTS = {
-    0x3A728C: ([(0, 5, 0), (20, 5, 4), (52, 5, 8)], [(0, 5, 0), (21, 5, 4)]),  # Arte Setup
-    0x3A72B0: ([(0, 5, 0), (20, 5, 4)], [(0, 5, 4), (17, 5, 0)]),  # Use Arte
-    0x3A72CC: ([(0, 5, 0), (24, 5, 4), (48, 5, 8)], [(0, 4, 0), (14, 5, 4), (46, 4, 2)]),  # LR: Character
-    0x3A72F0: ([(0, 5, 0), (24, 5, 4), (56, 5, 8)], [(0, 5, 0), (14, 5, 8), (42, 5, 4)]),  # <>: Switch Info
-    0x3A7314: ([(0, 5, 0), (24, 5, 4), (56, 4, 8)], [(0, 4, 0), (14, 5, 4)]),  # LR: Info
-    0x3A73A8: ([(0, 5, 0), (24, 5, 4)], [(0, 4, 0), (14, 5, 4)]),  # LR: Flip
-    0x3A73C4: ([(0, 5, 0), (24, 5, 4), (56, 5, 8)], [(0, 4, 0), (14, 5, 8), (42, 5, 4)]),  # LR: Switch Info
+    # The first x puts the shorter English text on the centre of the Japanese (work it out from the drawn pixels).
+    0x3A728C: ([(0, 5, 0), (20, 5, 4), (52, 5, 8)], [(12, 5, 0), (33, 5, 4)]),  # Arte Setup
+    0x3A72B0: ([(0, 5, 0), (20, 5, 4)], [(7, 5, 4), (24, 5, 0)]),  # Use Arte
+    0x3A72CC: ([(0, 5, 0), (24, 5, 4), (48, 5, 8)], [(10, 4, 0), (24, 5, 4), (56, 4, 2)]),  # LR: Character
+    0x3A72F0: ([(0, 5, 0), (24, 5, 4), (56, 5, 8)], [(11, 5, 0), (25, 5, 8), (53, 5, 4)]),  # <>: Switch Info
+    0x3A7314: ([(0, 5, 0), (24, 5, 4), (56, 4, 8)], [(16, 4, 0), (30, 5, 4)]),  # LR: Info
+    0x3A73A8: ([(0, 5, 0), (24, 5, 4)], [(12, 4, 0), (26, 5, 4)]),  # LR: Flip
+    0x3A73C4: ([(0, 5, 0), (24, 5, 4), (56, 5, 8)], [(11, 4, 0), (25, 5, 8), (53, 5, 4)]),  # LR: Switch Info
+    0x3A73E8: ([(0, 5, 0), (32, 4, 4)], [(6, 5, 0), (38, 4, 4)]),  # Linking...
+    0x3A7404: ([(0, 5, 0), (32, 5, 4), (64, 5, 8), (96, 0, 12)],
+               [(8, 5, 0), (40, 5, 4), (72, 5, 8), (104, 0, 12)]),  # SELECT: Auto ON/OFF
 }
 
 
@@ -417,10 +421,15 @@ def medal_labels(archive: Archive, rows) -> None:
         for tile in range(16):
             for i, value in enumerate(tile_pixels(raw, tile)):
                 image[tile // 4 * 8 + i // 8][tile % 4 * 8 + i % 8] = value
-        for y in range(24):  # wipe the kanji, keep the rim: everything two pixels or more inside the circle
+        old_ink = []
+        for y in range(24):  # wipe the kanji, keep the rim: the outermost pixels of the circle
             for x in range(24):
-                if (2 * x - 23) ** 2 + (2 * y - 23) ** 2 < 420:
-                    image[y][x] = disc
+                inside = image[y][x] and all(image[y + b][x + a] for a, b in ((-1, 0), (1, 0), (0, -1), (0, 1))
+                                             if x + a >= 0 and y + b >= 0)
+                if (2 * x - 23) ** 2 + (2 * y - 23) ** 2 < 420 or inside and 0 < x < 23 and 0 < y < 23:
+                    old_ink.append((x, y))
+        for x, y in old_ink:
+            image[y][x] = disc
         rows_ = icons[name]
         ink = {(x + 4, y + 4) for y, row in enumerate(rows_) for x, cell in enumerate(row) if cell == "#"}
         paint(image, ink, ink_colour, edge, False, f"medal {name}")
@@ -454,12 +463,14 @@ def screen_labels(archive: Archive, rows) -> None:
     wanted = {}  # (screen, cell) -> pixels as displayed
     for key, _, text in rows:
         number, box = key.split(":")
+        box, _, nudge = box.partition(">")
+        right, down = (int(value) for value in nudge.split(",")) if nudge else (0, 0)
         number, start = int(number), box.endswith("l")
         x0, y0, width, height = (int(value) for value in box.rstrip("l").split(","))
         ink, size = font.draw(text)
         image = blank(width, height, -1)
         at = 2 if start else (width - size) // 2
-        paint(image, shift(ink, at, (height - 10) // 2 + 1), 13, 14, True, f"screen {key} {text}")
+        paint(image, shift(ink, at + right, (height - 10) // 2 + 1 + down), 13, 14, True, f"screen {key} {text}")
         for y in range(height):
             for x in range(width):
                 sx, sy = x0 + x, y0 + y

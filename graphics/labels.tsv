@@ -59,10 +59,10 @@ medal	56	雷	lightning
 medal	57	光	light
 medal	58	闇	dark
 medal	67	元	elemental
-# screen: tilemap index:x,y,width,height of the area cleared and centred (l = left-aligned) in screen pixels
+# screen: tilemap index:x,y,width,height of the area cleared and centred (l = left-aligned) in screen pixels; >x,y moves the letters clear of the hand cursor
 screen	5:2,2,60,12	じゅつ・わざ	Artes
 screen	5:2,18,60,12	アイテム	Items
-screen	5:2,34,60,12	ふく	Clothing
+screen	5:2,34,60,12>2,0	ふく	Clothing
 screen	5:2,50,60,12	ステータス	Status
 screen	5:2,66,60,12	たいれつ	Order
 screen	5:2,82,60,12	さくせん	Strategy
@@ -76,17 +76,17 @@ screen	9:2,34,60,12	どうぐ	Items
 screen	9:2,50,60,12	たべもの	Food
 screen	9:2,66,60,12	ルーツほか	Roots etc.
 screen	9:2,82,60,12	つける	Equip
-screen	9:2,98,60,12	はずす	Remove
-screen	11:2,2,60,12	きがえ	Change
+screen	9:2,98,60,12>2,0	はずす	Remove
+screen	11:2,2,60,12>2,0	きがえ	Change
 screen	11:2,18,60,12	かくにん	View
 screen	13:2,8,44,16	たいき	Bench
 screen	13:50,8,188,16	せんとうさんか	In Battle
-screen	15:8,8,220,16l	モンスターずかん	Monster Book
-screen	15:8,24,220,16l	なりきりずかん	Clothing Book
-screen	15:8,40,220,16l	キャラクターめいかん	Character Book
-screen	15:8,56,220,16l	せんとうモード	Battle Mode
-screen	15:8,72,220,16l	メッセージスピード	Message Speed
-screen	15:8,88,220,16l	ボタンせってい	Button Config
+screen	15:8,8,220,16l>2,2	モンスターずかん	Monster Book
+screen	15:8,24,220,16l>2,2	なりきりずかん	Clothing Book
+screen	15:8,40,220,16l>2,2	キャラクターめいかん	Character Book
+screen	15:8,56,220,16l>2,2	せんとうモード	Battle Mode
+screen	15:8,72,220,16l>2,2	メッセージスピード	Message Speed
+screen	15:8,88,220,16l>2,2	ボタンせってい	Button Config
 screen	16:2,26,60,12	かう	Buy
 screen	16:2,42,60,12	うる	Sell
 screen	16:2,58,60,12	やめる	Quit
@@ -94,16 +94,16 @@ screen	17:2,2,60,20	かう	Buy
 screen	17:2,26,60,12	どうぐ	Items
 screen	17:2,42,60,12	たべもの	Food
 screen	17:2,58,60,12	アクセサリー	Accessory
-screen	17:2,74,60,12	ルーツほか	Roots etc.
+screen	17:2,74,60,12>-1,0	ルーツほか	Roots etc.
 screen	18:2,2,60,20	うる	Sell
 screen	18:2,26,60,12	どうぐ	Items
 screen	18:2,42,60,12	たべもの	Food
 screen	18:2,58,60,12	アクセサリー	Accessory
-screen	18:2,74,60,12	ルーツほか	Roots etc.
+screen	18:2,74,60,12>-1,0	ルーツほか	Roots etc.
 screen	19:2,26,60,12	かう	Buy
 screen	19:2,42,60,12	うる	Sell
 screen	19:2,58,60,12	ふくへんか	Tailor
-screen	19:2,74,60,12	きがえ	Change
+screen	19:2,74,60,12>2,0	きがえ	Change
 screen	21:2,66,236,20	つうしんする	Connect
 screen	21:2,90,236,20	やめる	Quit
 # battle: command menu row; letters that fall in the same tile are shared

@@ -44,7 +44,7 @@ nobody:
     ldr r3, =GAME_PRINT
     bl call_r3
     movs r0, r4
-    movs r1, #0x78
+    movs r1, #0xC4              ; right of the word Connect, which the balloons would half cover
     movs r2, #0x50
     ldr r3, =GAME_YES_NO
     bl call_r3

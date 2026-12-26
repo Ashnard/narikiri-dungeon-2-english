@@ -5,3 +5,10 @@
 - [x] Name entry: typed lowercase letters were thinner than capitals and unevenly spaced ("Fi nn"). Our fault: fixed in `asm/names.s`; a letter by itself uses the font of the letter grid.
 - [x] Main menu: the Gald box showed only the last digit of the amount. Our fault: "Gald" is one cell longer than ガルド, so the line wrapped. Fixed in `2c3d10`; a test checks the box.
 - [x] Trade screen: the outfit's statistics wrapped and scrolled HP, TP and Attack away. Same cause; fixed in `373824`-`373854`.
+- [x] Menus: the hand cursor covered the corner of a few green labels (Change, Remove, Clothing, the Config list, "Roots etc."). Our fault: longer words than the Japanese. Moved 1 to 4 pixels in `graphics/labels.tsv`.
+- [x] Trade, Quest and Equip screens: numbers and labels were out of line. Fixed in `373824`-`373854`, `2c4324` and `2c3df0`; a test checks the trade box.
+- [x] Lines with a monster's name: "so much Grizzly" and the like read wrongly. Now "so many", which suits any name. "This Dance Shoes" is fixed in one line; "this" before an item with a plural name can still appear in others, because the game cannot adjust it.
+- [x] Element icons: a few pixels of the kanji were left at the rim. Fixed in `medal_labels`; all nine icons checked.
+- [x] Optional patch: the Yes and No balloons of the trade without a cable half covered "Connect". They now stand to its right.
+- [x] The green tabs "Change", "Remove" and "Clothing" stand 2 pixels right of centre: centred, the hand cursor covers their first letter; moved 4 pixels, they looked crooked.
+- [x] Button hints made of several pieces ("LR: Info", "Arte Setup", "SELECT: Auto ON/OFF"...) stood 6 to 16 pixels left of centre, because the English is shorter. All nine now share the centre of the Japanese (`HINT_LAYOUTS`).

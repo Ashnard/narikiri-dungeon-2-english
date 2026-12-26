@@ -32,8 +32,8 @@ SHA-1 `2FEB4CFF9485C68758C1FAC847C6EB907E747A01`).
 
 | Patched game | CRC32 | SHA-1 |
 |---|---|---|
-| `narikiri2_en` | `F31166B3` | `89BCFA65F565065A12B1E58A58B432E00CAF457B` |
-| `narikiri2_en_qol` | `FB9402AE` | `466D83AB82490B15F56580DE37F73BB8D85E9A84` |
+| `narikiri2_en` | `4A2E43A1` | `2ADE777D7E83FBC7079BCE3B9D1B906C0BEA8D85` |
+| `narikiri2_en_qol` | `F81ADBF8` | `F2BCFC22D1B9E6AFBF5BE33D08262ED7F44CC387` |
 
 In-game saves from the Japanese version load, but names stored in them stay in Japanese. Do not load its savestates.
 

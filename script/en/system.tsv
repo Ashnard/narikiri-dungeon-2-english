@@ -12,10 +12,10 @@ id	en
 2c4808	 outfit made!
 2c3ad4	%0t%lSet the text display speed.
 2c3dd4	%0t: equip this accessory.
-2c3df0	\n  Wearing \s
+2c3df0	\n Gear \s
 2c4034	Use Inspect Eye or a Magic Lens to find out its weak point, right?
 2c4158	The Elder told us to go check on the townspeople, remember?
-2c4324	%0tQuests Accepted: %4d\nQuests Completed: %4d%k
+2c4324	%0tQuests Received: %4d\nQuests Cleared:  %4d%k
 2c44e0	Play Time     %3d:0%1d
 2c44f8	Play Time     %3d:%2d
 # Behind an arte's description: TP cost, then its elements.

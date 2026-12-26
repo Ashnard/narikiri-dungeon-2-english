@@ -463,10 +463,11 @@ id	en
 3737a8	%lChoose the clothes to trade.
 3737c8	%lYou can't choose the clothes you're wearing.
 3737e4	%lIs this all right?
-373824	Attack  %4d\n
-373834	Defense %4d\n
-373844	Wisdom  %4d\n
-373854	Agility %4d
+# %h%h ends the word without the rule "a cell a letter before two spaces": the numbers must end in cell 11, under HP and TP.
+373824	Attack%h%h   %4d\n
+373834	Defense%h%h   %4d\n
+373844	Wisdom%h%h   %4d\n
+373854	Agility%h%h    %4d
 373864	Artes 1/2
 373874	Artes 2/2
 374034	%0tSave your clear data?

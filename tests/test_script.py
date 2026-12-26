@@ -101,8 +101,12 @@ class ScriptTests(unittest.TestCase):
             cells, opcode = self.target[width_at:width_at + 2]
             self.assertEqual(opcode, 0x23, hex(site))  # movs r3, #cells
             for key in keys:
-                line = re.sub(r"%(\d)d", lambda code: "0" * int(code[1]), self.english[key].replace("\\n", "").strip())
-                self.assertLessEqual(len(line), cells, key)
+                line = re.sub(r"%(\d)d", lambda code: "0" * int(code[1]), self.english[key].strip())
+                word, ended, rest = line.partition("%h%h")
+                size = names.cells(word) + len(rest) if ended else len(line)
+                self.assertLessEqual(size, cells, key)
+                if ended:
+                    self.assertEqual(size, 11, f"{key}: not under HP and TP")
 
     def test_places_bring_their_own_article(self):
         """Dialogue gets "the Dragon Maze" from the table and "the Prison" from asm/events.s, always inside a sentence."""
