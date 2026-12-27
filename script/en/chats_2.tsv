@@ -139,7 +139,7 @@ id	en
 32a404	What is it, Chal?
 32a414	S-So long as you understand!
 32a434	Do forgive my discourtesy...
-32a448	No, pardon me. How rude of me to such an illustrious knight...
+32a448	No, pardon me. How rude I was to such an illustrious knight...
 32a46c	Heh, that's true...
 32a480	Hm? What is it, Chaltier?
 32a4a0	What did you say?!! Are you making fun of me?!
@@ -148,7 +148,7 @@ id	en
 32a530	Hey, you! I have not seen you around before.
 32ad24	Heheheh, thank you... Now I can fight with peace of mind, too.
 32ad50	That's right! We can't just rely on you to save us forever!
-32ad8c	Next time, we'll be the ones to save you, Woodrow!
+32ad8c	Next time, we'll be the ones to save you, Garr!
 32adb8	@LI see... So perhaps that's why my father permitted me to travel...
 32adec	That means thinking as one of the people...
 32ae18	What do the people need in order to live in peace?
@@ -160,7 +160,7 @@ id	en
 32aee0	Thank you for saving us so many times.
 32af0c	@LHow is it? Have you grown used to battle?
 32af2c	Hm? Oh, it's you two...
-32af48	Hiya, Woodrow!
+32af48	Hiya, Garr!
 32b08c	It's nothing... Come, let's drink.
 32b0ac	@L(Is it because he's so young that he doesn't realize...?)
 32b0d8	@LHeheheh... I suspect more people await your return than you realize.
@@ -176,15 +176,15 @@ id	en
 32b28c	@LThat's quite impressive for someone so young!
 32b2b0	From what I've heard, you're a king.
 32b47c	@LBut wow, look at them long legs... Chelsea sure is picky about looks...
-32b4b8	Curse you, Woodrow!
+32b4b8	Curse you, Garr!
 32b4d0	What are you sayin'?! It's not a man's looks, it's his heart!
 32b500	@LBesides, you've got no chance with legs like those!
-32b530	@LChelsea only has eyes for Woodrow!
+32b530	@LChelsea only has eyes for Garr!
 32b55c	Forget it, Nick!
 32b574	N-No, it's nothin' at all!
 32b59c	Yo, Nick! What was that about Chelsea?
 32b5cc	Ahh... My darlin' Chelsea...
-32b5f4	Let's go, Woodrow!
+32b5f4	Let's go, Garr!
 32b614	See you later, Nick♪
 32b62c	Yes, thank you.
 32b640	Comin' right up! Much obliged!
@@ -205,7 +205,7 @@ id	en
 32dd18	So what if we do?!
 32dd30	Hah! Relying on those clothes... How pathetic!
 32dd68	Hold it, hold it~!
-32df3c	You're so cool, Kongman!
+32df3c	You're so cool, Khang!
 32df64	Why, you! Rutee! Get back here!
 32df88	@LKeep that up, and all the girls will run away!
 32dfb8	Even your brain is made of muscle!
@@ -215,27 +215,27 @@ id	en
 32e064	What was that song?
 32e078	It's the best! That song is perfect for me!
 32e0a0	How was that? Cool, huh?!
-32e0bc	@L...our Kongmaaan♪
+32e0bc	@L...our Khaaang♪
 32e0d8	@LThe invincible hero...♪
-32e0f8	@L♪ Mighty Kong, Kong, Kong!
-32e124	@L"Kongman, the Invincible Hero"! Words and music by Jean!
-32e15c	@LI'm Kongman's biggest fan, after all!
+32e0f8	@L♪ Bruiser Khang, Khang, Khang!
+32e124	@L"Khang, the Invincible Hero"! Words and music by Jean!
+32e15c	@LI'm Khang's biggest fan, after all!
 32e188	Heheh! Don't worry!
 32e19c	What?! If it's a weird song, you'll be sorry!
-32e1c0	Hey, listen to this! I made up a song about you, Kongman!
-32e1f4	Gahahahaha!@S\nI am Kongman! The strongest man alive!
-32e228	Oh! It's Kongman! He's so cool!!
+32e1c0	Hey, listen to this! I made up a song about you, Khang!
+32e1f4	Gahahahaha!@S\nI am Khang! The strongest man alive!
+32e228	Oh! It's Khang! He's so cool!!
 32e3f8	Hey! Get back here, you!
 32e414	News spoils if you let it sit! Ohoho! Everybody, listen~!
 32e44c	Hey! It's your fault for running your mouth...
-32e474	And another scoop! Kongman gets dumped by Mint!
+32e474	And another scoop! Khang gets dumped by Mint!
 32e4a8	Aw, come on, missy! Don't be like that!
 32e4d0	Um... I'm... in a hurry...
 32e4f0	Don't lump me in with some run-of-the-mill chump!!
 32e528	So even a fighting champion is no different from any other guy...
 32e55c	Wh-Who are you?!
 32e570	@LI have to go tell everybody right now!
-32e594	I saw that! Kongman tries to pick up a girl!
+32e594	I saw that! Khang tries to pick up a girl!
 32e5bc	I'm sorry. Um, I'm not very hungry...
 32e5ec	The sweet wine of victory calls for a beautiful lady, don't you think?
 32e610	Huh? You mean me?
@@ -285,7 +285,7 @@ id	en
 32f93c	@LSongs are something people need!
 32f95c	Courage in the midst of battle, cheer in times of sorrow...
 32f98c	Because songs never die out, no matter how fierce the flames of war!
-32f9b4	Heheh, you really like songs, don't you, Johnny? Why's that?
+32f9b4	Heheh, you really like songs, don't you, Karyl? Why's that?
 32f9e4	Hey, baby! Aren't songs great?!
 32fb30	How am I supposed to understand that...?
 32fb54	@LTch. Nothing but hard questions...
@@ -323,7 +323,7 @@ id	en
 3302e8	Sounds fun! I never back down from...
 330304	Fight me!
 330318	@LI hear you're pretty strong!
-33033c	I'm Kongman! The strongest man in the world!
+33033c	I'm Khang! The strongest man in the world!
 330360	Yeah, that's me.
 33036c	Hey, you! Are you Reid Hershel?
 330390	Ahh, I'm hungry...
@@ -396,7 +396,7 @@ id	en
 3318b0	Um, for me, it has to be Cress...
 3318d0	Hey, hey, which of the boys do you think is the coolest?
 331aac	No way?! He fainted standing up!
-331ad0	Excuse me? Kongman?
+331ad0	Excuse me? Khang?
 331ae8	Wow! He really didn't dodge...
 331b0c	Here I go! Triple Blossom!!
 331b20	I don't even need to dodge!!

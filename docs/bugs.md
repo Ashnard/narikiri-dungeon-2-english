@@ -12,3 +12,6 @@
 - [x] Optional patch: the Yes and No balloons of the trade without a cable half covered "Connect". They now stand to its right.
 - [x] The green tabs "Change", "Remove" and "Clothing" stand 2 pixels right of centre: centred, the hand cursor covers their first letter; moved 4 pixels, they looked crooked.
 - [x] Button hints made of several pieces ("LR: Info", "Arte Setup", "SELECT: Auto ON/OFF"...) stood 6 to 16 pixels left of centre, because the English is shorter. All nine now share the centre of the Japanese (`HINT_LAYOUTS`).
+- [x] Magic Lens enemy info: the element icons shared a line with the labels, so the Fire icon touched the "t" in "Resist". The battle font atlas tiles BB-C2 now use the small-font icons with a blank bottom row, and the labels sit one line above their icons; a test checks the gap.
+- [x] Visual review dialogue fixes (7 lines): "dress up like that" (315ca0), "there are hamburgers" (3494b8), "Hweel" spelling (33a978), "No, no!" instead of French "Non, non!" (31e8e4, 31f11c), "tradespeople" (325c7c) and "How rude I was to such an illustrious knight" (32a448).
+- [x] Visual review page-break fixes (6 lines): rewrapped or shortened dialogue that ended on a stub last line under six characters (314a6c, 314f0c, 315b8c, 31f040, 325844, 325a60).

@@ -32,7 +32,7 @@ Every entry is an official English Tales spelling or our own translation of the 
 | ルーティ | Rutee | | Destiny, official | |
 | リオン | Leon | | Destiny, official | |
 | フィリア | Philia | | Destiny, official | |
-| ウッドロウ | Woodrow | | Destiny; Woodrow Kelvin, as in the PS2 version (D19) | Garr |
+| ウッドロウ | Garr | | Destiny, Garr Kelvin (D23) | Woodrow |
 | リッド | Reid | | Eternia, official | |
 | ファラ | Farah | | Eternia, official | |
 | キール | Keele | | Eternia, official | |
@@ -44,8 +44,8 @@ Every entry is an official English Tales spelling or our own translation of the 
 | マリアン | Marian | | Destiny | |
 | チェルシー | Chelsea | | Destiny; Chelsea Torn | |
 | マリー | Mary | | Destiny; Mary Argent | |
-| コングマン | Kongman | | Destiny; Mighty Kongman, as in the PS2 version (D19) | Khang, Bruiser |
-| ジョニー | Johnny | | Destiny; Johnny Shiden, as in the PS2 version (D19) | Karyl |
+| コングマン | Khang | | Destiny, Bruiser Khang in the profile (D23) | Kongman |
+| ジョニー | Karyl | | Destiny, Karyl Sheeden (D23) | Johnny |
 | フォッグ | Max | | Eternia; アレ = whatsit, whatchamacallit; name of the English release (D18) | Fog |
 | チャット | Chat | | Eternia | |
 | レイス | Ras | | Eternia; Rassius Fomalhaut | |
@@ -53,18 +53,19 @@ Every entry is an official English Tales spelling or our own translation of the 
 | セルシウス / オーディン | Celsius / Odin | | bosses | |
 
 Full names: Cress Albane, Mint Adenade, Chester Burklight, Claus F. Lester, Arche Klein, Suzu Fujibayashi, Stahn Aileron,
-Rutee Katrea, Leon Magnus, Philia Philis, Woodrow Kelvin, Reid Hershel, Farah Oersted, Keele Zeibel.
+Rutee Katrea, Leon Magnus, Philia Felice, Garr Kelvin, Reid Hershel, Farah Oersted, Keele Zeibel.
 
 Our own names for minor people: explorers Al, Saul, Lloyd, Karl, Mark; miners Leck, Clay, Jeff, Sam, Colin; hunters Harry,
 Ross, Ralph, Sims, Danny; the monster ベンジャミンちゃん = Benjamin. Goddesses: Ciel (Past), Stella (Present, disguised as
 Stevia), Ada (Future).
 
 Voices: Polpol says "ya", "yer" and "ain't" but keeps "-ing" and "and"; "you two" stays. Swindell and Nick drop the g ("nothin'", "an'")
-and say "ya" and "ain't" but "your" and "you're"; Nick calls his father "Pops" to his face and "my dad" to others. Kongman boasts with
+and say "ya" and "ain't" but "your" and "you're"; Nick calls his father "Pops" to his face and "my dad" to others. Khang boasts with
 "you" and "-ing", no "ain't". Stevia ends lines with "~!". Meredy calls herself Meredy and uses no contractions. Leonis and Suzu are
 formal, without contractions. The Elder is old-fashioned but uses contractions ("Ho ho ho. It's quite all right..."). Thanatos is
-childlike and says "Mama". Mint, Philia and Sister Mil speak of "the heavens", not "God". Meredy's バイバ / ワイール = Baiba / Hweel.
-Fixed phrases: えへへ = Heheh; アイアイサー = Aye aye, sir!; 緑のおかっぱ頭 = green bobbed hair.
+childlike and says "Mama". Preserve direct references to God in prayers and blessings. Meredy's バイバ / ワイール = Baiba / Hweel.
+Stretched vowels (Nooo, Waaah, eeeverybody) render elongated Japanese vowels; the dialect spelling "ya'll" means "you'll" in
+rustic voices. Fixed phrases: えへへ = Heheh; アイアイサー = Aye aye, sir!; 緑のおかっぱ頭 = green bobbed hair.
 
 ## Places
 From the map label graphics; the exact strings are in `graphics/labels.tsv`.
@@ -109,6 +110,8 @@ From the map label graphics; the exact strings are in `graphics/labels.tsv`.
 | レグニア騎士団 | Regnia Knights | | | |
 | 赤・青・緑・黄晶石 | Red, Blue, Green, Yellow Crystal | | Fire, Water, Wind, Earth | |
 | 裂空斬 / 三散華 | Tempest / Triple Blossom | | artes | |
+| 雷神剣 / 冥空斬翔剣 / 次元斬 | Lightning Blade / Dark Blade / Distortion Blade | | 雷神拳 is Thunder God Fist | |
+| ウィス | WHIS | | Eternia card game, 賭けウィス means playing WHIS for money | |
 | モリュウ | Moreau | | Destiny | |
 | リーネ | Lienea | | Stahn's village | |
 | シルエシカ | Shileska | | Eternia; spelling of the English release, as listed by the Aselia wiki | Sylesica |

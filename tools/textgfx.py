@@ -558,6 +558,34 @@ def battle_labels(rows, source, rom, log) -> None:
         log.put(rom, BATTLE_ROWS + key * 32, row, f"gfx.battle.row{key}")
 
 
+def lens_font(source, rom, log, glyphs):
+    # BG2 has its own 8bpp copy of small-font tiles F8-FF at BB-C2.
+    start, end = 0x71FDD0, 0x721CF2
+    atlas = bytearray(decompress(source[start:end]))
+    if len(atlas) != 240 * 64:
+        raise GraphicsError("Unexpected battle font size")
+    for tile, name in enumerate(SMALL_SIGNS, 0xBB):
+        rows = glyphs[name]
+        # The next label starts on scanline 0. Keep the bottom outline of
+        # full-height signs but drop one inner row so the two cannot join.
+        if "#" in rows[-1]:
+            rows = [*rows[:6], rows[-1], "........"]
+        atlas[tile * 64:(tile + 1) * 64] = bytes(
+            0xAF if cell == "#" else 0xA1 for row in rows for cell in row)
+    stream = compress(bytes(atlas), RL)
+    if len(stream) > end - start or decompress(stream) != atlas:
+        raise GraphicsError("Battle font does not fit or round-trip")
+    log.put(rom, start, stream, "gfx.font.lens")
+
+    # The window has 13 inner columns. Put each label one line above
+    # its icons so even an eight-element mask fits in columns 6-13.
+    for addr, old, new in ((0x25F56, 3, 2), (0x25F76, 5, 4), (0x25F98, 7, 6),
+                           (0x25F68, 7, 6), (0x25F8A, 5, 6), (0x25FAA, 5, 6)):
+        if source[addr] != old:
+            raise GraphicsError(f"Unexpected Lens coordinate at {addr:X}")
+        log.put(rom, addr, bytes([new]), f"gfx.lens.coord.{addr:X}")
+
+
 def small_font(source, rom, log) -> None:
     """Bold lowercase and element signs for the 8x8 menu font; every other glyph is left as it was."""
     start, end = SMALL_FONT
@@ -575,6 +603,7 @@ def small_font(source, rom, log) -> None:
     if len(stream) > end - start or decompress(stream) != font:
         raise GraphicsError(f"small font: {len(stream)} bytes, room for {end - start}")
     log.put(rom, start, stream, "gfx.font.small")
+    lens_font(source, rom, log, glyphs)
 
 
 def apply(rom: bytearray, log) -> None:

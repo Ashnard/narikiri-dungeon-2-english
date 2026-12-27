@@ -33,11 +33,29 @@ class TextGraphicsTests(unittest.TestCase):
                    (0x15B8, 0x16DC), (0x1710, 0x1724), (0x7FC000, 0x800000),  # variable-width text
                    (0x2C23B8, 0x2C2480), (0x3768F8, 0x3800B4), (0x380AC4, 0x380D34), (0x380F08, 0x389000),
                    (0x3A728C, 0x3A7428), (0x3A7ADC, 0x3AD8F0), (0x3AFF88, 0x3B0008), (0x6D7CBC, 0x6D83BC)]
+        allowed.append((0x71FDD0, 0x721CF2))
+        allowed.extend((a, a + 1) for a in (0x25F56, 0x25F76, 0x25F98, 0x25F68, 0x25F8A, 0x25FAA))
         for offset, _, data, by in self.log.entries:
             if by.split(".")[0] in ("events", "names", "text"):
                 continue  # tests/test_script.py
             self.assertTrue(any(low <= offset and offset + len(data) <= high for low, high in allowed),
                             f"{by} at 0x{offset:X}")
+
+    def test_lens_uses_small_font_icons_and_preserves_other_tiles(self):
+        old, new = (decompress(r[0x71FDD0:0x721CF2]) for r in (self.source, self.target))
+        self.assertEqual(old[:187 * 64], new[:187 * 64])
+        self.assertEqual(old[195 * 64:], new[195 * 64:])
+        for rom, atlas in ((self.source, old), (self.target, new)):
+            font = decompress(rom[slice(*textgfx.SMALL_FONT)])
+            for i in range(8):
+                pixels = textgfx.tile_pixels(font, 248 + i)
+                icon = atlas[(187 + i) * 64:(188 + i) * 64]
+                expected = bytes(0xAF if p else 0xA1 for p in pixels)
+                if rom is self.target:
+                    self.assertEqual(icon[-8:], b"\xa1" * 8, textgfx.SMALL_SIGNS[i])
+                    if i in (0, 3, 7):  # Elemental, Lightning and Fire use all eight rows in menus.
+                        expected = expected[:48] + expected[56:] + b"\xa1" * 8
+                self.assertEqual(icon, expected)
 
     def test_every_other_resource_is_unchanged(self):
         replaced = {int(by.split(".")[1], 16): set() for *_, by in self.log.entries
