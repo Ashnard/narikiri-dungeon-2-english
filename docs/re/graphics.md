@@ -176,7 +176,14 @@ Implemented in `tools/textgfx.py`; the words are in `graphics/labels.tsv`. `tool
   and above exist and are left alone. Tile 510 is the blank tile the code uses.
 - **Composite hints** load several resources and place them through a layout (`HINT_LAYOUTS`). English word order needs only
   layout changes, no code changes. The right half of resource 36 holds the end of "Character".
-- **Element medallions** 51-58 and 67 were kanji and are now pictures.
+- **Element medallions** 51-58 and 67 use the 16×16 art in `graphics/icons.txt`, centered at (4,4)
+  inside 24px discs. The original palettes, rim and transparency remain. The v1.1-beta art comes from
+  the Narikiri 3 translation's elements.py with a new Ice snowflake for 55. None of the 142 Monster
+  Book entries displayed Ice. To preview it in Mesen, run menu_lists.lua in monsters mode with
+  book_ice.lua, which temporarily substitutes entry 55 for Water (52) in emulator memory.
+- **Magic Lens** uses the separate 7×7 color art in `graphics/lens.txt` for tiles BB-C2 of the
+  RL sheet at 0x71FDD0. The blank right column and bottom row separate adjacent signs and labels.
+  The small menu font remains monochrome. Origin, Thunder and Aqua map to elemental, lightning and water.
 - **Battle commands:** 12 tiles at sprites 6-17, four rows at `0x3AFF88`; sprite 5 is the dark backing disc.
 - **Small font:** lowercase Latin exists at tiles `0x51..0x6A` and was redrawn bold. Tiles `0xF8..0xFF` hold eight kanji
   element signs (no reference found; `0xFD` read as water). None of the 191 staff-roll lines uses a redrawn tile.

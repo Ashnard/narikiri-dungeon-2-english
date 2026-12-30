@@ -24,9 +24,11 @@ SMALL_FONT = (0x0CA3F4, 0x0CABC4)
 SMALL_SIGNS = ("elemental", "dark", "light", "lightning", "earth", "water", "wind", "fire")  # tiles F8-FF
 # 8x8 repeat of the parchment behind menu text, phase-locked to the screen (sampled from the blank screen 14).
 TEXTURE_AT = (14, 16, 16)
-# medallion -> (disc colour, ink, ink edge) from the original pieces
-MEDAL_COLOURS = {51: (13, 10, 11), 52: (6, 3, 5), 53: (1, 3, 2), 54: (10, 7, 9), 55: (14, 13, 11),
-                 56: (7, 4, 5), 57: (8, 9, 11), 58: (15, 8, 6), 67: (15, 8, 6)}
+# Light, midtone and shadow in each original sprite palette.
+MEDAL_COLOURS = {51: (13, 11, 14), 52: (6, 3, 4), 53: (1, 2, 3), 54: (10, 9, 7), 55: (14, 11, 13),
+                 56: (7, 8, 5), 57: (8, 9, 11), 58: (15, 6, 8), 67: (15, 6, 8)}
+LENS_COLOURS = {".": 0xA1, "#": 0xAF, "s": 0xB1, "y": 0xAB,
+                "c": 0xAE, "g": 0xB3, "r": 0xA9, "b": 0xAA}
 
 
 class GraphicsError(ValueError):
@@ -411,28 +413,33 @@ def answer_labels(archive: Archive, rows) -> None:
         archive.replace(int(key), pieces_bytes(image, [(0, 32)]))
 
 
+def element_art(filename, names, size, colours):
+    art = load_pictures(SOURCES / filename)
+    if set(art) != set(names):
+        raise GraphicsError(f"{filename}: unexpected element set")
+    for name, rows in art.items():
+        if [len(row) for row in rows] != [size] * size or set("".join(rows)) - set(colours):
+            raise GraphicsError(f"{filename}: invalid {size}x{size} artwork for {name}")
+    return art
+
+
 def medal_labels(archive: Archive, rows) -> None:
-    icons = load_pictures(SOURCES / "icons.txt")
+    icons = element_art("icons.txt", (*SMALL_SIGNS, "ice"), 16, ".+#")
     for key, _, name in rows:
         index = int(key)
-        disc, ink_colour, edge = MEDAL_COLOURS[index]
+        palette = dict(zip(".+#", MEDAL_COLOURS[index]))
+        art = icons[name]
         raw = archive.read(index)
         image = blank(32, 32)
         for tile in range(16):
             for i, value in enumerate(tile_pixels(raw, tile)):
                 image[tile // 4 * 8 + i // 8][tile % 4 * 8 + i % 8] = value
-        old_ink = []
-        for y in range(24):  # wipe the kanji, keep the rim: the outermost pixels of the circle
-            for x in range(24):
-                inside = image[y][x] and all(image[y + b][x + a] for a, b in ((-1, 0), (1, 0), (0, -1), (0, 1))
-                                             if x + a >= 0 and y + b >= 0)
-                if (2 * x - 23) ** 2 + (2 * y - 23) ** 2 < 420 or inside and 0 < x < 23 and 0 < y < 23:
-                    old_ink.append((x, y))
-        for x, y in old_ink:
-            image[y][x] = disc
-        rows_ = icons[name]
-        ink = {(x + 4, y + 4) for y, row in enumerate(rows_) for x, cell in enumerate(row) if cell == "#"}
-        paint(image, ink, ink_colour, edge, False, f"medal {name}")
+        # All shades are opaque. Keep the transparent pixels and one-pixel rim.
+        for y in range(1, 23):
+            for x in range(1, 23):
+                if all((image[y][x], image[y-1][x], image[y+1][x], image[y][x-1], image[y][x+1])):
+                    symbol = art[y-4][x-4] if 4 <= x < 20 and 4 <= y < 20 else art[0][0]
+                    image[y][x] = palette[symbol]
         archive.replace(index, pieces_bytes(image, [(0, 32)]))
 
 
@@ -558,20 +565,16 @@ def battle_labels(rows, source, rom, log) -> None:
         log.put(rom, BATTLE_ROWS + key * 32, row, f"gfx.battle.row{key}")
 
 
-def lens_font(source, rom, log, glyphs):
-    # BG2 has its own 8bpp copy of small-font tiles F8-FF at BB-C2.
+def lens_font(source, rom, log):
+    # BG2 has its own 8bpp tiles. Leave a blank row and column between signs.
+    glyphs = element_art("lens.txt", SMALL_SIGNS, 7, LENS_COLOURS)
     start, end = 0x71FDD0, 0x721CF2
     atlas = bytearray(decompress(source[start:end]))
     if len(atlas) != 240 * 64:
         raise GraphicsError("Unexpected battle font size")
     for tile, name in enumerate(SMALL_SIGNS, 0xBB):
-        rows = glyphs[name]
-        # The next label starts on scanline 0. Keep the bottom outline of
-        # full-height signs but drop one inner row so the two cannot join.
-        if "#" in rows[-1]:
-            rows = [*rows[:6], rows[-1], "........"]
         atlas[tile * 64:(tile + 1) * 64] = bytes(
-            0xAF if cell == "#" else 0xA1 for row in rows for cell in row)
+            LENS_COLOURS[cell] for row in (*glyphs[name], ".......") for cell in row + ".")
     stream = compress(bytes(atlas), RL)
     if len(stream) > end - start or decompress(stream) != atlas:
         raise GraphicsError("Battle font does not fit or round-trip")
@@ -603,7 +606,6 @@ def small_font(source, rom, log) -> None:
     if len(stream) > end - start or decompress(stream) != font:
         raise GraphicsError(f"small font: {len(stream)} bytes, room for {end - start}")
     log.put(rom, start, stream, "gfx.font.small")
-    lens_font(source, rom, log, glyphs)
 
 
 def apply(rom: bytearray, log) -> None:
@@ -629,3 +631,4 @@ def apply(rom: bytearray, log) -> None:
         archive.write(rom, log)
     battle_labels(rows["battle"], source, rom, log)
     small_font(source, rom, log)
+    lens_font(source, rom, log)

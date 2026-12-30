@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1-beta
+
+- Magic Lens now shows eight colored elemental signs in battle.
+- The Monster Book uses shaded medallions matching the Narikiri Dungeon 3 translation. The unused Ice disc has a new snowflake design.
+- Both patches keep the same enemy attributes and gameplay as their v1.0 counterparts.
+
 ## v1.0
 
 Both patches include the following changes since v1.0-beta.

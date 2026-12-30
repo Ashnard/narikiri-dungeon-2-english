@@ -41,21 +41,35 @@ class TextGraphicsTests(unittest.TestCase):
             self.assertTrue(any(low <= offset and offset + len(data) <= high for low, high in allowed),
                             f"{by} at 0x{offset:X}")
 
-    def test_lens_uses_small_font_icons_and_preserves_other_tiles(self):
+    def test_lens_has_coloured_icons_with_clear_spacing_and_preserves_other_tiles(self):
         old, new = (decompress(r[0x71FDD0:0x721CF2]) for r in (self.source, self.target))
         self.assertEqual(old[:187 * 64], new[:187 * 64])
         self.assertEqual(old[195 * 64:], new[195 * 64:])
-        for rom, atlas in ((self.source, old), (self.target, new)):
-            font = decompress(rom[slice(*textgfx.SMALL_FONT)])
-            for i in range(8):
-                pixels = textgfx.tile_pixels(font, 248 + i)
-                icon = atlas[(187 + i) * 64:(188 + i) * 64]
-                expected = bytes(0xAF if p else 0xA1 for p in pixels)
-                if rom is self.target:
-                    self.assertEqual(icon[-8:], b"\xa1" * 8, textgfx.SMALL_SIGNS[i])
-                    if i in (0, 3, 7):  # Elemental, Lightning and Fire use all eight rows in menus.
-                        expected = expected[:48] + expected[56:] + b"\xa1" * 8
-                self.assertEqual(icon, expected)
+        art = textgfx.load_pictures(textgfx.SOURCES / "lens.txt")
+        order = ("elemental", "dark", "light", "lightning", "earth", "water", "wind", "fire")
+        for i, name in enumerate(order, 187):
+            icon = new[i * 64:(i + 1) * 64]
+            self.assertEqual(icon[-8:], b"\xa1" * 8, name)
+            self.assertEqual(icon[7::8], b"\xa1" * 8, name)
+            for y, row in enumerate(art[name]):
+                self.assertEqual(icon[y*8:y*8+7], bytes(textgfx.LENS_COLOURS[c] for c in row), name)
+
+    def test_book_icons_preserve_rims_and_transparency(self):
+        art = textgfx.load_pictures(textgfx.SOURCES / "icons.txt")
+        for kind, key, _, name in textgfx.load_labels():
+            if kind != "medal":
+                continue
+            index = int(key)
+            old, new = (textgfx.read_sprites(self.resource(rom, textgfx.MENU, index), [(0, 0, 32, 32, 0)], (32, 32))
+                        for rom in (self.source, self.target))
+            palette = dict(zip(".+#", textgfx.MEDAL_COLOURS[index]))
+            for y in range(32):
+                for x in range(32):
+                    if not old[y][x] or x >= 23 or y >= 23 or x == 0 or y == 0 or not all(
+                            (old[y-1][x], old[y+1][x], old[y][x-1], old[y][x+1])):
+                        self.assertEqual(new[y][x], old[y][x], (name, x, y))
+                    elif 4 <= x < 20 and 4 <= y < 20:
+                        self.assertEqual(new[y][x], palette[art[name][y-4][x-4]], (name, x, y))
 
     def test_every_other_resource_is_unchanged(self):
         replaced = {int(by.split(".")[1], 16): set() for *_, by in self.log.entries

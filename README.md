@@ -1,6 +1,6 @@
 # Tales of the World: Narikiri Dungeon 2 - English translation
 
-**Version 1.0** is an unofficial English translation of **Tales of the World: Narikiri Dungeon 2** (Game Boy Advance, Namco, 2002).
+**Version 1.1-beta** is an unofficial English translation of **Tales of the World: Narikiri Dungeon 2** (Game Boy Advance, Namco, 2002).
 The story, requests, menus, items, artes, monsters and title screen are in English. The original staff credits remain in Japanese.
 Choose **Standard** for the original gameplay or **QoL** for faster text, running by default and outfit trades without a cable.
 
@@ -9,8 +9,7 @@ The translation has not had a full review by a Japanese-speaking human.
 
 **[Releases](https://github.com/Ashnard/narikiri-dungeon-2-english/releases)** | [How to patch](#how-to-patch) | [Changelog](CHANGELOG.md) | [Known limits](#known-limits) | [Report a problem](https://github.com/Ashnard/narikiri-dungeon-2-english/issues)
 
-Version 1.0 fixes the Magic Lens display in battle, updates returning characters and artes to English release names,
-and restores dialogue details and references to the card game WHIS.
+Version 1.1-beta brings the Narikiri Dungeon 3 translation's colored Magic Lens icons and shaded Monster Book medallions to both patches.
 
 | Japanese | English |
 |:-:|:-:|
@@ -22,25 +21,35 @@ and restores dialogue details and references to the card game WHIS.
 | ![Title screen](docs/screenshots/title.png) | ![World map](docs/screenshots/world_map.png) | ![Town](docs/screenshots/town.png) |
 | ![Church](docs/screenshots/church.png) | ![Battle](docs/screenshots/battle.png) | ![Clothing](docs/screenshots/clothing.png) |
 
+### Element icons
+
+| v1.0 | v1.1-beta |
+|:-:|:-:|
+| ![Original Magic Lens signs](docs/screenshots/lens_v1.0.png) | ![Colored Magic Lens signs](docs/screenshots/lens_v1.1-beta.png) |
+| ![Original Monster Book discs](docs/screenshots/book_v1.0.png) | ![Shaded Monster Book discs](docs/screenshots/book_v1.1-beta.png) |
+
+These Mesen captures use temporary overrides to show all eight signs at once and preview the unused Ice disc at bottom right.
+Enemy attributes are unchanged.
+
 ## How to patch
 
 You need your own clean dump of the Japanese game (`AN9J`, 8 MiB, CRC32 `231B9FCA`,
 SHA-1 `2FEB4CFF9485C68758C1FAC847C6EB907E747A01`).
 
-1. Extract `narikiri2_en_v1.0.zip` and choose **one** patch. The ZIP contains no game ROM.
+1. Extract `narikiri2_en_v1.1-beta.zip` and choose **one** patch. The ZIP contains no game ROM.
    - **Standard** (`narikiri2_en.bps`) preserves the original gameplay.
    - **QoL** (`narikiri2_en_qol.bps`) includes the entire translation and the [optional extras](#extras-in-the-optional-patch).
 2. Apply your chosen patch directly to the clean Japanese dump with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or
    [Floating IPS](https://github.com/Alcaro/Flips).
 3. Check the resulting 8 MiB `.gba` file against the table below, then play it in an emulator or on a flash cartridge.
 
-**Upgrading from the beta?** Back up your in-game save first. Start again from the clean Japanese dump.
-Do not patch the beta ROM or stack the two patches. Start the new ROM from power-on and load an in-game save instead of a savestate.
+**Upgrading?** Back up your in-game save first. Start again from the clean Japanese dump.
+Do not stack patches. Start the new ROM from power-on and load an in-game save instead of a savestate.
 
 | Patched game | CRC32 | SHA-1 |
 |---|---|---|
-| Standard | `D362FCFA` | `78815614FB3D8B2B7772A51B47EB75A6D3268329` |
-| QoL | `3A44E27F` | `8684C68DE35896D22F06F842E5F26DFB361EF747` |
+| Standard | `DD2C7EB9` | `1A2442A045D222B8F6115F453693DD0C6E09F66E` |
+| QoL | `340A603C` | `6489D7891B93B120DD737BD5E9C85EC9D397A19F` |
 
 In-game saves from the Japanese version load, but names stored in them stay in Japanese. Do not load its savestates.
 
@@ -53,7 +62,7 @@ In-game saves from the Japanese version load, but names stored in them stay in J
 
 ## Known limits
 
-Both builds passed scripted emulator checks covering all 247 story scenes. A continuous start-to-finish playthrough,
+The v1.0 checks covered all 247 story scenes. In v1.1-beta we checked both icon sets in Mesen on both builds. A continuous start-to-finish playthrough,
 physical hardware and link-cable trading remain unverified. If you find a problem, please include your patch variant,
 emulator or hardware, steps to reproduce it and a screenshot in your report.
 

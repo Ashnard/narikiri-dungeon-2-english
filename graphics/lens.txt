@@ -1,0 +1,65 @@
+# Magic Lens, 7x7. Narikiri 3 designs. See LENS_COLOURS in tools/textgfx.py.
+= elemental
+...#...
+..#.#..
+.#...#.
+#.....#
+.s...#.
+..s.#..
+...#...
+= dark
+..##...
+.##..#.
+##.....
+##.....
+##....#
+.#####.
+..###..
+= light
+...y...
+.y.#.y.
+..yyy..
+y#y.y#y
+..yyy..
+.y.#.y.
+...y...
+= lightning
+..yyyy.
+..yyy..
+.yyy...
+.yyyyy.
+...yy..
+..yy...
+..y....
+= earth
+.......
+..#....
+.###...
+.#y#.#.
+#yyy###
+yyybyyy
+yybbbyy
+= water
+...c...
+...c...
+..ccc..
+.c#ccc.
+.#cccc.
+.ccccc.
+..ccc..
+= wind
+...gg..
+..g..g.
+.gggg..
+......g
+gggggg.
+....g..
+..gg...
+= fire
+...r...
+...rr..
+..ryr.r
+r.ryrrr
+rryyyr.
+ryy.yrr
+.r...r.
